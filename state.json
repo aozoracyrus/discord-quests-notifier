@@ -14849,7 +14849,7 @@
         },
         "messages": {
           "quest_name": "Violent Night 2",
-          "game_title": "In Theatres December 4",
+          "game_title": "In Theatres Now",
           "game_publisher": "Universal Pictures"
         },
         "task_config_v2": {
@@ -14897,14 +14897,15 @@
         "cta_config": {
           "link": "https://www.violentnightmovie.ca/",
           "button_label": "Get Tickets",
-          "subtitle": "In Theatres December 4"
+          "subtitle": "In Theatres Now"
         }
       },
-      "hash": "eyJxdWVzdF9uYW1lIjoiVmlvbGVudCBOaWdodCAyIiwiZ2FtZV90aXRsZSI6IkluIFRoZWF0cmVzIERlY2VtYmVyIDQiLCJnYW1lX3B1Ymxpc2hlciI6IlVuaXZlcnNhbCBQaWN0dXJlcyIsImFwcGxpY2F0aW9uX2lkIjoiMTU1Njk2NzI5NTgwMzMzMDU4MCIsImFwcGxpY2F0aW9uX25hbWUiOiJbUHJvZF0gUmVkIFNub3ciLCJzdGFydHNfYXQiOiIyMDI2LTExLTIzVDE3OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTItMDdUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMDZUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5Ijo3MDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6bnVsbCwiZmVhdHVyZXMiOlsxNSwyNywzNl0sInBsYXRmb3JtcyI6W10sInRhc2tzIjpbeyJrZXkiOiJBQ0hJRVZFTUVOVF9JTl9BQ1RJVklUWSIsInR5cGUiOiJBQ0hJRVZFTUVOVF9JTl9BQ1RJVklUWSIsInRhcmdldCI6NX1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1Njc2MDgyMzM0NDU2OTU2ODkvMTU3MjczNzE2MzQ1ODY1MDIwMy5qcGciLCJoZXJvX3ZpZGVvIjpudWxsfQ==",
+      "hash": "eyJxdWVzdF9uYW1lIjoiVmlvbGVudCBOaWdodCAyIiwiZ2FtZV90aXRsZSI6IkluIFRoZWF0cmVzIE5vdyIsImdhbWVfcHVibGlzaGVyIjoiVW5pdmVyc2FsIFBpY3R1cmVzIiwiYXBwbGljYXRpb25faWQiOiIxNTU2OTY3Mjk1ODAzMzMwNTgwIiwiYXBwbGljYXRpb25fbmFtZSI6IltQcm9kXSBSZWQgU25vdyIsInN0YXJ0c19hdCI6IjIwMjYtMTEtMjNUMTc6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMi0wN1QwNzo1OTowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0wNlQwNzo1OTowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjcwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjpudWxsLCJmZWF0dXJlcyI6WzE1LDI3LDM2XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IkFDSElFVkVNRU5UX0lOX0FDVElWSVRZIiwidHlwZSI6IkFDSElFVkVNRU5UX0lOX0FDVElWSVRZIiwidGFyZ2V0Ijo1fV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU2NzYwODIzMzQ0NTY5NTY4OS8xNTcyNzM3MTYzNDU4NjUwMjAzLmpwZyIsImhlcm9fdmlkZW8iOm51bGx9",
       "starts_at": "2026-11-23T17:00:00+00:00",
-      "expires_at": "2027-01-06T07:59:00+00:00",
+      "expires_at": "2026-12-07T07:59:00+00:00",
       "sent_at": "2026-11-24T08:48:30.895Z",
-      "type": "new"
+      "type": "updated",
+      "updated_at": "2026-12-05T11:34:17.287Z"
     },
     "1552776617640722593": {
       "id": "1552776617640722593",
@@ -19419,5 +19420,5 @@
       "type": "new"
     }
   },
-  "last_check": "2026-12-05T02:46:44.011Z"
+  "last_check": "2026-12-05T11:34:18.393Z"
 }
