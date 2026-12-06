@@ -19659,7 +19659,92 @@
       "expires_at": "2027-01-13T01:00:00+00:00",
       "sent_at": "2026-12-06T02:06:05.621Z",
       "type": "new"
+    },
+    "1570909576147243100": {
+      "id": "1570909576147243100",
+      "config": {
+        "id": "1570909576147243100",
+        "config_version": 2,
+        "starts_at": "2026-12-06T18:00:00+00:00",
+        "expires_at": "2026-12-18T01:00:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://www.roblox.com/games/120189115846709/TTK-Testing?gsrbx=1&ad_name=I8ZHUH3B",
+          "id": "363445589247131668",
+          "name": "Roblox"
+        },
+        "assets": {
+          "hero": "quests/1570909576147243100/1578181183760760953.jpg",
+          "hero_video": "quests/1570909576147243100/1578182093526016050_720.mp4",
+          "quest_bar_hero_blurhash": "yxcGIohgVqaJZ2d5b5j5h5g=",
+          "quest_bar_hero": "quests/1570909576147243100/1578181183760760953.jpg",
+          "quest_bar_hero_video": "quests/1570909576147243100/1578182093526016050_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1562915304299044884/1562916601886670980.png",
+          "game_tile_dark": "quests/1562915304299044884/1562916601861243000.png",
+          "logotype_light": "quests/1570909576147243100/1578181183886331977.png",
+          "logotype_dark": "quests/1570909576147243100/1578181183689330698.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "TTK Testing [INFECTED]",
+          "game_title": "TTK Testing [INFECTED] on Roblox",
+          "game_publisher": "ROBLOX"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "PLAY_ON_DESKTOP": {
+              "type": "PLAY_ON_DESKTOP",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "363445589247131668"
+                }
+              ]
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": 840
+            }
+          ],
+          "rewards_expire_at": "2027-01-17T01:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.roblox.com/games/120189115846709/TTK-Testing?gsrbx=1&ad_name=I8ZHUH3B",
+          "button_label": "Phát Ngay"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiVFRLIFRlc3RpbmcgW0lORkVDVEVEXSIsImdhbWVfdGl0bGUiOiJUVEsgVGVzdGluZyBbSU5GRUNURURdIG9uIFJvYmxveCIsImdhbWVfcHVibGlzaGVyIjoiUk9CTE9YIiwiYXBwbGljYXRpb25faWQiOiIzNjM0NDU1ODkyNDcxMzE2NjgiLCJhcHBsaWNhdGlvbl9uYW1lIjoiUm9ibG94Iiwic3RhcnRzX2F0IjoiMjAyNi0xMi0wNlQxODowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI2LTEyLTE4VDAxOjAwOjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAxLTE3VDAxOjAwOjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6NzAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOjg0MCwiZmVhdHVyZXMiOlsxNV0sInBsYXRmb3JtcyI6WyJQQyJdLCJ0YXNrcyI6W3sia2V5IjoiUExBWV9PTl9ERVNLVE9QIiwidHlwZSI6IlBMQVlfT05fREVTS1RPUCIsInRhcmdldCI6OTAwfV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU3MDkwOTU3NjE0NzI0MzEwMC8xNTc4MTgxMTgzNzYwNzYwOTUzLmpwZyIsImhlcm9fdmlkZW8iOiJxdWVzdHMvMTU3MDkwOTU3NjE0NzI0MzEwMC8xNTc4MTgyMDkzNTI2MDE2MDUwXzcyMC5tcDQifQ==",
+      "starts_at": "2026-12-06T18:00:00+00:00",
+      "expires_at": "2027-01-17T01:00:00+00:00",
+      "sent_at": "2026-12-06T19:57:49.197Z",
+      "type": "new"
     }
   },
-  "last_check": "2026-12-06T11:29:03.322Z"
+  "last_check": "2026-12-06T19:57:50.303Z"
 }
