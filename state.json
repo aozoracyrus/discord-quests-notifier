@@ -12374,140 +12374,6 @@
       "sent_at": "2026-11-19T11:13:24.544Z",
       "type": "new"
     },
-    "1556760769062903880": {
-      "id": "1556760769062903880",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-19T08:00:00+00:00",
-        "expires_at": "2026-12-07T01:00:00+00:00",
-        "features": [
-          44,
-          15
-        ],
-        "application": {
-          "link": "https://www.rockstargames.com/VI/PS5/editions",
-          "id": "1445160676522856458",
-          "name": "Grand Theft Auto VI"
-        },
-        "assets": {
-          "hero": "quests/1556760769062903880/1572107417548750859.jpg",
-          "quest_bar_hero_blurhash": "lmgOJI5YmXd+VnaQenfPlveKWA==",
-          "quest_bar_hero": "quests/1556760769062903880/1572297486511505587.jpg",
-          "quest_bar_hero_video": "quests/1556760769062903880/1572660230792282232_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1556760769062903880/1572107259276820530.png",
-          "game_tile_dark": "quests/1556760769062903880/1572107259117576212.png",
-          "logotype_light": "quests/1556760769062903880/1572107259163709520.png",
-          "logotype_dark": "quests/1556760769062903880/1572107259109048350.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Grand Theft Auto VI: Out Now",
-          "game_title": "GTAVI — Now Available",
-          "game_publisher": "Rockstar Games"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO": {
-              "type": "WATCH_VIDEO",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1556760769062903880/1572377265382359110_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1556760769062903880/1572111519574007818.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1556760769062903880/1572377265382359110_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1556760769062903880/1572111519574007818.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1556760769062903880/1572377265382359110.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1556760769062903880/1572111519574007818.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            },
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1556760769062903880/1572377265382359110_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1556760769062903880/1572111519574007818.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1556760769062903880/1572377265382359110_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1556760769062903880/1572111519574007818.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1556760769062903880/1572377265382359110.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1556760769062903880/1572111519574007818.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 3,
-              "sku_id": "1572317684375232582",
-              "asset": "quests/1556760769062903880/1572318335964545105.mp4",
-              "asset_video": null,
-              "messages": {
-                "name": "I HEART VICE CITY Avatar",
-                "name_with_article": "the I HEART VICE CITY Avatar",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "expires_at": "2027-02-05T01:00:00+00:00",
-              "expires_at_premium": null,
-              "expiration_mode": 3
-            }
-          ],
-          "rewards_expire_at": "2027-01-06T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.rockstargames.com/VI/PS5/editions",
-          "button_label": "Buy Now",
-          "subtitle": "GTAVI — Now Available"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiR3JhbmQgVGhlZnQgQXV0byBWSTogT3V0IE5vdyIsImdhbWVfdGl0bGUiOiJHVEFWSSDigJQgTm93IEF2YWlsYWJsZSIsImdhbWVfcHVibGlzaGVyIjoiUm9ja3N0YXIgR2FtZXMiLCJhcHBsaWNhdGlvbl9pZCI6IjE0NDUxNjA2NzY1MjI4NTY0NTgiLCJhcHBsaWNhdGlvbl9uYW1lIjoiR3JhbmQgVGhlZnQgQXV0byBWSSIsInN0YXJ0c19hdCI6IjIwMjYtMTEtMTlUMDg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMi0wN1QwMTowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0wNlQwMTowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOm51bGwsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6bnVsbCwiZmVhdHVyZXMiOlsxNSw0NF0sInBsYXRmb3JtcyI6W10sInRhc2tzIjpbeyJrZXkiOiJXQVRDSF9WSURFTyIsInR5cGUiOiJXQVRDSF9WSURFTyIsInRhcmdldCI6Mjl9LHsia2V5IjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidHlwZSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInRhcmdldCI6Mjl9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTU2NzYwNzY5MDYyOTAzODgwLzE1NzIxMDc0MTc1NDg3NTA4NTkuanBnIiwiaGVyb192aWRlbyI6bnVsbH0=",
-      "starts_at": "2026-11-19T08:00:00+00:00",
-      "expires_at": "2026-12-07T01:00:00+00:00",
-      "sent_at": "2026-11-19T11:13:25.987Z",
-      "type": "updated",
-      "updated_at": "2026-11-23T01:25:42.480Z"
-    },
     "1572384885283233885": {
       "id": "1572384885283233885",
       "config": {
@@ -13125,137 +12991,6 @@
       "expires_at": "2026-12-30T07:59:00+00:00",
       "sent_at": "2026-11-19T20:03:45.914Z",
       "type": "new"
-    },
-    "1554596155680100372": {
-      "id": "1554596155680100372",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-19T20:10:00+00:00",
-        "expires_at": "2026-12-07T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.amazon.com/dp/B0H8MGR6PV",
-          "id": "545364944258990091",
-          "name": "Discord"
-        },
-        "assets": {
-          "hero": "quests/1554596155680100372/1570544357692678226.jpg",
-          "hero_video": "quests/1554596155680100372/1574908287571202058_720.mp4",
-          "quest_bar_hero_blurhash": "TQgGJIhAaMkui3d1mHtAOwezcw==",
-          "quest_bar_hero": "quests/1554596155680100372/1570544375396704366.jpg",
-          "quest_bar_hero_video": "quests/1554596155680100372/1574908176850092112_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1554596155680100372/1570544415741845535.png",
-          "game_tile_dark": "quests/1554596155680100372/1570544415741845535.png",
-          "logotype_light": "quests/1554596155680100372/1570544334636454058.png",
-          "logotype_dark": "quests/1554596155680100372/1570544334636454058.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Blade Runner 2099",
-          "game_title": "Blade Runner 2099, a new limited series, watch now only on Prime.",
-          "game_publisher": "Amazon Prime Video"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO": {
-              "type": "WATCH_VIDEO",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1554596155680100372/1573039774330257579_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1554596155680100372/1570544392249286767.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1554596155680100372/1573039774330257579_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1554596155680100372/1570544392249286767.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1554596155680100372/1573039774330257579.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1554596155680100372/1570544392249286767.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            },
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1554596155680100372/1573041166054850664_1080.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1554596155680100372/1570544392249286767.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1554596155680100372/1573041166054850664_720.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1554596155680100372/1570544392249286767.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1554596155680100372/1573041166054850664.m3u8",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1554596155680100372/1570544392249286767.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "200 Orbs",
-                "name_with_article": "200 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 200,
-              "premium_orb_quantity": 240
-            }
-          ],
-          "rewards_expire_at": "2027-01-06T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.amazon.com/dp/B0H8MGR6PV",
-          "button_label": "Watch Now",
-          "subtitle": "Blade Runner 2099, a new limited series, watch now only on Prime."
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiQmxhZGUgUnVubmVyIDIwOTkiLCJnYW1lX3RpdGxlIjoiQmxhZGUgUnVubmVyIDIwOTksIGEgbmV3IGxpbWl0ZWQgc2VyaWVzLCB3YXRjaCBub3cgb25seSBvbiBQcmltZS4iLCJnYW1lX3B1Ymxpc2hlciI6IkFtYXpvbiBQcmltZSBWaWRlbyIsImFwcGxpY2F0aW9uX2lkIjoiNTQ1MzY0OTQ0MjU4OTkwMDkxIiwiYXBwbGljYXRpb25fbmFtZSI6IkRpc2NvcmQiLCJzdGFydHNfYXQiOiIyMDI2LTExLTE5VDIwOjEwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTItMDdUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMDZUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjoyMDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6MjQwLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IldBVENIX1ZJREVPIiwidHlwZSI6IldBVENIX1ZJREVPIiwidGFyZ2V0IjoyOX0seyJrZXkiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0eXBlIjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidGFyZ2V0IjoyOX1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NTQ1OTYxNTU2ODAxMDAzNzIvMTU3MDU0NDM1NzY5MjY3ODIyNi5qcGciLCJoZXJvX3ZpZGVvIjoicXVlc3RzLzE1NTQ1OTYxNTU2ODAxMDAzNzIvMTU3NDkwODI4NzU3MTIwMjA1OF83MjAubXA0In0=",
-      "starts_at": "2026-11-19T20:10:00+00:00",
-      "expires_at": "2026-12-07T01:00:00+00:00",
-      "sent_at": "2026-11-20T02:02:26.351Z",
-      "type": "updated",
-      "updated_at": "2026-11-26T01:39:22.722Z"
     },
     "1564286233356542054": {
       "id": "1564286233356542054",
@@ -19744,7 +19479,472 @@
       "expires_at": "2027-01-17T01:00:00+00:00",
       "sent_at": "2026-12-06T19:57:49.197Z",
       "type": "new"
+    },
+    "1578127589820731623": {
+      "id": "1578127589820731623",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-06T18:00:00+00:00",
+        "expires_at": "2026-12-18T01:00:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://www.roblox.com/games/120189115846709/TTK-Testing?gsrbx=1&ad_name=I8ZHUH3B",
+          "id": "363445589247131668",
+          "name": "Roblox"
+        },
+        "assets": {
+          "hero": "quests/1578127589820731623/1578132003620913292.jpg",
+          "hero_video": "quests/1578127589820731623/1578132057765318716_720.mp4",
+          "quest_bar_hero_blurhash": "xwcGDIA2qJlWeIeBj2mzn0b7SQ==",
+          "quest_bar_hero": "quests/1578127589820731623/1578131715388342463.jpg",
+          "quest_bar_hero_video": "quests/1578127589820731623/1578131743167357038_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1578127589820731623/1578128551268319322.png",
+          "game_tile_dark": "quests/1578127589820731623/1578128551427702785.png",
+          "logotype_light": "quests/1578127589820731623/1578153647328469113.png",
+          "logotype_dark": "quests/1578127589820731623/1578154111445106698.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "TTK Testing",
+          "game_title": "TTK Testing on Roblox",
+          "game_publisher": "ROBLOX"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "WATCH_VIDEO": {
+              "type": "WATCH_VIDEO",
+              "target": 29,
+              "assets": {
+                "video": {
+                  "url": "quests/1578127589820731623/1578131240391938148_1080.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1578127589820731623/1578131715388342463.jpg"
+                },
+                "video_low_res": {
+                  "url": "quests/1578127589820731623/1578131240391938148_720.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1578127589820731623/1578131715388342463.jpg"
+                },
+                "video_hls": {
+                  "url": "quests/1578127589820731623/1578131240391938148.m3u8",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1578127589820731623/1578131715388342463.jpg"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            },
+            "WATCH_VIDEO_ON_MOBILE": {
+              "type": "WATCH_VIDEO_ON_MOBILE",
+              "target": 29,
+              "assets": {
+                "video": {
+                  "url": "quests/1578127589820731623/1578131240802852974_1080.mp4",
+                  "width": 1080,
+                  "height": 1920,
+                  "thumbnail": "quests/1578127589820731623/1578131715388342463.jpg"
+                },
+                "video_low_res": {
+                  "url": "quests/1578127589820731623/1578131240802852974_720.mp4",
+                  "width": 1080,
+                  "height": 1920,
+                  "thumbnail": "quests/1578127589820731623/1578131715388342463.jpg"
+                },
+                "video_hls": {
+                  "url": "quests/1578127589820731623/1578131240802852974.m3u8",
+                  "width": 1080,
+                  "height": 1920,
+                  "thumbnail": "quests/1578127589820731623/1578131715388342463.jpg"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "200 Orbs",
+                "name_with_article": "200 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 200,
+              "premium_orb_quantity": 240
+            }
+          ],
+          "rewards_expire_at": "2027-01-17T01:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.roblox.com/games/120189115846709/TTK-Testing?gsrbx=1&ad_name=I8ZHUH3B",
+          "button_label": "Play Now"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiVFRLIFRlc3RpbmciLCJnYW1lX3RpdGxlIjoiVFRLIFRlc3Rpbmcgb24gUm9ibG94IiwiZ2FtZV9wdWJsaXNoZXIiOiJST0JMT1giLCJhcHBsaWNhdGlvbl9pZCI6IjM2MzQ0NTU4OTI0NzEzMTY2OCIsImFwcGxpY2F0aW9uX25hbWUiOiJSb2Jsb3giLCJzdGFydHNfYXQiOiIyMDI2LTEyLTA2VDE4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTItMThUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMTdUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjoyMDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6MjQwLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IldBVENIX1ZJREVPIiwidHlwZSI6IldBVENIX1ZJREVPIiwidGFyZ2V0IjoyOX0seyJrZXkiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0eXBlIjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidGFyZ2V0IjoyOX1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NzgxMjc1ODk4MjA3MzE2MjMvMTU3ODEzMjAwMzYyMDkxMzI5Mi5qcGciLCJoZXJvX3ZpZGVvIjoicXVlc3RzLzE1NzgxMjc1ODk4MjA3MzE2MjMvMTU3ODEzMjA1Nzc2NTMxODcxNl83MjAubXA0In0=",
+      "starts_at": "2026-12-06T18:00:00+00:00",
+      "expires_at": "2027-01-17T01:00:00+00:00",
+      "sent_at": "2026-12-07T02:17:49.476Z",
+      "type": "new"
+    },
+    "1570869734818324501": {
+      "id": "1570869734818324501",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-06T18:00:00+00:00",
+        "expires_at": "2026-12-18T01:00:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://www.roblox.com/games/120189115846709/TTK-Testing?gsrbx=1&ad_name=I8ZHUH3B\t",
+          "id": "363445589247131668",
+          "name": "Roblox"
+        },
+        "assets": {
+          "hero": "quests/1570869734818324501/1578132818456871034.jpg",
+          "hero_video": "quests/1570869734818324501/1578132876208373862_720.mp4",
+          "quest_bar_hero_blurhash": "yxcGIohgVqaJZ2d5b5j5h5g=",
+          "quest_bar_hero": "quests/1570869734818324501/1578132818456871034.jpg",
+          "quest_bar_hero_video": "quests/1570869734818324501/1578132876208373862_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1555736600657395752/1562927942093381715.png",
+          "game_tile_dark": "quests/1555736600657395752/1562927942059688097.png",
+          "logotype_light": "quests/1570869734818324501/1578190677098102965.png",
+          "logotype_dark": "quests/1570869734818324501/1578190676946849885.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "TTK Testing [INFECTED]",
+          "game_title": "TTK Testing [INFECTED] on Roblox",
+          "game_publisher": "ROBLOX"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "PLAY_ON_DESKTOP": {
+              "type": "PLAY_ON_DESKTOP",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "363445589247131668"
+                }
+              ]
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": null
+            }
+          ],
+          "rewards_expire_at": "2027-01-17T01:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.roblox.com/games/120189115846709/TTK-Testing?gsrbx=1&ad_name=I8ZHUH3B\t",
+          "button_label": "Play Now"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiVFRLIFRlc3RpbmcgW0lORkVDVEVEXSIsImdhbWVfdGl0bGUiOiJUVEsgVGVzdGluZyBbSU5GRUNURURdIG9uIFJvYmxveCIsImdhbWVfcHVibGlzaGVyIjoiUk9CTE9YIiwiYXBwbGljYXRpb25faWQiOiIzNjM0NDU1ODkyNDcxMzE2NjgiLCJhcHBsaWNhdGlvbl9uYW1lIjoiUm9ibG94Iiwic3RhcnRzX2F0IjoiMjAyNi0xMi0wNlQxODowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI2LTEyLTE4VDAxOjAwOjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAxLTE3VDAxOjAwOjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6NzAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOlsiUEMiXSwidGFza3MiOlt7ImtleSI6IlBMQVlfT05fREVTS1RPUCIsInR5cGUiOiJQTEFZX09OX0RFU0tUT1AiLCJ0YXJnZXQiOjkwMH1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NzA4Njk3MzQ4MTgzMjQ1MDEvMTU3ODEzMjgxODQ1Njg3MTAzNC5qcGciLCJoZXJvX3ZpZGVvIjoicXVlc3RzLzE1NzA4Njk3MzQ4MTgzMjQ1MDEvMTU3ODEzMjg3NjIwODM3Mzg2Ml83MjAubXA0In0=",
+      "starts_at": "2026-12-06T18:00:00+00:00",
+      "expires_at": "2027-01-17T01:00:00+00:00",
+      "sent_at": "2026-12-07T02:17:50.880Z",
+      "type": "new"
+    },
+    "1570868807801634838": {
+      "id": "1570868807801634838",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-06T18:00:00+00:00",
+        "expires_at": "2026-12-18T01:00:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://www.roblox.com/de/games/120189115846709/TTK-Testing?gsrbx=1&ad_name=I8ZHUH3B",
+          "id": "363445589247131668",
+          "name": "Roblox"
+        },
+        "assets": {
+          "hero": "quests/1570868807801634838/1578133591022506014.jpg",
+          "hero_video": "quests/1570868807801634838/1578133626753785968_720.mp4",
+          "quest_bar_hero_blurhash": "yxcGIohgVqaJZ2d5b5j5h5g=",
+          "quest_bar_hero": "quests/1570868807801634838/1578133591022506014.jpg",
+          "quest_bar_hero_video": "quests/1570868807801634838/1578133626753785968_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1555718124269998120/1559975225859510362.png",
+          "game_tile_dark": "quests/1555718124269998120/1559975225825956042.png",
+          "logotype_light": "quests/1570868807801634838/1578190998050308276.png",
+          "logotype_dark": "quests/1570868807801634838/1578190998067089459.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "TTK-Tests [Infiziert]",
+          "game_title": "TTK-Tests [Infiziert] on Roblox",
+          "game_publisher": "ROBLOX"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "PLAY_ON_DESKTOP": {
+              "type": "PLAY_ON_DESKTOP",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "363445589247131668"
+                }
+              ]
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": null
+            }
+          ],
+          "rewards_expire_at": "2027-01-17T01:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.roblox.com/de/games/120189115846709/TTK-Testing?gsrbx=1&ad_name=I8ZHUH3B",
+          "button_label": "Play Now"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiVFRLLVRlc3RzIFtJbmZpemllcnRdIiwiZ2FtZV90aXRsZSI6IlRUSy1UZXN0cyBbSW5maXppZXJ0XSBvbiBSb2Jsb3giLCJnYW1lX3B1Ymxpc2hlciI6IlJPQkxPWCIsImFwcGxpY2F0aW9uX2lkIjoiMzYzNDQ1NTg5MjQ3MTMxNjY4IiwiYXBwbGljYXRpb25fbmFtZSI6IlJvYmxveCIsInN0YXJ0c19hdCI6IjIwMjYtMTItMDZUMTg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMi0xOFQwMTowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0xN1QwMTowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjcwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjpudWxsLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbIlBDIl0sInRhc2tzIjpbeyJrZXkiOiJQTEFZX09OX0RFU0tUT1AiLCJ0eXBlIjoiUExBWV9PTl9ERVNLVE9QIiwidGFyZ2V0Ijo5MDB9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTcwODY4ODA3ODAxNjM0ODM4LzE1NzgxMzM1OTEwMjI1MDYwMTQuanBnIiwiaGVyb192aWRlbyI6InF1ZXN0cy8xNTcwODY4ODA3ODAxNjM0ODM4LzE1NzgxMzM2MjY3NTM3ODU5NjhfNzIwLm1wNCJ9",
+      "starts_at": "2026-12-06T18:00:00+00:00",
+      "expires_at": "2027-01-17T01:00:00+00:00",
+      "sent_at": "2026-12-07T02:17:52.251Z",
+      "type": "new"
+    },
+    "1570870911379316870": {
+      "id": "1570870911379316870",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-06T18:00:00+00:00",
+        "expires_at": "2026-12-18T01:00:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://www.roblox.com/pl/games/120189115846709/TTK-Testinggsrbx=1&ad_name=I8ZHUH3B",
+          "id": "363445589247131668",
+          "name": "Roblox"
+        },
+        "assets": {
+          "hero": "quests/1570870911379316870/1578131900206157987.jpg",
+          "hero_video": "quests/1570870911379316870/1578131942895915049_720.mp4",
+          "quest_bar_hero_blurhash": "yxcGIohgVqaJZ2d5b5j5h5g=",
+          "quest_bar_hero": "quests/1570870911379316870/1578131900206157987.jpg",
+          "quest_bar_hero_video": "quests/1570870911379316870/1578131942895915049_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1555736600657395752/1562927942093381715.png",
+          "game_tile_dark": "quests/1555736600657395752/1562927942059688097.png",
+          "logotype_light": "quests/1570870911379316870/1578190409195323462.png",
+          "logotype_dark": "quests/1570870911379316870/1578190409253781524.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Testy TTK",
+          "game_title": "Testy TTK on Roblox",
+          "game_publisher": "ROBLOX"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "PLAY_ON_DESKTOP": {
+              "type": "PLAY_ON_DESKTOP",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "363445589247131668"
+                }
+              ]
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": null
+            }
+          ],
+          "rewards_expire_at": "2027-01-17T01:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.roblox.com/pl/games/120189115846709/TTK-Testinggsrbx=1&ad_name=I8ZHUH3B",
+          "button_label": "Play Now"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiVGVzdHkgVFRLIiwiZ2FtZV90aXRsZSI6IlRlc3R5IFRUSyBvbiBSb2Jsb3giLCJnYW1lX3B1Ymxpc2hlciI6IlJPQkxPWCIsImFwcGxpY2F0aW9uX2lkIjoiMzYzNDQ1NTg5MjQ3MTMxNjY4IiwiYXBwbGljYXRpb25fbmFtZSI6IlJvYmxveCIsInN0YXJ0c19hdCI6IjIwMjYtMTItMDZUMTg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMi0xOFQwMTowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0xN1QwMTowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjcwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjpudWxsLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbIlBDIl0sInRhc2tzIjpbeyJrZXkiOiJQTEFZX09OX0RFU0tUT1AiLCJ0eXBlIjoiUExBWV9PTl9ERVNLVE9QIiwidGFyZ2V0Ijo5MDB9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTcwODcwOTExMzc5MzE2ODcwLzE1NzgxMzE5MDAyMDYxNTc5ODcuanBnIiwiaGVyb192aWRlbyI6InF1ZXN0cy8xNTcwODcwOTExMzc5MzE2ODcwLzE1NzgxMzE5NDI4OTU5MTUwNDlfNzIwLm1wNCJ9",
+      "starts_at": "2026-12-06T18:00:00+00:00",
+      "expires_at": "2027-01-17T01:00:00+00:00",
+      "sent_at": "2026-12-07T02:17:53.573Z",
+      "type": "new"
+    },
+    "1570872092293992681": {
+      "id": "1570872092293992681",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-06T18:00:00+00:00",
+        "expires_at": "2026-12-18T01:00:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://www.roblox.com/th/games/120189115846709/TTK-Testinggsrbx=1&ad_name=I8ZHUH3B",
+          "id": "363445589247131668",
+          "name": "Roblox"
+        },
+        "assets": {
+          "hero": "quests/1570872092293992681/1578127753419427930.jpg",
+          "hero_video": "quests/1570872092293992681/1578127948312223744_720.mp4",
+          "quest_bar_hero_blurhash": "yxcGIohgVqaJZ2d5b5j5h5g=",
+          "quest_bar_hero": "quests/1570872092293992681/1578127753419427930.jpg",
+          "quest_bar_hero_video": "quests/1570872092293992681/1578127948312223744_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1555736600657395752/1562927942093381715.png",
+          "game_tile_dark": "quests/1555736600657395752/1562927942059688097.png",
+          "logotype_light": "quests/1570872092293992681/1578189135284412576.png",
+          "logotype_dark": "quests/1570872092293992681/1578189169232977931.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "การทดสอบ TTK [ติดเชื้อ]",
+          "game_title": "การทดสอบ TTK [ติดเชื้อ] on Roblox",
+          "game_publisher": "ROBLOX"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "PLAY_ON_DESKTOP": {
+              "type": "PLAY_ON_DESKTOP",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "363445589247131668"
+                }
+              ]
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": null
+            }
+          ],
+          "rewards_expire_at": "2027-01-17T01:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.roblox.com/th/games/120189115846709/TTK-Testinggsrbx=1&ad_name=I8ZHUH3B",
+          "button_label": "Play Now"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoi4LiB4Liy4Lij4LiX4LiU4Liq4Lit4LiaIFRUSyBb4LiV4Li04LiU4LmA4LiK4Li34LmJ4LitXSIsImdhbWVfdGl0bGUiOiLguIHguLLguKPguJfguJTguKrguK3guJogVFRLIFvguJXguLTguJTguYDguIrguLfguYnguK1dIG9uIFJvYmxveCIsImdhbWVfcHVibGlzaGVyIjoiUk9CTE9YIiwiYXBwbGljYXRpb25faWQiOiIzNjM0NDU1ODkyNDcxMzE2NjgiLCJhcHBsaWNhdGlvbl9uYW1lIjoiUm9ibG94Iiwic3RhcnRzX2F0IjoiMjAyNi0xMi0wNlQxODowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI2LTEyLTE4VDAxOjAwOjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAxLTE3VDAxOjAwOjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6NzAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOlsiUEMiXSwidGFza3MiOlt7ImtleSI6IlBMQVlfT05fREVTS1RPUCIsInR5cGUiOiJQTEFZX09OX0RFU0tUT1AiLCJ0YXJnZXQiOjkwMH1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NzA4NzIwOTIyOTM5OTI2ODEvMTU3ODEyNzc1MzQxOTQyNzkzMC5qcGciLCJoZXJvX3ZpZGVvIjoicXVlc3RzLzE1NzA4NzIwOTIyOTM5OTI2ODEvMTU3ODEyNzk0ODMxMjIyMzc0NF83MjAubXA0In0=",
+      "starts_at": "2026-12-06T18:00:00+00:00",
+      "expires_at": "2027-01-17T01:00:00+00:00",
+      "sent_at": "2026-12-07T02:17:54.939Z",
+      "type": "new"
     }
   },
-  "last_check": "2026-12-06T19:57:50.303Z"
+  "last_check": "2026-12-07T02:17:56.052Z"
 }
