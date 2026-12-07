@@ -11442,676 +11442,6 @@
       "sent_at": "2026-11-18T11:13:56.994Z",
       "type": "new"
     },
-    "1572087680496574517": {
-      "id": "1572087680496574517",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-18T23:50:00+00:00",
-        "expires_at": "2026-12-07T04:59:00+00:00",
-        "features": [
-          44,
-          15
-        ],
-        "application": {
-          "link": "https://www.rockstargames.com/VI/PS5/editions",
-          "id": "1445160676522856458",
-          "name": "Grand Theft Auto VI"
-        },
-        "assets": {
-          "hero": "quests/1572087680496574517/1572290716447670352.jpg",
-          "quest_bar_hero_blurhash": "lmgOJI5YmXd+VnaQenfPlveKWA==",
-          "quest_bar_hero": "quests/1572087680496574517/1572297403179077782.jpg",
-          "quest_bar_hero_video": "quests/1572087680496574517/1572660254078931004_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1572087680496574517/1572290694079582301.png",
-          "game_tile_dark": "quests/1572087680496574517/1572290694159015947.png",
-          "logotype_light": "quests/1572087680496574517/1572290694419058778.png",
-          "logotype_dark": "quests/1572087680496574517/1572290694196891769.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Grand Theft Auto VI: Out Now",
-          "game_title": "GTAVI — Now Available",
-          "game_publisher": "Rockstar Games"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO": {
-              "type": "WATCH_VIDEO",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1572087680496574517/1572372870187847690_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572087680496574517/1572290766682853517.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1572087680496574517/1572372870187847690_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572087680496574517/1572290766682853517.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1572087680496574517/1572372870187847690.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572087680496574517/1572290766682853517.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            },
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1572087680496574517/1572372870187847690_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572087680496574517/1572290766682853517.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1572087680496574517/1572372870187847690_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572087680496574517/1572290766682853517.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1572087680496574517/1572372870187847690.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572087680496574517/1572290766682853517.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 3,
-              "sku_id": "1572317684375232582",
-              "asset": "quests/1572087680496574517/1572318972727009390.mp4",
-              "asset_video": null,
-              "messages": {
-                "name": "I HEART VICE CITY Avatar",
-                "name_with_article": "the I HEART VICE CITY Avatar",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "expires_at": "2027-02-05T01:00:00+00:00",
-              "expires_at_premium": null,
-              "expiration_mode": 3
-            }
-          ],
-          "rewards_expire_at": "2027-01-06T04:59:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.rockstargames.com/VI/PS5/editions",
-          "button_label": "Buy Now",
-          "subtitle": "GTAVI — Now Available"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiR3JhbmQgVGhlZnQgQXV0byBWSTogT3V0IE5vdyIsImdhbWVfdGl0bGUiOiJHVEFWSSDigJQgTm93IEF2YWlsYWJsZSIsImdhbWVfcHVibGlzaGVyIjoiUm9ja3N0YXIgR2FtZXMiLCJhcHBsaWNhdGlvbl9pZCI6IjE0NDUxNjA2NzY1MjI4NTY0NTgiLCJhcHBsaWNhdGlvbl9uYW1lIjoiR3JhbmQgVGhlZnQgQXV0byBWSSIsInN0YXJ0c19hdCI6IjIwMjYtMTEtMThUMjM6NTA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMi0wN1QwNDo1OTowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0wNlQwNDo1OTowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOm51bGwsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6bnVsbCwiZmVhdHVyZXMiOlsxNSw0NF0sInBsYXRmb3JtcyI6W10sInRhc2tzIjpbeyJrZXkiOiJXQVRDSF9WSURFTyIsInR5cGUiOiJXQVRDSF9WSURFTyIsInRhcmdldCI6Mjl9LHsia2V5IjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidHlwZSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInRhcmdldCI6Mjl9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTcyMDg3NjgwNDk2NTc0NTE3LzE1NzIyOTA3MTY0NDc2NzAzNTIuanBnIiwiaGVyb192aWRlbyI6bnVsbH0=",
-      "starts_at": "2026-11-18T23:50:00+00:00",
-      "expires_at": "2026-12-07T04:59:00+00:00",
-      "sent_at": "2026-11-19T02:18:56.168Z",
-      "type": "updated",
-      "updated_at": "2026-11-23T01:25:35.781Z"
-    },
-    "1572086779056496692": {
-      "id": "1572086779056496692",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-18T23:50:00+00:00",
-        "expires_at": "2026-12-07T04:59:00+00:00",
-        "features": [
-          44,
-          15
-        ],
-        "application": {
-          "link": "https://www.rockstargames.com/VI/PS5/editions",
-          "id": "1445160676522856458",
-          "name": "Grand Theft Auto VI"
-        },
-        "assets": {
-          "hero": "quests/1572086779056496692/1572291697361166377.jpg",
-          "quest_bar_hero_blurhash": "lmgOJI5YmXd+VnaQenfPlveKWA==",
-          "quest_bar_hero": "quests/1572086779056496692/1572297379619676181.jpg",
-          "quest_bar_hero_video": "quests/1572086779056496692/1572660247619829901_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1572086779056496692/1572291697310961804.png",
-          "game_tile_dark": "quests/1572086779056496692/1572291697491058698.png",
-          "logotype_light": "quests/1572086779056496692/1572291697361293422.png",
-          "logotype_dark": "quests/1572086779056496692/1572291697411493898.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Grand Theft Auto VI: Out Now",
-          "game_title": "GTAVI — Now Available",
-          "game_publisher": "Rockstar Games"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO": {
-              "type": "WATCH_VIDEO",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1572086779056496692/1572396455920935002_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572086779056496692/1572295317716734122.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1572086779056496692/1572396455920935002_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572086779056496692/1572295317716734122.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1572086779056496692/1572396455920935002.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572086779056496692/1572295317716734122.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            },
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1572086779056496692/1572396455920935002_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572086779056496692/1572295317716734122.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1572086779056496692/1572396455920935002_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572086779056496692/1572295317716734122.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1572086779056496692/1572396455920935002.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572086779056496692/1572295317716734122.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 3,
-              "sku_id": "1572317684375232582",
-              "asset": "quests/1572086779056496692/1572318849271857162.mp4",
-              "asset_video": null,
-              "messages": {
-                "name": "I HEART VICE CITY Avatar",
-                "name_with_article": "the I HEART VICE CITY Avatar",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "expires_at": "2027-02-05T01:00:00+00:00",
-              "expires_at_premium": null,
-              "expiration_mode": 3
-            }
-          ],
-          "rewards_expire_at": "2027-01-06T04:59:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.rockstargames.com/VI/PS5/editions",
-          "button_label": "Buy Now",
-          "subtitle": "GTAVI — Now Available"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiR3JhbmQgVGhlZnQgQXV0byBWSTogT3V0IE5vdyIsImdhbWVfdGl0bGUiOiJHVEFWSSDigJQgTm93IEF2YWlsYWJsZSIsImdhbWVfcHVibGlzaGVyIjoiUm9ja3N0YXIgR2FtZXMiLCJhcHBsaWNhdGlvbl9pZCI6IjE0NDUxNjA2NzY1MjI4NTY0NTgiLCJhcHBsaWNhdGlvbl9uYW1lIjoiR3JhbmQgVGhlZnQgQXV0byBWSSIsInN0YXJ0c19hdCI6IjIwMjYtMTEtMThUMjM6NTA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMi0wN1QwNDo1OTowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0wNlQwNDo1OTowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOm51bGwsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6bnVsbCwiZmVhdHVyZXMiOlsxNSw0NF0sInBsYXRmb3JtcyI6W10sInRhc2tzIjpbeyJrZXkiOiJXQVRDSF9WSURFTyIsInR5cGUiOiJXQVRDSF9WSURFTyIsInRhcmdldCI6Mjl9LHsia2V5IjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidHlwZSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInRhcmdldCI6Mjl9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTcyMDg2Nzc5MDU2NDk2NjkyLzE1NzIyOTE2OTczNjExNjYzNzcuanBnIiwiaGVyb192aWRlbyI6bnVsbH0=",
-      "starts_at": "2026-11-18T23:50:00+00:00",
-      "expires_at": "2026-12-07T04:59:00+00:00",
-      "sent_at": "2026-11-19T02:18:57.615Z",
-      "type": "updated",
-      "updated_at": "2026-11-23T01:25:37.101Z"
-    },
-    "1572384460580589671": {
-      "id": "1572384460580589671",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-18T23:50:00+00:00",
-        "expires_at": "2026-12-07T04:59:00+00:00",
-        "features": [
-          44,
-          15
-        ],
-        "application": {
-          "link": "https://www.rockstargames.com/VI/PS5/editions",
-          "id": "1445160676522856458",
-          "name": "Grand Theft Auto VI"
-        },
-        "assets": {
-          "hero": "quests/1572085565795471514/1572295634860380341.jpg",
-          "quest_bar_hero_blurhash": "lmgOJI5YmXd+VnaQenfPlveKWA==",
-          "quest_bar_hero": "quests/1572085565795471514/1572297459420373082.jpg",
-          "quest_bar_hero_video": "quests/1572384460580589671/1572660266821357619_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1572085565795471514/1572295635032481863.png",
-          "game_tile_dark": "quests/1572085565795471514/1572295634902585416.png",
-          "logotype_light": "quests/1572085565795471514/1572295634977947698.png",
-          "logotype_dark": "quests/1572085565795471514/1572295634982277211.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Grand Theft Auto VI: Out Now",
-          "game_title": "GTAVI — Now Available",
-          "game_publisher": "Rockstar Games"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO": {
-              "type": "WATCH_VIDEO",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1572384460580589671/1572385981921755238_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572384460580589671/1572386036451905738.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1572384460580589671/1572385981921755238_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572384460580589671/1572386036451905738.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1572384460580589671/1572385981921755238.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572384460580589671/1572386036451905738.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            },
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1572384460580589671/1572385981921755238_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572384460580589671/1572386036451905738.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1572384460580589671/1572385981921755238_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572384460580589671/1572386036451905738.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1572384460580589671/1572385981921755238.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572384460580589671/1572386036451905738.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 3,
-              "sku_id": "1572317684375232582",
-              "asset": "quests/1572085565795471514/1572318700189786202.mp4",
-              "asset_video": null,
-              "messages": {
-                "name": "I HEART VICE CITY Avatar",
-                "name_with_article": "the I HEART VICE CITY Avatar",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "expires_at": "2027-02-05T01:00:00+00:00",
-              "expires_at_premium": null,
-              "expiration_mode": 3
-            }
-          ],
-          "rewards_expire_at": "2027-01-06T04:59:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.rockstargames.com/VI/PS5/editions",
-          "button_label": "Buy Now",
-          "subtitle": "GTAVI — Now Available"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiR3JhbmQgVGhlZnQgQXV0byBWSTogT3V0IE5vdyIsImdhbWVfdGl0bGUiOiJHVEFWSSDigJQgTm93IEF2YWlsYWJsZSIsImdhbWVfcHVibGlzaGVyIjoiUm9ja3N0YXIgR2FtZXMiLCJhcHBsaWNhdGlvbl9pZCI6IjE0NDUxNjA2NzY1MjI4NTY0NTgiLCJhcHBsaWNhdGlvbl9uYW1lIjoiR3JhbmQgVGhlZnQgQXV0byBWSSIsInN0YXJ0c19hdCI6IjIwMjYtMTEtMThUMjM6NTA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMi0wN1QwNDo1OTowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0wNlQwNDo1OTowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOm51bGwsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6bnVsbCwiZmVhdHVyZXMiOlsxNSw0NF0sInBsYXRmb3JtcyI6W10sInRhc2tzIjpbeyJrZXkiOiJXQVRDSF9WSURFTyIsInR5cGUiOiJXQVRDSF9WSURFTyIsInRhcmdldCI6Mjl9LHsia2V5IjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidHlwZSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInRhcmdldCI6Mjl9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTcyMDg1NTY1Nzk1NDcxNTE0LzE1NzIyOTU2MzQ4NjAzODAzNDEuanBnIiwiaGVyb192aWRlbyI6bnVsbH0=",
-      "starts_at": "2026-11-18T23:50:00+00:00",
-      "expires_at": "2026-12-07T04:59:00+00:00",
-      "sent_at": "2026-11-19T02:18:58.886Z",
-      "type": "updated",
-      "updated_at": "2026-11-23T01:25:38.502Z"
-    },
-    "1572379631632515254": {
-      "id": "1572379631632515254",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-18T23:50:00+00:00",
-        "expires_at": "2026-12-07T04:59:00+00:00",
-        "features": [
-          44,
-          15
-        ],
-        "application": {
-          "link": "https://www.rockstargames.com/VI/PS5/editions",
-          "id": "1445160676522856458",
-          "name": "Grand Theft Auto VI"
-        },
-        "assets": {
-          "hero": "quests/1572085565795471514/1572295634860380341.jpg",
-          "quest_bar_hero_blurhash": "lmgOJI5YmXd+VnaQenfPlveKWA==",
-          "quest_bar_hero": "quests/1572085565795471514/1572297459420373082.jpg",
-          "quest_bar_hero_video": "quests/1572379631632515254/1572660259665879200_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1572085565795471514/1572295635032481863.png",
-          "game_tile_dark": "quests/1572085565795471514/1572295634902585416.png",
-          "logotype_light": "quests/1572085565795471514/1572295634977947698.png",
-          "logotype_dark": "quests/1572085565795471514/1572295634982277211.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Grand Theft Auto VI: Out Now",
-          "game_title": "GTAVI — Now Available",
-          "game_publisher": "Rockstar Games"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO": {
-              "type": "WATCH_VIDEO",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1572379631632515254/1572380453137023138_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572379631632515254/1572380545214845018.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1572379631632515254/1572380453137023138_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572379631632515254/1572380545214845018.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1572379631632515254/1572380453137023138.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572379631632515254/1572380545214845018.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            },
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1572379631632515254/1572380453137023138_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572379631632515254/1572380545214845018.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1572379631632515254/1572380453137023138_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572379631632515254/1572380545214845018.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1572379631632515254/1572380453137023138.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572379631632515254/1572380545214845018.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 3,
-              "sku_id": "1572317684375232582",
-              "asset": "quests/1572085565795471514/1572318700189786202.mp4",
-              "asset_video": null,
-              "messages": {
-                "name": "I HEART VICE CITY Avatar",
-                "name_with_article": "the I HEART VICE CITY Avatar",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "expires_at": "2027-02-05T01:00:00+00:00",
-              "expires_at_premium": null,
-              "expiration_mode": 3
-            }
-          ],
-          "rewards_expire_at": "2027-01-06T04:59:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.rockstargames.com/VI/PS5/editions",
-          "button_label": "Buy Now",
-          "subtitle": "GTAVI — Now Available"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiR3JhbmQgVGhlZnQgQXV0byBWSTogT3V0IE5vdyIsImdhbWVfdGl0bGUiOiJHVEFWSSDigJQgTm93IEF2YWlsYWJsZSIsImdhbWVfcHVibGlzaGVyIjoiUm9ja3N0YXIgR2FtZXMiLCJhcHBsaWNhdGlvbl9pZCI6IjE0NDUxNjA2NzY1MjI4NTY0NTgiLCJhcHBsaWNhdGlvbl9uYW1lIjoiR3JhbmQgVGhlZnQgQXV0byBWSSIsInN0YXJ0c19hdCI6IjIwMjYtMTEtMThUMjM6NTA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMi0wN1QwNDo1OTowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0wNlQwNDo1OTowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOm51bGwsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6bnVsbCwiZmVhdHVyZXMiOlsxNSw0NF0sInBsYXRmb3JtcyI6W10sInRhc2tzIjpbeyJrZXkiOiJXQVRDSF9WSURFTyIsInR5cGUiOiJXQVRDSF9WSURFTyIsInRhcmdldCI6Mjl9LHsia2V5IjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidHlwZSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInRhcmdldCI6Mjl9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTcyMDg1NTY1Nzk1NDcxNTE0LzE1NzIyOTU2MzQ4NjAzODAzNDEuanBnIiwiaGVyb192aWRlbyI6bnVsbH0=",
-      "starts_at": "2026-11-18T23:50:00+00:00",
-      "expires_at": "2026-12-07T04:59:00+00:00",
-      "sent_at": "2026-11-19T02:19:00.292Z",
-      "type": "updated",
-      "updated_at": "2026-11-23T01:25:39.844Z"
-    },
-    "1553081116678819980": {
-      "id": "1553081116678819980",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-19T08:00:00+00:00",
-        "expires_at": "2026-12-07T04:59:00+00:00",
-        "features": [
-          44,
-          15
-        ],
-        "application": {
-          "link": "https://www.rockstargames.com/VI/PS5/editions",
-          "id": "1445160676522856458",
-          "name": "Grand Theft Auto VI"
-        },
-        "assets": {
-          "hero": "quests/1553081116678819980/1572299036508295168.jpg",
-          "quest_bar_hero_blurhash": "lmgOJI5YmXd+VnaQenfPlveKWA==",
-          "quest_bar_hero": "quests/1553081116678819980/1572299122453651476.jpg",
-          "quest_bar_hero_video": "quests/1553081116678819980/1572360786448351382_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1553081116678819980/1572299037313466530.png",
-          "game_tile_dark": "quests/1553081116678819980/1572299036218888353.png",
-          "logotype_light": "quests/1553081116678819980/1572299036302647316.png",
-          "logotype_dark": "quests/1553081116678819980/1572299036273148087.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Grand Theft Auto VI: Out Now",
-          "game_title": "GTAVI — Now Available",
-          "game_publisher": "Rockstar Games"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO": {
-              "type": "WATCH_VIDEO",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1553081116678819980/1572341087996219572_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1553081116678819980/1572397260866846731.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1553081116678819980/1572341087996219572_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1553081116678819980/1572397260866846731.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1553081116678819980/1572341087996219572.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1553081116678819980/1572397260866846731.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            },
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1553081116678819980/1572341087996219572_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1553081116678819980/1572397260866846731.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1553081116678819980/1572341087996219572_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1553081116678819980/1572397260866846731.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1553081116678819980/1572341087996219572.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1553081116678819980/1572397260866846731.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 3,
-              "sku_id": "1572317684375232582",
-              "asset": "quests/1553081116678819980/1572318109107355678.mp4",
-              "asset_video": null,
-              "messages": {
-                "name": "I HEART VICE CITY Avatar",
-                "name_with_article": "the I HEART VICE CITY Avatar",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "expires_at": "2027-02-05T01:00:00+00:00",
-              "expires_at_premium": null,
-              "expiration_mode": 3
-            }
-          ],
-          "rewards_expire_at": "2027-01-06T04:59:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.rockstargames.com/VI/PS5/editions",
-          "button_label": "Buy Now",
-          "subtitle": "GTAVI — Now Available"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiR3JhbmQgVGhlZnQgQXV0byBWSTogT3V0IE5vdyIsImdhbWVfdGl0bGUiOiJHVEFWSSDigJQgTm93IEF2YWlsYWJsZSIsImdhbWVfcHVibGlzaGVyIjoiUm9ja3N0YXIgR2FtZXMiLCJhcHBsaWNhdGlvbl9pZCI6IjE0NDUxNjA2NzY1MjI4NTY0NTgiLCJhcHBsaWNhdGlvbl9uYW1lIjoiR3JhbmQgVGhlZnQgQXV0byBWSSIsInN0YXJ0c19hdCI6IjIwMjYtMTEtMTlUMDg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMi0wN1QwNDo1OTowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0wNlQwNDo1OTowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOm51bGwsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6bnVsbCwiZmVhdHVyZXMiOlsxNSw0NF0sInBsYXRmb3JtcyI6W10sInRhc2tzIjpbeyJrZXkiOiJXQVRDSF9WSURFTyIsInR5cGUiOiJXQVRDSF9WSURFTyIsInRhcmdldCI6Mjl9LHsia2V5IjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidHlwZSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInRhcmdldCI6Mjl9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTUzMDgxMTE2Njc4ODE5OTgwLzE1NzIyOTkwMzY1MDgyOTUxNjguanBnIiwiaGVyb192aWRlbyI6bnVsbH0=",
-      "starts_at": "2026-11-19T08:00:00+00:00",
-      "expires_at": "2026-12-07T04:59:00+00:00",
-      "sent_at": "2026-11-19T11:13:22.048Z",
-      "type": "updated",
-      "updated_at": "2026-11-23T01:25:41.210Z"
-    },
     "1552773375133221027": {
       "id": "1552773375133221027",
       "config": {
@@ -12373,274 +11703,6 @@
       "expires_at": "2027-01-06T04:59:00+00:00",
       "sent_at": "2026-11-19T11:13:24.544Z",
       "type": "new"
-    },
-    "1572384885283233885": {
-      "id": "1572384885283233885",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-19T08:00:00+00:00",
-        "expires_at": "2026-12-07T04:59:00+00:00",
-        "features": [
-          44,
-          15
-        ],
-        "application": {
-          "link": "https://www.rockstargames.com/VI/PS5/editions",
-          "id": "1445160676522856458",
-          "name": "Grand Theft Auto VI"
-        },
-        "assets": {
-          "hero": "quests/1572085565795471514/1572295634860380341.jpg",
-          "quest_bar_hero_blurhash": "lmgOJI5YmXd+VnaQenfPlveKWA==",
-          "quest_bar_hero": "quests/1572085565795471514/1572297459420373082.jpg",
-          "quest_bar_hero_video": "quests/1572384885283233885/1572660274014457967_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1572085565795471514/1572295635032481863.png",
-          "game_tile_dark": "quests/1572085565795471514/1572295634902585416.png",
-          "logotype_light": "quests/1572085565795471514/1572295634977947698.png",
-          "logotype_dark": "quests/1572085565795471514/1572295634982277211.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Grand Theft Auto VI: Jetzt verfügbar",
-          "game_title": "GTAVI – Jetzt erhältlich",
-          "game_publisher": "Rockstar Games"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO": {
-              "type": "WATCH_VIDEO",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1572384885283233885/1572386133684387891_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572384885283233885/1572386116923826289.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1572384885283233885/1572386133684387891_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572384885283233885/1572386116923826289.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1572384885283233885/1572386133684387891.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572384885283233885/1572386116923826289.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            },
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1572384885283233885/1572386133684387891_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572384885283233885/1572386116923826289.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1572384885283233885/1572386133684387891_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572384885283233885/1572386116923826289.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1572384885283233885/1572386133684387891.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572384885283233885/1572386116923826289.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 3,
-              "sku_id": "1572317684375232582",
-              "asset": "quests/1572085565795471514/1572318700189786202.mp4",
-              "asset_video": null,
-              "messages": {
-                "name": "I HEART VICE CITY Avatar",
-                "name_with_article": "the I HEART VICE CITY Avatar",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "expires_at": "2027-02-05T01:00:00+00:00",
-              "expires_at_premium": null,
-              "expiration_mode": 3
-            }
-          ],
-          "rewards_expire_at": "2027-01-06T04:59:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.rockstargames.com/VI/PS5/editions",
-          "button_label": "Buy Now",
-          "subtitle": "GTAVI – Jetzt erhältlich"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiR3JhbmQgVGhlZnQgQXV0byBWSTogSmV0enQgdmVyZsO8Z2JhciIsImdhbWVfdGl0bGUiOiJHVEFWSSDigJMgSmV0enQgZXJow6RsdGxpY2giLCJnYW1lX3B1Ymxpc2hlciI6IlJvY2tzdGFyIEdhbWVzIiwiYXBwbGljYXRpb25faWQiOiIxNDQ1MTYwNjc2NTIyODU2NDU4IiwiYXBwbGljYXRpb25fbmFtZSI6IkdyYW5kIFRoZWZ0IEF1dG8gVkkiLCJzdGFydHNfYXQiOiIyMDI2LTExLTE5VDA4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTItMDdUMDQ6NTk6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMDZUMDQ6NTk6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjpudWxsLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTUsNDRdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiV0FUQ0hfVklERU8iLCJ0eXBlIjoiV0FUQ0hfVklERU8iLCJ0YXJnZXQiOjI5fSx7ImtleSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInR5cGUiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0YXJnZXQiOjI5fV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU3MjA4NTU2NTc5NTQ3MTUxNC8xNTcyMjk1NjM0ODYwMzgwMzQxLmpwZyIsImhlcm9fdmlkZW8iOm51bGx9",
-      "starts_at": "2026-11-19T08:00:00+00:00",
-      "expires_at": "2026-12-07T04:59:00+00:00",
-      "sent_at": "2026-11-19T11:13:29.761Z",
-      "type": "updated",
-      "updated_at": "2026-11-23T01:25:43.750Z"
-    },
-    "1572085565795471514": {
-      "id": "1572085565795471514",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-19T08:00:00+00:00",
-        "expires_at": "2026-12-07T04:59:00+00:00",
-        "features": [
-          44,
-          15
-        ],
-        "application": {
-          "link": "https://www.rockstargames.com/VI/PS5/editions",
-          "id": "1445160676522856458",
-          "name": "Grand Theft Auto VI"
-        },
-        "assets": {
-          "hero": "quests/1572085565795471514/1572295634860380341.jpg",
-          "quest_bar_hero_blurhash": "lmgOJI5YmXd+VnaQenfPlveKWA==",
-          "quest_bar_hero": "quests/1572085565795471514/1572297459420373082.jpg",
-          "quest_bar_hero_video": "quests/1572085565795471514/1572660241458532474_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1572085565795471514/1572295635032481863.png",
-          "game_tile_dark": "quests/1572085565795471514/1572295634902585416.png",
-          "logotype_light": "quests/1572085565795471514/1572295634977947698.png",
-          "logotype_dark": "quests/1572085565795471514/1572295634982277211.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Grand Theft Auto VI: Out Now",
-          "game_title": "GTAVI — Now Available",
-          "game_publisher": "Rockstar Games"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO": {
-              "type": "WATCH_VIDEO",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1572085565795471514/1572372914076917903_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572085565795471514/1572295746445901985.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1572085565795471514/1572372914076917903_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572085565795471514/1572295746445901985.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1572085565795471514/1572372914076917903.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572085565795471514/1572295746445901985.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            },
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1572085565795471514/1572372914076917903_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572085565795471514/1572295746445901985.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1572085565795471514/1572372914076917903_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572085565795471514/1572295746445901985.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1572085565795471514/1572372914076917903.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572085565795471514/1572295746445901985.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 3,
-              "sku_id": "1572317684375232582",
-              "asset": "quests/1572085565795471514/1572318700189786202.mp4",
-              "asset_video": null,
-              "messages": {
-                "name": "I HEART VICE CITY Avatar",
-                "name_with_article": "the I HEART VICE CITY Avatar",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "expires_at": "2027-02-05T01:00:00+00:00",
-              "expires_at_premium": null,
-              "expiration_mode": 3
-            }
-          ],
-          "rewards_expire_at": "2027-01-06T04:59:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.rockstargames.com/VI/PS5/editions",
-          "button_label": "Buy Now",
-          "subtitle": "GTAVI — Now Available"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiR3JhbmQgVGhlZnQgQXV0byBWSTogT3V0IE5vdyIsImdhbWVfdGl0bGUiOiJHVEFWSSDigJQgTm93IEF2YWlsYWJsZSIsImdhbWVfcHVibGlzaGVyIjoiUm9ja3N0YXIgR2FtZXMiLCJhcHBsaWNhdGlvbl9pZCI6IjE0NDUxNjA2NzY1MjI4NTY0NTgiLCJhcHBsaWNhdGlvbl9uYW1lIjoiR3JhbmQgVGhlZnQgQXV0byBWSSIsInN0YXJ0c19hdCI6IjIwMjYtMTEtMTlUMDg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMi0wN1QwNDo1OTowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0wNlQwNDo1OTowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOm51bGwsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6bnVsbCwiZmVhdHVyZXMiOlsxNSw0NF0sInBsYXRmb3JtcyI6W10sInRhc2tzIjpbeyJrZXkiOiJXQVRDSF9WSURFTyIsInR5cGUiOiJXQVRDSF9WSURFTyIsInRhcmdldCI6Mjl9LHsia2V5IjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidHlwZSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInRhcmdldCI6Mjl9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTcyMDg1NTY1Nzk1NDcxNTE0LzE1NzIyOTU2MzQ4NjAzODAzNDEuanBnIiwiaGVyb192aWRlbyI6bnVsbH0=",
-      "starts_at": "2026-11-19T08:00:00+00:00",
-      "expires_at": "2026-12-07T04:59:00+00:00",
-      "sent_at": "2026-11-19T11:13:31.335Z",
-      "type": "updated",
-      "updated_at": "2026-11-23T01:25:45.203Z"
     },
     "1557996162189893723": {
       "id": "1557996162189893723",
@@ -13220,228 +12282,6 @@
       "sent_at": "2026-11-23T11:55:11.498Z",
       "type": "new"
     },
-    "1556748274902368329": {
-      "id": "1556748274902368329",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-23T08:00:00+00:00",
-        "expires_at": "2026-12-07T07:59:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.netflix.com/title/81661161",
-          "id": "545364944258990091",
-          "name": "Discord"
-        },
-        "assets": {
-          "hero": "quests/1556748274902368329/1572053612509659217.jpg",
-          "quest_bar_hero_blurhash": "F/gFDICvgKKtSmlrlHltkHYFRw==",
-          "quest_bar_hero": "quests/1556748274902368329/1572052614890397746.jpg",
-          "quest_bar_hero_video": "quests/1556748274902368329/1572052705587892344_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1556748274902368329/1572052555389734982.png",
-          "game_tile_dark": "quests/1556748274902368329/1572052555389734982.png",
-          "logotype_light": "quests/1556748274902368329/1572052555280683168.png",
-          "logotype_dark": "quests/1556748274902368329/1572052555612033105.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "The Mosquito Bowl",
-          "game_title": "The Mosquito Bowl | Now playing on Netflix",
-          "game_publisher": "Netflix"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO": {
-              "type": "WATCH_VIDEO",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1556748274902368329/1572053529386819744_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1556748274902368329/1572657885744205905.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1556748274902368329/1572053529386819744_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1556748274902368329/1572657885744205905.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1556748274902368329/1572053529386819744.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1556748274902368329/1572657885744205905.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            },
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1556748274902368329/1572053528820580352_1080.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1556748274902368329/1572657885744205905.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1556748274902368329/1572053528820580352_720.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1556748274902368329/1572657885744205905.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1556748274902368329/1572053528820580352.m3u8",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1556748274902368329/1572657885744205905.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "200 Orbs",
-                "name_with_article": "200 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 200,
-              "premium_orb_quantity": 240
-            }
-          ],
-          "rewards_expire_at": "2027-01-06T07:59:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.netflix.com/title/81661161",
-          "button_label": "Watch Now",
-          "subtitle": "The Mosquito Bowl | Now playing on Netflix"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiVGhlIE1vc3F1aXRvIEJvd2wiLCJnYW1lX3RpdGxlIjoiVGhlIE1vc3F1aXRvIEJvd2wgfCBOb3cgcGxheWluZyBvbiBOZXRmbGl4IiwiZ2FtZV9wdWJsaXNoZXIiOiJOZXRmbGl4IiwiYXBwbGljYXRpb25faWQiOiI1NDUzNjQ5NDQyNTg5OTAwOTEiLCJhcHBsaWNhdGlvbl9uYW1lIjoiRGlzY29yZCIsInN0YXJ0c19hdCI6IjIwMjYtMTEtMjNUMDg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMi0wN1QwNzo1OTowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0wNlQwNzo1OTowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjIwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjoyNDAsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiV0FUQ0hfVklERU8iLCJ0eXBlIjoiV0FUQ0hfVklERU8iLCJ0YXJnZXQiOjI5fSx7ImtleSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInR5cGUiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0YXJnZXQiOjI5fV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU1Njc0ODI3NDkwMjM2ODMyOS8xNTcyMDUzNjEyNTA5NjU5MjE3LmpwZyIsImhlcm9fdmlkZW8iOm51bGx9",
-      "starts_at": "2026-11-23T08:00:00+00:00",
-      "expires_at": "2026-12-07T07:59:00+00:00",
-      "sent_at": "2026-11-23T23:29:48.912Z",
-      "type": "updated",
-      "updated_at": "2026-11-26T01:39:25.403Z"
-    },
-    "1554640018063098007": {
-      "id": "1554640018063098007",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-23T17:00:00+00:00",
-        "expires_at": "2026-12-07T07:59:00+00:00",
-        "features": [
-          27,
-          36,
-          15
-        ],
-        "application": {
-          "link": "https://www.violentnightmovie.com",
-          "id": "1556967295803330580",
-          "name": "[Prod] Red Snow"
-        },
-        "assets": {
-          "hero": "quests/1554640018063098007/1572734467792179303.jpg",
-          "quest_bar_hero_blurhash": "EAcOFIIKhXmIhYuLd3YFY5dQOQ==",
-          "quest_bar_hero": "quests/1554640018063098007/1572734360615002325.jpg",
-          "quest_bar_hero_video": "quests/1554640018063098007/1572734381817200701_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1554640018063098007/1572733294611796099.png",
-          "game_tile_dark": "quests/1554640018063098007/1572733294611796099.png",
-          "logotype_light": "quests/1554640018063098007/1572733448454545460.png",
-          "logotype_dark": "quests/1554640018063098007/1572733294573916342.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Violent Night 2",
-          "game_title": "In Theaters Now",
-          "game_publisher": "Universal Pictures"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "ACHIEVEMENT_IN_ACTIVITY": {
-              "type": "ACHIEVEMENT_IN_ACTIVITY",
-              "target": 5,
-              "applications": [
-                {
-                  "id": "1556967295803330580"
-                }
-              ],
-              "event_name": "progress",
-              "messages": {
-                "task_title": "Violent Night 2",
-                "task_description": "Defend the Mall to win 700 Orbs!"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "700 Orbs",
-                "name_with_article": "700 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 700,
-              "premium_orb_quantity": 840
-            }
-          ],
-          "rewards_expire_at": "2027-01-06T07:59:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.violentnightmovie.com",
-          "button_label": "Get Tickets",
-          "subtitle": "In Theaters Now"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiVmlvbGVudCBOaWdodCAyIiwiZ2FtZV90aXRsZSI6IkluIFRoZWF0ZXJzIE5vdyIsImdhbWVfcHVibGlzaGVyIjoiVW5pdmVyc2FsIFBpY3R1cmVzIiwiYXBwbGljYXRpb25faWQiOiIxNTU2OTY3Mjk1ODAzMzMwNTgwIiwiYXBwbGljYXRpb25fbmFtZSI6IltQcm9kXSBSZWQgU25vdyIsInN0YXJ0c19hdCI6IjIwMjYtMTEtMjNUMTc6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMi0wN1QwNzo1OTowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0wNlQwNzo1OTowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjcwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5Ijo4NDAsImZlYXR1cmVzIjpbMTUsMjcsMzZdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiQUNISUVWRU1FTlRfSU5fQUNUSVZJVFkiLCJ0eXBlIjoiQUNISUVWRU1FTlRfSU5fQUNUSVZJVFkiLCJ0YXJnZXQiOjV9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTU0NjQwMDE4MDYzMDk4MDA3LzE1NzI3MzQ0Njc3OTIxNzkzMDMuanBnIiwiaGVyb192aWRlbyI6bnVsbH0=",
-      "starts_at": "2026-11-23T17:00:00+00:00",
-      "expires_at": "2026-12-07T07:59:00+00:00",
-      "sent_at": "2026-11-23T23:29:50.439Z",
-      "type": "updated",
-      "updated_at": "2026-12-04T20:25:22.051Z"
-    },
     "1554250694930858026": {
       "id": "1554250694930858026",
       "config": {
@@ -13532,98 +12372,6 @@
       "expires_at": "2027-01-31T01:00:00+00:00",
       "sent_at": "2026-11-23T23:29:52.002Z",
       "type": "new"
-    },
-    "1569441320681083014": {
-      "id": "1569441320681083014",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-23T17:00:00+00:00",
-        "expires_at": "2026-12-07T07:59:00+00:00",
-        "features": [
-          27,
-          36,
-          15
-        ],
-        "application": {
-          "link": "https://www.universalpictures.co.uk/movies/violent-night-2/",
-          "id": "1556967295803330580",
-          "name": "[Prod] Red Snow"
-        },
-        "assets": {
-          "hero": "quests/1569441320681083014/1574471434825236723.jpg",
-          "quest_bar_hero_blurhash": "EAcOFIIKhXmIhYuLd3YFY5dQOQ==",
-          "quest_bar_hero": "quests/1569441320681083014/1573055096177303645.jpg",
-          "quest_bar_hero_video": "quests/1569441320681083014/1573055132080279775_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1569441320681083014/1573055056201392249.jpg",
-          "game_tile_dark": "quests/1569441320681083014/1573055056201392249.jpg",
-          "logotype_light": "quests/1569441320681083014/1573054733554290758.png",
-          "logotype_dark": "quests/1569441320681083014/1573054801426514010.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Violent Night 2",
-          "game_title": "In Cinemas Now",
-          "game_publisher": "Universal Pictures"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "ACHIEVEMENT_IN_ACTIVITY": {
-              "type": "ACHIEVEMENT_IN_ACTIVITY",
-              "target": 5,
-              "applications": [
-                {
-                  "id": "1556967295803330580"
-                }
-              ],
-              "event_name": "progress",
-              "messages": {
-                "task_title": "Violent Night 2",
-                "task_description": "Defend the Mall to win 700 Orbs!"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "700 Orbs",
-                "name_with_article": "700 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 700,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2027-01-06T07:59:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.universalpictures.co.uk/movies/violent-night-2/",
-          "button_label": "Learn More",
-          "subtitle": "In Cinemas Now"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiVmlvbGVudCBOaWdodCAyIiwiZ2FtZV90aXRsZSI6IkluIENpbmVtYXMgTm93IiwiZ2FtZV9wdWJsaXNoZXIiOiJVbml2ZXJzYWwgUGljdHVyZXMiLCJhcHBsaWNhdGlvbl9pZCI6IjE1NTY5NjcyOTU4MDMzMzA1ODAiLCJhcHBsaWNhdGlvbl9uYW1lIjoiW1Byb2RdIFJlZCBTbm93Iiwic3RhcnRzX2F0IjoiMjAyNi0xMS0yM1QxNzowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI2LTEyLTA3VDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAxLTA2VDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6NzAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTUsMjcsMzZdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiQUNISUVWRU1FTlRfSU5fQUNUSVZJVFkiLCJ0eXBlIjoiQUNISUVWRU1FTlRfSU5fQUNUSVZJVFkiLCJ0YXJnZXQiOjV9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTY5NDQxMzIwNjgxMDgzMDE0LzE1NzQ0NzE0MzQ4MjUyMzY3MjMuanBnIiwiaGVyb192aWRlbyI6bnVsbH0=",
-      "starts_at": "2026-11-23T17:00:00+00:00",
-      "expires_at": "2026-12-07T07:59:00+00:00",
-      "sent_at": "2026-11-23T23:29:53.487Z",
-      "type": "updated",
-      "updated_at": "2026-12-04T20:25:24.174Z"
     },
     "1565840089576251403": {
       "id": "1565840089576251403",
@@ -14549,98 +13297,6 @@
       "expires_at": "2026-12-30T01:00:00+00:00",
       "sent_at": "2026-11-23T23:30:07.078Z",
       "type": "new"
-    },
-    "1567608233445695689": {
-      "id": "1567608233445695689",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-23T17:00:00+00:00",
-        "expires_at": "2026-12-07T07:59:00+00:00",
-        "features": [
-          27,
-          36,
-          15
-        ],
-        "application": {
-          "link": "https://www.violentnightmovie.ca/",
-          "id": "1556967295803330580",
-          "name": "[Prod] Red Snow"
-        },
-        "assets": {
-          "hero": "quests/1567608233445695689/1572737163458650203.jpg",
-          "quest_bar_hero_blurhash": "EAcOFIIKhXmIhYuLd3YFY5dQOQ==",
-          "quest_bar_hero": "quests/1567608233445695689/1572736826467295263.jpg",
-          "quest_bar_hero_video": "quests/1567608233445695689/1572737091123806369_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1567608233445695689/1572736826802839723.png",
-          "game_tile_dark": "quests/1567608233445695689/1572736826802839723.png",
-          "logotype_light": "quests/1567608233445695689/1572737044524965888.png",
-          "logotype_dark": "quests/1567608233445695689/1572736826291130570.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Violent Night 2",
-          "game_title": "In Theatres Now",
-          "game_publisher": "Universal Pictures"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "ACHIEVEMENT_IN_ACTIVITY": {
-              "type": "ACHIEVEMENT_IN_ACTIVITY",
-              "target": 5,
-              "applications": [
-                {
-                  "id": "1556967295803330580"
-                }
-              ],
-              "event_name": "progress",
-              "messages": {
-                "task_title": "Violent Night 2",
-                "task_description": "Defend the Mall to win 700 Orbs!"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "700 Orbs",
-                "name_with_article": "700 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 700,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2027-01-06T07:59:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.violentnightmovie.ca/",
-          "button_label": "Get Tickets",
-          "subtitle": "In Theatres Now"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiVmlvbGVudCBOaWdodCAyIiwiZ2FtZV90aXRsZSI6IkluIFRoZWF0cmVzIE5vdyIsImdhbWVfcHVibGlzaGVyIjoiVW5pdmVyc2FsIFBpY3R1cmVzIiwiYXBwbGljYXRpb25faWQiOiIxNTU2OTY3Mjk1ODAzMzMwNTgwIiwiYXBwbGljYXRpb25fbmFtZSI6IltQcm9kXSBSZWQgU25vdyIsInN0YXJ0c19hdCI6IjIwMjYtMTEtMjNUMTc6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMi0wN1QwNzo1OTowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0wNlQwNzo1OTowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjcwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjpudWxsLCJmZWF0dXJlcyI6WzE1LDI3LDM2XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IkFDSElFVkVNRU5UX0lOX0FDVElWSVRZIiwidHlwZSI6IkFDSElFVkVNRU5UX0lOX0FDVElWSVRZIiwidGFyZ2V0Ijo1fV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU2NzYwODIzMzQ0NTY5NTY4OS8xNTcyNzM3MTYzNDU4NjUwMjAzLmpwZyIsImhlcm9fdmlkZW8iOm51bGx9",
-      "starts_at": "2026-11-23T17:00:00+00:00",
-      "expires_at": "2026-12-07T07:59:00+00:00",
-      "sent_at": "2026-11-24T08:48:30.895Z",
-      "type": "updated",
-      "updated_at": "2026-12-05T11:34:17.287Z"
     },
     "1552776617640722593": {
       "id": "1552776617640722593",
@@ -18685,13 +17341,13 @@
       "id": "1572289617493893211",
       "config": {
         "config_version": 2,
-        "starts_at": "2026-12-04T16:25:00+00:00",
+        "starts_at": "2026-12-07T03:00:00+00:00",
         "expires_at": "2026-12-08T22:59:00+00:00",
         "features": [
           15
         ],
         "application": {
-          "link": "https://open.spotify.com/presents/party",
+          "link": "https://open.spotify.com/wrapped",
           "id": "545364944258990091",
           "name": "Discord"
         },
@@ -18800,16 +17456,17 @@
         },
         "share_policy": "shareable_everywhere",
         "cta_config": {
-          "link": "https://open.spotify.com/presents/party",
+          "link": "https://open.spotify.com/wrapped",
           "button_label": "View More",
           "subtitle": "L’heure des révélations a sonné. Découvre ton Wrapped 2026"
         }
       },
-      "hash": "eyJxdWVzdF9uYW1lIjoiU3BvdGlmeSBXcmFwcGVkIiwiZ2FtZV90aXRsZSI6IkzigJloZXVyZSBkZXMgcsOpdsOpbGF0aW9ucyBhIHNvbm7DqS4gRMOpY291dnJlIHRvbiBXcmFwcGVkIDIwMjYiLCJnYW1lX3B1Ymxpc2hlciI6IlNwb3RpZnkiLCJhcHBsaWNhdGlvbl9pZCI6IjU0NTM2NDk0NDI1ODk5MDA5MSIsImFwcGxpY2F0aW9uX25hbWUiOiJEaXNjb3JkIiwic3RhcnRzX2F0IjoiMjAyNi0xMi0wNFQxNjoyNTowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI2LTEyLTA4VDIyOjU5OjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAxLTA3VDIyOjU5OjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6MjAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiV0FUQ0hfVklERU8iLCJ0eXBlIjoiV0FUQ0hfVklERU8iLCJ0YXJnZXQiOjI5fSx7ImtleSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInR5cGUiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0YXJnZXQiOjI5fV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU3MjI4OTYxNzQ5Mzg5MzIxMS8xNTc2OTgwMTM4NjQwNTQ3OTMwLmpwZyIsImhlcm9fdmlkZW8iOiJxdWVzdHMvMTU3MjI4OTYxNzQ5Mzg5MzIxMS8xNTc3NzI5NDk1NzgyMjYwOTQ3XzcyMC5tcDQifQ==",
+      "hash": "eyJxdWVzdF9uYW1lIjoiU3BvdGlmeSBXcmFwcGVkIiwiZ2FtZV90aXRsZSI6IkzigJloZXVyZSBkZXMgcsOpdsOpbGF0aW9ucyBhIHNvbm7DqS4gRMOpY291dnJlIHRvbiBXcmFwcGVkIDIwMjYiLCJnYW1lX3B1Ymxpc2hlciI6IlNwb3RpZnkiLCJhcHBsaWNhdGlvbl9pZCI6IjU0NTM2NDk0NDI1ODk5MDA5MSIsImFwcGxpY2F0aW9uX25hbWUiOiJEaXNjb3JkIiwic3RhcnRzX2F0IjoiMjAyNi0xMi0wN1QwMzowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI2LTEyLTA4VDIyOjU5OjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAxLTA3VDIyOjU5OjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6MjAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiV0FUQ0hfVklERU8iLCJ0eXBlIjoiV0FUQ0hfVklERU8iLCJ0YXJnZXQiOjI5fSx7ImtleSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInR5cGUiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0YXJnZXQiOjI5fV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU3MjI4OTYxNzQ5Mzg5MzIxMS8xNTc2OTgwMTM4NjQwNTQ3OTMwLmpwZyIsImhlcm9fdmlkZW8iOiJxdWVzdHMvMTU3MjI4OTYxNzQ5Mzg5MzIxMS8xNTc3NzI5NDk1NzgyMjYwOTQ3XzcyMC5tcDQifQ==",
       "starts_at": "2026-12-04T16:25:00+00:00",
-      "expires_at": "2027-01-07T22:59:00+00:00",
+      "expires_at": "2026-12-08T22:59:00+00:00",
       "sent_at": "2026-12-04T20:25:16.938Z",
-      "type": "new"
+      "type": "updated",
+      "updated_at": "2026-12-07T12:47:47.924Z"
     },
     "1557221926944899082": {
       "id": "1557221926944899082",
@@ -19944,7 +18601,91 @@
       "expires_at": "2027-01-17T01:00:00+00:00",
       "sent_at": "2026-12-07T02:17:54.939Z",
       "type": "new"
+    },
+    "1570871831999807669": {
+      "id": "1570871831999807669",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-06T18:00:00+00:00",
+        "expires_at": "2026-12-18T01:00:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://www.roblox.com/id/games/120189115846709/TTK-Testinggsrbx=1&ad_name=I8ZHUH3B",
+          "id": "363445589247131668",
+          "name": "Roblox"
+        },
+        "assets": {
+          "hero": "quests/1570871831999807669/1578129766324641903.jpg",
+          "hero_video": "quests/1570871831999807669/1578129848109375568_720.mp4",
+          "quest_bar_hero_blurhash": "yxcGIohgVqaJZ2d5b5j5h5g=",
+          "quest_bar_hero": "quests/1570871831999807669/1578129766324641903.jpg",
+          "quest_bar_hero_video": "quests/1570871831999807669/1578129848109375568_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1555736600657395752/1562927942093381715.png",
+          "game_tile_dark": "quests/1555736600657395752/1562927942059688097.png",
+          "logotype_light": "quests/1570871831999807669/1578189806670708807.png",
+          "logotype_dark": "quests/1570871831999807669/1578189807035617380.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Pengujian TTK",
+          "game_title": "Pengujian TTK on Roblox",
+          "game_publisher": "ROBLOX"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "PLAY_ON_DESKTOP": {
+              "type": "PLAY_ON_DESKTOP",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "363445589247131668"
+                }
+              ]
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": null
+            }
+          ],
+          "rewards_expire_at": "2027-01-17T01:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.roblox.com/id/games/120189115846709/TTK-Testinggsrbx=1&ad_name=I8ZHUH3B",
+          "button_label": "Play Now"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiUGVuZ3VqaWFuIFRUSyIsImdhbWVfdGl0bGUiOiJQZW5ndWppYW4gVFRLIG9uIFJvYmxveCIsImdhbWVfcHVibGlzaGVyIjoiUk9CTE9YIiwiYXBwbGljYXRpb25faWQiOiIzNjM0NDU1ODkyNDcxMzE2NjgiLCJhcHBsaWNhdGlvbl9uYW1lIjoiUm9ibG94Iiwic3RhcnRzX2F0IjoiMjAyNi0xMi0wNlQxODowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI2LTEyLTE4VDAxOjAwOjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAxLTE3VDAxOjAwOjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6NzAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOlsiUEMiXSwidGFza3MiOlt7ImtleSI6IlBMQVlfT05fREVTS1RPUCIsInR5cGUiOiJQTEFZX09OX0RFU0tUT1AiLCJ0YXJnZXQiOjkwMH1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NzA4NzE4MzE5OTk4MDc2NjkvMTU3ODEyOTc2NjMyNDY0MTkwMy5qcGciLCJoZXJvX3ZpZGVvIjoicXVlc3RzLzE1NzA4NzE4MzE5OTk4MDc2NjkvMTU3ODEyOTg0ODEwOTM3NTU2OF83MjAubXA0In0=",
+      "starts_at": "2026-12-06T18:00:00+00:00",
+      "expires_at": "2027-01-17T01:00:00+00:00",
+      "sent_at": "2026-12-07T12:47:46.540Z",
+      "type": "new"
     }
   },
-  "last_check": "2026-12-07T02:17:56.052Z"
+  "last_check": "2026-12-07T12:47:49.037Z"
 }
