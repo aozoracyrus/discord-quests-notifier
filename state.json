@@ -128,136 +128,6 @@
       "sent_at": "2026-11-08T06:35:35.735Z",
       "type": "new"
     },
-    "1557974434269364336": {
-      "id": "1557974434269364336",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-10-26T17:00:00+00:00",
-        "expires_at": "2026-11-09T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.searchlightpictures.com/wild-horse-nine?utm_source=Searchlight&utm_medium=Discord&utm_campaign=WildHorseNine#get-tickets",
-          "id": "545364944258990091",
-          "name": "Discord"
-        },
-        "assets": {
-          "hero": "quests/1557974434269364336/1563239403139371089.jpg",
-          "hero_video": "quests/1557974434269364336/1562657492037541888_720.mp4",
-          "quest_bar_hero_blurhash": "Y0sKKoK8dGtPlmlp/1rXfQg=",
-          "quest_bar_hero": "quests/1557974434269364336/1563239403139371089.jpg",
-          "quest_bar_hero_video": "quests/1557974434269364336/1562657492037541888_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1555688599184211998/1555698993206657106.png",
-          "game_tile_dark": "quests/1555688599184211998/1555698993206657106.png",
-          "logotype_light": "quests/1555688599184211998/1557824708144005120.png",
-          "logotype_dark": "quests/1555688599184211998/1557824708102328441.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Wild Horse Nine",
-          "game_title": "NOW PLAYING ONLY IN THEATERS",
-          "game_publisher": "Searchlight Pictures"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO": {
-              "type": "WATCH_VIDEO",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1557974434269364336/1563269971621187644_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1557974434269364336/1564333553951703151.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1557974434269364336/1563269971621187644_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1557974434269364336/1564333553951703151.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1557974434269364336/1563269971621187644.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1557974434269364336/1564333553951703151.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            },
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1557974434269364336/1563269971302424667_1080.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1557974434269364336/1564333553951703151.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1557974434269364336/1563269971302424667_720.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1557974434269364336/1564333553951703151.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1557974434269364336/1563269971302424667.m3u8",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1557974434269364336/1564333553951703151.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "200 Orbs",
-                "name_with_article": "200 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 200,
-              "premium_orb_quantity": 240
-            }
-          ],
-          "rewards_expire_at": "2026-12-09T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.searchlightpictures.com/wild-horse-nine?utm_source=Searchlight&utm_medium=Discord&utm_campaign=WildHorseNine#get-tickets",
-          "button_label": "Get Tickets",
-          "subtitle": "NOW PLAYING ONLY IN THEATERS"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiV2lsZCBIb3JzZSBOaW5lIiwiZ2FtZV90aXRsZSI6Ik5PVyBQTEFZSU5HIE9OTFkgSU4gVEhFQVRFUlMiLCJnYW1lX3B1Ymxpc2hlciI6IlNlYXJjaGxpZ2h0IFBpY3R1cmVzIiwiYXBwbGljYXRpb25faWQiOiI1NDUzNjQ5NDQyNTg5OTAwOTEiLCJhcHBsaWNhdGlvbl9uYW1lIjoiRGlzY29yZCIsInN0YXJ0c19hdCI6IjIwMjYtMTAtMjZUMTc6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMS0wOVQwMTowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNi0xMi0wOVQwMTowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjIwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjoyNDAsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiV0FUQ0hfVklERU8iLCJ0eXBlIjoiV0FUQ0hfVklERU8iLCJ0YXJnZXQiOjI5fSx7ImtleSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInR5cGUiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0YXJnZXQiOjI5fV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU1Nzk3NDQzNDI2OTM2NDMzNi8xNTYzMjM5NDAzMTM5MzcxMDg5LmpwZyIsImhlcm9fdmlkZW8iOiJxdWVzdHMvMTU1Nzk3NDQzNDI2OTM2NDMzNi8xNTYyNjU3NDkyMDM3NTQxODg4XzcyMC5tcDQifQ==",
-      "starts_at": "2026-10-26T17:00:00+00:00",
-      "expires_at": "2026-12-09T01:00:00+00:00",
-      "sent_at": "2026-11-08T06:35:37.028Z",
-      "type": "new"
-    },
     "1565598409891651604": {
       "id": "1565598409891651604",
       "config": {
@@ -13485,98 +13355,6 @@
       "sent_at": "2026-11-24T23:28:40.584Z",
       "type": "new"
     },
-    "1554219417762664488": {
-      "id": "1554219417762664488",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-24T17:45:00+00:00",
-        "expires_at": "2026-12-08T07:59:00+00:00",
-        "features": [
-          27,
-          36,
-          15
-        ],
-        "application": {
-          "link": "https://www.universalpictures.es/micro/licantropo#iframe1",
-          "id": "1550095387505860719",
-          "name": "[Prod] Full-moon"
-        },
-        "assets": {
-          "hero": "quests/1554219417762664488/1574499187222118471.jpg",
-          "quest_bar_hero_blurhash": "TucJFIJIVneAiYl6hoiXf3X5SA==",
-          "quest_bar_hero": "quests/1554219417762664488/1574499142493937674.jpg",
-          "quest_bar_hero_video": "quests/1554219417762664488/1574499250635800736_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1554219417762664488/1574499142582145114.png",
-          "game_tile_dark": "quests/1554219417762664488/1574499142582145114.png",
-          "logotype_light": "quests/1554219417762664488/1574499187209277540.png",
-          "logotype_dark": "quests/1554219417762664488/1574499187662528655.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Licántropo",
-          "game_title": "¡8 de enero exclusivamente en cines!",
-          "game_publisher": "Universal Pictures"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "ACHIEVEMENT_IN_ACTIVITY": {
-              "type": "ACHIEVEMENT_IN_ACTIVITY",
-              "target": 5,
-              "applications": [
-                {
-                  "id": "1550095387505860719"
-                }
-              ],
-              "event_name": "progress",
-              "messages": {
-                "task_title": "[Prod] Full-moon",
-                "task_description": "¡Encuentra pruebas de que el licántropo existe y gana 700 Discord Orbs!"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "700 Orbs",
-                "name_with_article": "700 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 700,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2027-01-07T07:59:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.universalpictures.es/micro/licantropo#iframe1",
-          "button_label": "Learn More",
-          "subtitle": "¡8 de enero exclusivamente en cines!"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiTGljw6FudHJvcG8iLCJnYW1lX3RpdGxlIjoiwqE4IGRlIGVuZXJvIGV4Y2x1c2l2YW1lbnRlIGVuIGNpbmVzISIsImdhbWVfcHVibGlzaGVyIjoiVW5pdmVyc2FsIFBpY3R1cmVzIiwiYXBwbGljYXRpb25faWQiOiIxNTUwMDk1Mzg3NTA1ODYwNzE5IiwiYXBwbGljYXRpb25fbmFtZSI6IltQcm9kXSBGdWxsLW1vb24iLCJzdGFydHNfYXQiOiIyMDI2LTExLTI0VDE3OjQ1OjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTItMDhUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMDdUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5Ijo3MDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6bnVsbCwiZmVhdHVyZXMiOlsxNSwyNywzNl0sInBsYXRmb3JtcyI6W10sInRhc2tzIjpbeyJrZXkiOiJBQ0hJRVZFTUVOVF9JTl9BQ1RJVklUWSIsInR5cGUiOiJBQ0hJRVZFTUVOVF9JTl9BQ1RJVklUWSIsInRhcmdldCI6NX1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NTQyMTk0MTc3NjI2NjQ0ODgvMTU3NDQ5OTE4NzIyMjExODQ3MS5qcGciLCJoZXJvX3ZpZGVvIjpudWxsfQ==",
-      "starts_at": "2026-11-24T17:45:00+00:00",
-      "expires_at": "2026-12-08T07:59:00+00:00",
-      "sent_at": "2026-11-24T23:28:42.102Z",
-      "type": "updated",
-      "updated_at": "2026-12-01T14:45:43.220Z"
-    },
     "1557482279519920238": {
       "id": "1557482279519920238",
       "config": {
@@ -14075,7 +13853,7 @@
       "config": {
         "config_version": 2,
         "starts_at": "2026-11-25T18:00:00+00:00",
-        "expires_at": "2026-12-09T01:00:00+00:00",
+        "expires_at": "2026-12-16T01:00:00+00:00",
         "features": [
           44,
           15
@@ -14156,7 +13934,7 @@
               "premium_orb_quantity": 240
             }
           ],
-          "rewards_expire_at": "2027-01-08T01:00:00+00:00",
+          "rewards_expire_at": "2027-01-15T01:00:00+00:00",
           "platforms": [
             0
           ]
@@ -14173,12 +13951,12 @@
           "button_label": "Play Now"
         }
       },
-      "hash": "eyJxdWVzdF9uYW1lIjoiTU9OT1BPTFkgR08hIiwiZ2FtZV90aXRsZSI6Ik1PTk9QT0xZIEdPISIsImdhbWVfcHVibGlzaGVyIjoiU2NvcGVseSIsImFwcGxpY2F0aW9uX2lkIjoiNTQ1MzY0OTQ0MjU4OTkwMDkxIiwiYXBwbGljYXRpb25fbmFtZSI6IkRpc2NvcmQiLCJzdGFydHNfYXQiOiIyMDI2LTExLTI1VDE4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTItMDlUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMDhUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjoyMDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6MjQwLCJmZWF0dXJlcyI6WzE1LDQ0XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInR5cGUiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0YXJnZXQiOjMzfV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU3NDU3MTg1NDY3NTQ0NzgwOC8xNTc1MjA1NTgzODU2ODY5NTI2LmpwZyIsImhlcm9fdmlkZW8iOiJxdWVzdHMvMTU3NDU3MTg1NDY3NTQ0NzgwOC8xNTc0NTc0MDUwNjM2NzI2NDM0XzcyMC5tcDQifQ==",
+      "hash": "eyJxdWVzdF9uYW1lIjoiTU9OT1BPTFkgR08hIiwiZ2FtZV90aXRsZSI6Ik1PTk9QT0xZIEdPISIsImdhbWVfcHVibGlzaGVyIjoiU2NvcGVseSIsImFwcGxpY2F0aW9uX2lkIjoiNTQ1MzY0OTQ0MjU4OTkwMDkxIiwiYXBwbGljYXRpb25fbmFtZSI6IkRpc2NvcmQiLCJzdGFydHNfYXQiOiIyMDI2LTExLTI1VDE4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTItMTZUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMTVUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjoyMDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6MjQwLCJmZWF0dXJlcyI6WzE1LDQ0XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInR5cGUiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0YXJnZXQiOjMzfV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU3NDU3MTg1NDY3NTQ0NzgwOC8xNTc1MjA1NTgzODU2ODY5NTI2LmpwZyIsImhlcm9fdmlkZW8iOiJxdWVzdHMvMTU3NDU3MTg1NDY3NTQ0NzgwOC8xNTc0NTc0MDUwNjM2NzI2NDM0XzcyMC5tcDQifQ==",
       "starts_at": "2026-11-25T18:00:00+00:00",
-      "expires_at": "2026-12-09T01:00:00+00:00",
+      "expires_at": "2026-12-16T01:00:00+00:00",
       "sent_at": "2026-11-26T01:39:15.019Z",
       "type": "updated",
-      "updated_at": "2026-12-01T14:45:44.496Z"
+      "updated_at": "2026-12-09T03:20:53.917Z"
     },
     "1574931205567029269": {
       "id": "1574931205567029269",
@@ -17027,7 +16805,7 @@
       "config": {
         "config_version": 2,
         "starts_at": "2026-12-04T16:25:00+00:00",
-        "expires_at": "2026-12-08T22:59:00+00:00",
+        "expires_at": "2026-12-09T22:59:00+00:00",
         "features": [
           15
         ],
@@ -17134,7 +16912,7 @@
               "premium_orb_quantity": null
             }
           ],
-          "rewards_expire_at": "2027-01-07T22:59:00+00:00",
+          "rewards_expire_at": "2027-01-08T22:59:00+00:00",
           "platforms": [
             0
           ]
@@ -17146,12 +16924,12 @@
           "subtitle": "L’heure des révélations a sonné. Découvre ton Wrapped 2026"
         }
       },
-      "hash": "eyJxdWVzdF9uYW1lIjoiU3BvdGlmeSBXcmFwcGVkIiwiZ2FtZV90aXRsZSI6IkzigJloZXVyZSBkZXMgcsOpdsOpbGF0aW9ucyBhIHNvbm7DqS4gRMOpY291dnJlIHRvbiBXcmFwcGVkIDIwMjYiLCJnYW1lX3B1Ymxpc2hlciI6IlNwb3RpZnkiLCJhcHBsaWNhdGlvbl9pZCI6IjU0NTM2NDk0NDI1ODk5MDA5MSIsImFwcGxpY2F0aW9uX25hbWUiOiJEaXNjb3JkIiwic3RhcnRzX2F0IjoiMjAyNi0xMi0wNFQxNjoyNTowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI2LTEyLTA4VDIyOjU5OjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAxLTA3VDIyOjU5OjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6MjAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiV0FUQ0hfVklERU8iLCJ0eXBlIjoiV0FUQ0hfVklERU8iLCJ0YXJnZXQiOjI5fSx7ImtleSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInR5cGUiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0YXJnZXQiOjI5fV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU3MjI4OTYxNzQ5Mzg5MzIxMS8xNTc2OTgwMTM4NjQwNTQ3OTMwLmpwZyIsImhlcm9fdmlkZW8iOiJxdWVzdHMvMTU3MjI4OTYxNzQ5Mzg5MzIxMS8xNTc3NzI5NDk1NzgyMjYwOTQ3XzcyMC5tcDQifQ==",
+      "hash": "eyJxdWVzdF9uYW1lIjoiU3BvdGlmeSBXcmFwcGVkIiwiZ2FtZV90aXRsZSI6IkzigJloZXVyZSBkZXMgcsOpdsOpbGF0aW9ucyBhIHNvbm7DqS4gRMOpY291dnJlIHRvbiBXcmFwcGVkIDIwMjYiLCJnYW1lX3B1Ymxpc2hlciI6IlNwb3RpZnkiLCJhcHBsaWNhdGlvbl9pZCI6IjU0NTM2NDk0NDI1ODk5MDA5MSIsImFwcGxpY2F0aW9uX25hbWUiOiJEaXNjb3JkIiwic3RhcnRzX2F0IjoiMjAyNi0xMi0wNFQxNjoyNTowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI2LTEyLTA5VDIyOjU5OjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAxLTA4VDIyOjU5OjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6MjAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiV0FUQ0hfVklERU8iLCJ0eXBlIjoiV0FUQ0hfVklERU8iLCJ0YXJnZXQiOjI5fSx7ImtleSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInR5cGUiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0YXJnZXQiOjI5fV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU3MjI4OTYxNzQ5Mzg5MzIxMS8xNTc2OTgwMTM4NjQwNTQ3OTMwLmpwZyIsImhlcm9fdmlkZW8iOiJxdWVzdHMvMTU3MjI4OTYxNzQ5Mzg5MzIxMS8xNTc3NzI5NDk1NzgyMjYwOTQ3XzcyMC5tcDQifQ==",
       "starts_at": "2026-12-04T16:25:00+00:00",
-      "expires_at": "2026-12-08T22:59:00+00:00",
+      "expires_at": "2026-12-09T22:59:00+00:00",
       "sent_at": "2026-12-04T20:25:16.938Z",
       "type": "updated",
-      "updated_at": "2026-12-08T04:01:30.902Z"
+      "updated_at": "2026-12-09T03:20:57.078Z"
     },
     "1557221926944899082": {
       "id": "1557221926944899082",
@@ -17273,33 +17051,6 @@
         },
         "task_config_v2": {
           "tasks": {
-            "WATCH_VIDEO": {
-              "type": "WATCH_VIDEO",
-              "target": 59,
-              "assets": {
-                "video": {
-                  "url": "quests/1570625271126818867/1576995541106294916_1080.mp4",
-                  "width": 607,
-                  "height": 1080,
-                  "thumbnail": "quests/1570625271126818867/1574251393341063268.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1570625271126818867/1576995541106294916_720.mp4",
-                  "width": 607,
-                  "height": 1080,
-                  "thumbnail": "quests/1570625271126818867/1574251393341063268.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1570625271126818867/1576995541106294916.m3u8",
-                  "width": 607,
-                  "height": 1080,
-                  "thumbnail": "quests/1570625271126818867/1574251393341063268.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            },
             "WATCH_VIDEO_ON_MOBILE": {
               "type": "WATCH_VIDEO_ON_MOBILE",
               "target": 59,
@@ -17357,15 +17108,22 @@
         },
         "share_policy": "shareable_everywhere",
         "cta_config": {
+          "android": {
+            "android_app_id": "com.HoYoverse.Planet"
+          },
+          "ios": {
+            "ios_app_id": "6776621908"
+          },
           "link": "https://hoyo.link/TfThzIDP7",
           "button_label": "Download"
         }
       },
-      "hash": "eyJxdWVzdF9uYW1lIjoiUGV0aXQgUGxhbmV0IE9mZmljaWFsIExhdW5jaCIsImdhbWVfdGl0bGUiOiJQZXRpdCBQbGFuZXQiLCJnYW1lX3B1Ymxpc2hlciI6IkhvWW92ZXJzZSIsImFwcGxpY2F0aW9uX2lkIjoiNTQ1MzY0OTQ0MjU4OTkwMDkxIiwiYXBwbGljYXRpb25fbmFtZSI6IkRpc2NvcmQiLCJzdGFydHNfYXQiOiIyMDI2LTEyLTA0VDE3OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjctMDEtMDFUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMzFUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjpudWxsLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiV0FUQ0hfVklERU8iLCJ0eXBlIjoiV0FUQ0hfVklERU8iLCJ0YXJnZXQiOjU5fSx7ImtleSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInR5cGUiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0YXJnZXQiOjU5fV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU3MDYyNTI3MTEyNjgxODg2Ny8xNTc0MjUxNDI3NzM4NTUwMjcyLmpwZyIsImhlcm9fdmlkZW8iOm51bGx9",
+      "hash": "eyJxdWVzdF9uYW1lIjoiUGV0aXQgUGxhbmV0IE9mZmljaWFsIExhdW5jaCIsImdhbWVfdGl0bGUiOiJQZXRpdCBQbGFuZXQiLCJnYW1lX3B1Ymxpc2hlciI6IkhvWW92ZXJzZSIsImFwcGxpY2F0aW9uX2lkIjoiNTQ1MzY0OTQ0MjU4OTkwMDkxIiwiYXBwbGljYXRpb25fbmFtZSI6IkRpc2NvcmQiLCJzdGFydHNfYXQiOiIyMDI2LTEyLTA0VDE3OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjctMDEtMDFUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMzFUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjpudWxsLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidHlwZSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInRhcmdldCI6NTl9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTcwNjI1MjcxMTI2ODE4ODY3LzE1NzQyNTE0Mjc3Mzg1NTAyNzIuanBnIiwiaGVyb192aWRlbyI6bnVsbH0=",
       "starts_at": "2026-12-04T17:00:00+00:00",
-      "expires_at": "2027-01-31T01:00:00+00:00",
+      "expires_at": "2027-01-01T01:00:00+00:00",
       "sent_at": "2026-12-04T20:25:19.780Z",
-      "type": "new"
+      "type": "updated",
+      "updated_at": "2026-12-09T03:20:55.257Z"
     },
     "1578530137551540287": {
       "id": "1578530137551540287",
@@ -18955,7 +18713,1363 @@
       "expires_at": "2027-01-21T00:00:00+00:00",
       "sent_at": "2026-12-08T04:01:29.320Z",
       "type": "new"
+    },
+    "1552778161362571327": {
+      "id": "1552778161362571327",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-08T18:00:00+00:00",
+        "expires_at": "2026-12-22T07:59:00+00:00",
+        "features": [
+          27,
+          36,
+          15
+        ],
+        "application": {
+          "link": "https://www.focusfeatures.com/werwulf",
+          "id": "1550095387505860719",
+          "name": "[Prod] Full-moon"
+        },
+        "assets": {
+          "hero": "quests/1552778161362571327/1578214686099251310.jpg",
+          "quest_bar_hero_blurhash": "xfcFDIBWiIhwh1mFiYuqf2vGCg==",
+          "quest_bar_hero": "quests/1552778161362571327/1578214538694762516.jpg",
+          "quest_bar_hero_video": "quests/1552778161362571327/1578214618973606050_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1552778161362571327/1578214538224869418.png",
+          "game_tile_dark": "quests/1552778161362571327/1578214538224869418.png",
+          "logotype_light": "quests/1552778161362571327/1578214538434580600.png",
+          "logotype_dark": "quests/1552778161362571327/1578214538627518554.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Werwulf",
+          "game_title": "In Theaters December 25",
+          "game_publisher": "Focus Features"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "ACHIEVEMENT_IN_ACTIVITY": {
+              "type": "ACHIEVEMENT_IN_ACTIVITY",
+              "target": 5,
+              "applications": [
+                {
+                  "id": "1550095387505860719"
+                }
+              ],
+              "event_name": "progress",
+              "messages": {
+                "task_title": "[Prod] Full-moon",
+                "task_description": "Craft protection from the Werwulf to earn 700 Discord Orbs!"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": 840
+            }
+          ],
+          "rewards_expire_at": "2027-01-21T07:59:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.focusfeatures.com/werwulf",
+          "button_label": "Get Tickets",
+          "subtitle": "In Theaters December 25"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiV2Vyd3VsZiIsImdhbWVfdGl0bGUiOiJJbiBUaGVhdGVycyBEZWNlbWJlciAyNSIsImdhbWVfcHVibGlzaGVyIjoiRm9jdXMgRmVhdHVyZXMiLCJhcHBsaWNhdGlvbl9pZCI6IjE1NTAwOTUzODc1MDU4NjA3MTkiLCJhcHBsaWNhdGlvbl9uYW1lIjoiW1Byb2RdIEZ1bGwtbW9vbiIsInN0YXJ0c19hdCI6IjIwMjYtMTItMDhUMTg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMi0yMlQwNzo1OTowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0yMVQwNzo1OTowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjcwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5Ijo4NDAsImZlYXR1cmVzIjpbMTUsMjcsMzZdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiQUNISUVWRU1FTlRfSU5fQUNUSVZJVFkiLCJ0eXBlIjoiQUNISUVWRU1FTlRfSU5fQUNUSVZJVFkiLCJ0YXJnZXQiOjV9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTUyNzc4MTYxMzYyNTcxMzI3LzE1NzgyMTQ2ODYwOTkyNTEzMTAuanBnIiwiaGVyb192aWRlbyI6bnVsbH0=",
+      "starts_at": "2026-12-08T18:00:00+00:00",
+      "expires_at": "2027-01-21T07:59:00+00:00",
+      "sent_at": "2026-12-09T03:20:31.119Z",
+      "type": "new"
+    },
+    "1554268980267589724": {
+      "id": "1554268980267589724",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-08T18:00:00+00:00",
+        "expires_at": "2026-12-21T07:59:00+00:00",
+        "features": [
+          27,
+          36,
+          15
+        ],
+        "application": {
+          "link": "https://discord.gg/dunemovie",
+          "id": "1576901211469119488",
+          "name": "[Prod] Sahara Part 2"
+        },
+        "assets": {
+          "hero": "quests/1554268980267589724/1577805684454457474.jpg",
+          "quest_bar_hero_blurhash": "EjkGDIJIV4iBdnZwiIdEgCEjBw==",
+          "quest_bar_hero": "quests/1554268980267589724/1577805473166532730.jpg",
+          "quest_bar_hero_video": "quests/1554268980267589724/1577805489562189884_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1554268980267589724/1577803728277340310.png",
+          "game_tile_dark": "quests/1554268980267589724/1577803728277340310.png",
+          "logotype_light": "quests/1554268980267589724/1577803825253843064.png",
+          "logotype_dark": "quests/1554268980267589724/1577803825253843064.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Dune: Part Three",
+          "game_title": "Only in Theaters 12.18 Filmed for IMAX",
+          "game_publisher": "Warner Bros. Pictures"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "ACHIEVEMENT_IN_ACTIVITY": {
+              "type": "ACHIEVEMENT_IN_ACTIVITY",
+              "target": 5,
+              "applications": [
+                {
+                  "id": "1576901211469119488"
+                }
+              ],
+              "event_name": "progress",
+              "messages": {
+                "task_title": "Sahara Part 2",
+                "task_description": "Successfully complete 3 mission runs to earn 700 Orbs."
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": 840
+            }
+          ],
+          "rewards_expire_at": "2027-01-20T07:59:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://discord.gg/dunemovie",
+          "button_label": "Join Server",
+          "subtitle": "Only in Theaters 12.18 Filmed for IMAX"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiRHVuZTogUGFydCBUaHJlZSIsImdhbWVfdGl0bGUiOiJPbmx5IGluIFRoZWF0ZXJzIDEyLjE4IEZpbG1lZCBmb3IgSU1BWCIsImdhbWVfcHVibGlzaGVyIjoiV2FybmVyIEJyb3MuIFBpY3R1cmVzIiwiYXBwbGljYXRpb25faWQiOiIxNTc2OTAxMjExNDY5MTE5NDg4IiwiYXBwbGljYXRpb25fbmFtZSI6IltQcm9kXSBTYWhhcmEgUGFydCAyIiwic3RhcnRzX2F0IjoiMjAyNi0xMi0wOFQxODowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI2LTEyLTIxVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAxLTIwVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6NzAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOjg0MCwiZmVhdHVyZXMiOlsxNSwyNywzNl0sInBsYXRmb3JtcyI6W10sInRhc2tzIjpbeyJrZXkiOiJBQ0hJRVZFTUVOVF9JTl9BQ1RJVklUWSIsInR5cGUiOiJBQ0hJRVZFTUVOVF9JTl9BQ1RJVklUWSIsInRhcmdldCI6NX1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NTQyNjg5ODAyNjc1ODk3MjQvMTU3NzgwNTY4NDQ1NDQ1NzQ3NC5qcGciLCJoZXJvX3ZpZGVvIjpudWxsfQ==",
+      "starts_at": "2026-12-08T18:00:00+00:00",
+      "expires_at": "2027-01-20T07:59:00+00:00",
+      "sent_at": "2026-12-09T03:20:32.529Z",
+      "type": "new"
+    },
+    "1579504872821362799": {
+      "id": "1579504872821362799",
+      "config": {
+        "id": "1579504872821362799",
+        "config_version": 2,
+        "starts_at": "2026-12-08T18:00:00+00:00",
+        "expires_at": "2027-01-01T01:00:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://osrs.runescape.com/download",
+          "id": "1180205756998488064",
+          "name": "Old School RuneScape"
+        },
+        "assets": {
+          "hero": "quests/1579504872821362799/1579512738538070109.jpg",
+          "hero_video": "quests/1579504872821362799/1579512982843424869_720.mp4",
+          "quest_bar_hero_blurhash": "DygOFIYIt2mIdoiFeXf1dItPlg==",
+          "quest_bar_hero": "quests/1579504872821362799/1579512460925345874.jpg",
+          "quest_bar_hero_video": "quests/1579504872821362799/1579512982843424869_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1579504872821362799/1579512277709627432.png",
+          "game_tile_dark": "quests/1579504872821362799/1579512277709627432.png",
+          "logotype_light": "quests/1579504872821362799/1579512350359289896.png",
+          "logotype_dark": "quests/1579504872821362799/1579512350359289896.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Old School Runescape",
+          "game_title": "Old School Runescape",
+          "game_publisher": "JAGEX"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "PLAY_ON_DESKTOP": {
+              "type": "PLAY_ON_DESKTOP",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1180205756998488064"
+                },
+                {
+                  "id": "1162151882039504916"
+                }
+              ]
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 3,
+              "sku_id": "1579611434147512330",
+              "asset": "quests/1579504872821362799/1579611665702592542.mp4",
+              "asset_video": null,
+              "messages": {
+                "name": "Gnome Child Avatar Decoration",
+                "name_with_article": "a Gnome Child Avatar Decoration",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "expires_at": "2027-03-02T01:00:00+00:00",
+              "expires_at_premium": null,
+              "expiration_mode": 3
+            }
+          ],
+          "rewards_expire_at": "2027-01-31T01:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://osrs.runescape.com/download",
+          "button_label": "Phát Ngay"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiT2xkIFNjaG9vbCBSdW5lc2NhcGUiLCJnYW1lX3RpdGxlIjoiT2xkIFNjaG9vbCBSdW5lc2NhcGUiLCJnYW1lX3B1Ymxpc2hlciI6IkpBR0VYIiwiYXBwbGljYXRpb25faWQiOiIxMTgwMjA1NzU2OTk4NDg4MDY0IiwiYXBwbGljYXRpb25fbmFtZSI6Ik9sZCBTY2hvb2wgUnVuZVNjYXBlIiwic3RhcnRzX2F0IjoiMjAyNi0xMi0wOFQxODowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI3LTAxLTAxVDAxOjAwOjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAxLTMxVDAxOjAwOjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6bnVsbCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjpudWxsLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbIlBDIl0sInRhc2tzIjpbeyJrZXkiOiJQTEFZX09OX0RFU0tUT1AiLCJ0eXBlIjoiUExBWV9PTl9ERVNLVE9QIiwidGFyZ2V0Ijo5MDB9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTc5NTA0ODcyODIxMzYyNzk5LzE1Nzk1MTI3Mzg1MzgwNzAxMDkuanBnIiwiaGVyb192aWRlbyI6InF1ZXN0cy8xNTc5NTA0ODcyODIxMzYyNzk5LzE1Nzk1MTI5ODI4NDM0MjQ4NjlfNzIwLm1wNCJ9",
+      "starts_at": "2026-12-08T18:00:00+00:00",
+      "expires_at": "2027-01-31T01:00:00+00:00",
+      "sent_at": "2026-12-09T03:20:34.017Z",
+      "type": "new"
+    },
+    "1579519368201638119": {
+      "id": "1579519368201638119",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-08T18:00:00+00:00",
+        "expires_at": "2026-12-12T07:59:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://osrs.runescape.com/download",
+          "id": "1180205756998488064",
+          "name": "Old School RuneScape"
+        },
+        "assets": {
+          "hero": "quests/1579519368201638119/1579520353112162465.jpg",
+          "hero_video": "quests/1579519368201638119/1579523293235650780_720.mp4",
+          "quest_bar_hero_blurhash": "DygOFIYIt2mIdoiFeXf1dItPlg==",
+          "quest_bar_hero": "quests/1579519368201638119/1579520412386205796.jpg",
+          "quest_bar_hero_video": "quests/1579519368201638119/1579523293235650780_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1579519368201638119/1579520273819115630.png",
+          "game_tile_dark": "quests/1579519368201638119/1579520273819115630.png",
+          "logotype_light": "quests/1579519368201638119/1579520273974296596.png",
+          "logotype_dark": "quests/1579519368201638119/1579520273974296596.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Old School Runescape",
+          "game_title": "Old School Runescape",
+          "game_publisher": "Old School Runescape"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "WATCH_VIDEO": {
+              "type": "WATCH_VIDEO",
+              "target": 61,
+              "assets": {
+                "video": {
+                  "url": "quests/1579519368201638119/1579523548551315596_1080.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1579519368201638119/1579524757261656185.jpg"
+                },
+                "video_low_res": {
+                  "url": "quests/1579519368201638119/1579523548551315596_720.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1579519368201638119/1579524757261656185.jpg"
+                },
+                "video_hls": {
+                  "url": "quests/1579519368201638119/1579523548551315596.m3u8",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1579519368201638119/1579524757261656185.jpg"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            },
+            "WATCH_VIDEO_ON_MOBILE": {
+              "type": "WATCH_VIDEO_ON_MOBILE",
+              "target": 61,
+              "assets": {
+                "video": {
+                  "url": "quests/1579519368201638119/1579523548551315596_1080.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1579519368201638119/1579524757261656185.jpg"
+                },
+                "video_low_res": {
+                  "url": "quests/1579519368201638119/1579523548551315596_720.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1579519368201638119/1579524757261656185.jpg"
+                },
+                "video_hls": {
+                  "url": "quests/1579519368201638119/1579523548551315596.m3u8",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1579519368201638119/1579524757261656185.jpg"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "200 Orbs",
+                "name_with_article": "200 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 200,
+              "premium_orb_quantity": 240
+            }
+          ],
+          "rewards_expire_at": "2027-01-11T07:59:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://osrs.runescape.com/download",
+          "button_label": "Learn More"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiT2xkIFNjaG9vbCBSdW5lc2NhcGUiLCJnYW1lX3RpdGxlIjoiT2xkIFNjaG9vbCBSdW5lc2NhcGUiLCJnYW1lX3B1Ymxpc2hlciI6Ik9sZCBTY2hvb2wgUnVuZXNjYXBlIiwiYXBwbGljYXRpb25faWQiOiIxMTgwMjA1NzU2OTk4NDg4MDY0IiwiYXBwbGljYXRpb25fbmFtZSI6Ik9sZCBTY2hvb2wgUnVuZVNjYXBlIiwic3RhcnRzX2F0IjoiMjAyNi0xMi0wOFQxODowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI2LTEyLTEyVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAxLTExVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6MjAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOjI0MCwiZmVhdHVyZXMiOlsxNV0sInBsYXRmb3JtcyI6W10sInRhc2tzIjpbeyJrZXkiOiJXQVRDSF9WSURFTyIsInR5cGUiOiJXQVRDSF9WSURFTyIsInRhcmdldCI6NjF9LHsia2V5IjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidHlwZSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInRhcmdldCI6NjF9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTc5NTE5MzY4MjAxNjM4MTE5LzE1Nzk1MjAzNTMxMTIxNjI0NjUuanBnIiwiaGVyb192aWRlbyI6InF1ZXN0cy8xNTc5NTE5MzY4MjAxNjM4MTE5LzE1Nzk1MjMyOTMyMzU2NTA3ODBfNzIwLm1wNCJ9",
+      "starts_at": "2026-12-08T18:00:00+00:00",
+      "expires_at": "2027-01-11T07:59:00+00:00",
+      "sent_at": "2026-12-09T03:20:35.687Z",
+      "type": "new"
+    },
+    "1554210882358218763": {
+      "id": "1554210882358218763",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-08T18:00:00+00:00",
+        "expires_at": "2026-12-22T07:59:00+00:00",
+        "features": [
+          27,
+          36,
+          15
+        ],
+        "application": {
+          "link": "https://www.focusfeaturesfilms.co.uk/films/werwulf/",
+          "id": "1550095387505860719",
+          "name": "[Prod] Full-moon"
+        },
+        "assets": {
+          "hero": "quests/1554210882358218763/1578219615438512229.jpg",
+          "quest_bar_hero_blurhash": "xfcFDIBWiIhwh1mFiYuqf2vGCg==",
+          "quest_bar_hero": "quests/1554210882358218763/1578218435564019774.jpg",
+          "quest_bar_hero_video": "quests/1554210882358218763/1578218509228449904_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1554210882358218763/1578218435601633453.png",
+          "game_tile_dark": "quests/1554210882358218763/1578218435601633453.png",
+          "logotype_light": "quests/1554210882358218763/1578218435618541668.png",
+          "logotype_dark": "quests/1554210882358218763/1578218435677257800.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Werwulf",
+          "game_title": "In Cinemas January 1",
+          "game_publisher": "Focus Features"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "ACHIEVEMENT_IN_ACTIVITY": {
+              "type": "ACHIEVEMENT_IN_ACTIVITY",
+              "target": 5,
+              "applications": [
+                {
+                  "id": "1550095387505860719"
+                }
+              ],
+              "event_name": "progress",
+              "messages": {
+                "task_title": "[Prod] Full-moon",
+                "task_description": "Craft protection from the Werwulf to earn 700 Discord Orbs!"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": null
+            }
+          ],
+          "rewards_expire_at": "2027-01-21T07:59:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.focusfeaturesfilms.co.uk/films/werwulf/",
+          "button_label": "Learn More",
+          "subtitle": "In Cinemas January 1"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiV2Vyd3VsZiIsImdhbWVfdGl0bGUiOiJJbiBDaW5lbWFzIEphbnVhcnkgMSIsImdhbWVfcHVibGlzaGVyIjoiRm9jdXMgRmVhdHVyZXMiLCJhcHBsaWNhdGlvbl9pZCI6IjE1NTAwOTUzODc1MDU4NjA3MTkiLCJhcHBsaWNhdGlvbl9uYW1lIjoiW1Byb2RdIEZ1bGwtbW9vbiIsInN0YXJ0c19hdCI6IjIwMjYtMTItMDhUMTg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMi0yMlQwNzo1OTowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0yMVQwNzo1OTowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjcwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjpudWxsLCJmZWF0dXJlcyI6WzE1LDI3LDM2XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IkFDSElFVkVNRU5UX0lOX0FDVElWSVRZIiwidHlwZSI6IkFDSElFVkVNRU5UX0lOX0FDVElWSVRZIiwidGFyZ2V0Ijo1fV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU1NDIxMDg4MjM1ODIxODc2My8xNTc4MjE5NjE1NDM4NTEyMjI5LmpwZyIsImhlcm9fdmlkZW8iOm51bGx9",
+      "starts_at": "2026-12-08T18:00:00+00:00",
+      "expires_at": "2027-01-21T07:59:00+00:00",
+      "sent_at": "2026-12-09T03:20:37.048Z",
+      "type": "new"
+    },
+    "1572830900692066336": {
+      "id": "1572830900692066336",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-08T18:00:00+00:00",
+        "expires_at": "2026-12-22T07:59:00+00:00",
+        "features": [
+          27,
+          36,
+          15
+        ],
+        "application": {
+          "link": "https://www.werwulfmovie.ca/",
+          "id": "1550095387505860719",
+          "name": "[Prod] Full-moon"
+        },
+        "assets": {
+          "hero": "quests/1572830900692066336/1578216729648169000.jpg",
+          "quest_bar_hero_blurhash": "xfcFDIBWiIhwh1mFiYuqf2vGCg==",
+          "quest_bar_hero": "quests/1572830900692066336/1578216581937504407.jpg",
+          "quest_bar_hero_video": "quests/1572830900692066336/1578216649377587220_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1572830900692066336/1578216581945753610.png",
+          "game_tile_dark": "quests/1572830900692066336/1578216581945753610.png",
+          "logotype_light": "quests/1572830900692066336/1578216581845098588.png",
+          "logotype_dark": "quests/1572830900692066336/1578216581991890985.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Werwulf",
+          "game_title": "In Theatres December 25",
+          "game_publisher": "Focus Features"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "ACHIEVEMENT_IN_ACTIVITY": {
+              "type": "ACHIEVEMENT_IN_ACTIVITY",
+              "target": 5,
+              "applications": [
+                {
+                  "id": "1550095387505860719"
+                }
+              ],
+              "event_name": "progress",
+              "messages": {
+                "task_title": "[Prod] Full-moon",
+                "task_description": "Craft protection from the Werwulf to earn 700 Discord Orbs!"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": null
+            }
+          ],
+          "rewards_expire_at": "2027-01-21T07:59:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.werwulfmovie.ca/",
+          "button_label": "Get Tickets",
+          "subtitle": "In Theatres December 25"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiV2Vyd3VsZiIsImdhbWVfdGl0bGUiOiJJbiBUaGVhdHJlcyBEZWNlbWJlciAyNSIsImdhbWVfcHVibGlzaGVyIjoiRm9jdXMgRmVhdHVyZXMiLCJhcHBsaWNhdGlvbl9pZCI6IjE1NTAwOTUzODc1MDU4NjA3MTkiLCJhcHBsaWNhdGlvbl9uYW1lIjoiW1Byb2RdIEZ1bGwtbW9vbiIsInN0YXJ0c19hdCI6IjIwMjYtMTItMDhUMTg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMi0yMlQwNzo1OTowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0yMVQwNzo1OTowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjcwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjpudWxsLCJmZWF0dXJlcyI6WzE1LDI3LDM2XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IkFDSElFVkVNRU5UX0lOX0FDVElWSVRZIiwidHlwZSI6IkFDSElFVkVNRU5UX0lOX0FDVElWSVRZIiwidGFyZ2V0Ijo1fV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU3MjgzMDkwMDY5MjA2NjMzNi8xNTc4MjE2NzI5NjQ4MTY5MDAwLmpwZyIsImhlcm9fdmlkZW8iOm51bGx9",
+      "starts_at": "2026-12-08T18:00:00+00:00",
+      "expires_at": "2027-01-21T07:59:00+00:00",
+      "sent_at": "2026-12-09T03:20:41.106Z",
+      "type": "new"
+    },
+    "1554214934986891296": {
+      "id": "1554214934986891296",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-08T18:00:00+00:00",
+        "expires_at": "2026-12-22T07:59:00+00:00",
+        "features": [
+          27,
+          36,
+          15
+        ],
+        "application": {
+          "link": "https://www.universalpictures.de/micro/werwulf",
+          "id": "1550095387505860719",
+          "name": "[Prod] Full-moon"
+        },
+        "assets": {
+          "hero": "quests/1554214934986891296/1578220606095368313.jpg",
+          "quest_bar_hero_blurhash": "xfcFDIBWiIhwh1mFiYuqf2vGCg==",
+          "quest_bar_hero": "quests/1554214934986891296/1578220481432125450.jpg",
+          "quest_bar_hero_video": "quests/1554214934986891296/1578220544644612116_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1554214934986891296/1578220481532797029.png",
+          "game_tile_dark": "quests/1554214934986891296/1578220481532797029.png",
+          "logotype_light": "quests/1554214934986891296/1578220482359070872.png",
+          "logotype_dark": "quests/1554214934986891296/1578220481734250667.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "WERWULF",
+          "game_title": "Ab 7. Januar nur im Kino!",
+          "game_publisher": "Focus Features"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "ACHIEVEMENT_IN_ACTIVITY": {
+              "type": "ACHIEVEMENT_IN_ACTIVITY",
+              "target": 5,
+              "applications": [
+                {
+                  "id": "1550095387505860719"
+                }
+              ],
+              "event_name": "progress",
+              "messages": {
+                "task_title": "[Prod] Full-moon",
+                "task_description": "Fertige einen Schutz vor dem Werwulf an, um 700 Discord Orbs zu verdienen!"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": null
+            }
+          ],
+          "rewards_expire_at": "2027-01-21T07:59:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.universalpictures.de/micro/werwulf",
+          "button_label": "Learn More",
+          "subtitle": "Ab 7. Januar nur im Kino!"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiV0VSV1VMRiIsImdhbWVfdGl0bGUiOiJBYiA3LiBKYW51YXIgbnVyIGltIEtpbm8hIiwiZ2FtZV9wdWJsaXNoZXIiOiJGb2N1cyBGZWF0dXJlcyIsImFwcGxpY2F0aW9uX2lkIjoiMTU1MDA5NTM4NzUwNTg2MDcxOSIsImFwcGxpY2F0aW9uX25hbWUiOiJbUHJvZF0gRnVsbC1tb29uIiwic3RhcnRzX2F0IjoiMjAyNi0xMi0wOFQxODowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI2LTEyLTIyVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAxLTIxVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6NzAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTUsMjcsMzZdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiQUNISUVWRU1FTlRfSU5fQUNUSVZJVFkiLCJ0eXBlIjoiQUNISUVWRU1FTlRfSU5fQUNUSVZJVFkiLCJ0YXJnZXQiOjV9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTU0MjE0OTM0OTg2ODkxMjk2LzE1NzgyMjA2MDYwOTUzNjgzMTMuanBnIiwiaGVyb192aWRlbyI6bnVsbH0=",
+      "starts_at": "2026-12-08T18:00:00+00:00",
+      "expires_at": "2027-01-21T07:59:00+00:00",
+      "sent_at": "2026-12-09T03:20:42.561Z",
+      "type": "new"
+    },
+    "1554219846676254782": {
+      "id": "1554219846676254782",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-08T18:00:00+00:00",
+        "expires_at": "2026-12-22T07:59:00+00:00",
+        "features": [
+          27,
+          36,
+          15
+        ],
+        "application": {
+          "link": "https://www.universalpictures.es/micro/licantropo#iframe1",
+          "id": "1550095387505860719",
+          "name": "[Prod] Full-moon"
+        },
+        "assets": {
+          "hero": "quests/1554219846676254782/1578222816946429962.jpg",
+          "quest_bar_hero_blurhash": "xfcFDIBWiIhwh1mFiYuqf2vGCg==",
+          "quest_bar_hero": "quests/1554219846676254782/1578222602948968568.jpg",
+          "quest_bar_hero_video": "quests/1554219846676254782/1578222694388867142_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1554219846676254782/1578222602957365289.png",
+          "game_tile_dark": "quests/1554219846676254782/1578222602957365289.png",
+          "logotype_light": "quests/1554219846676254782/1578222602848305192.png",
+          "logotype_dark": "quests/1554219846676254782/1578222604014190602.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Licántropo",
+          "game_title": "¡8 de enero exclusivamente en cines!",
+          "game_publisher": "Universal Pictures"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "ACHIEVEMENT_IN_ACTIVITY": {
+              "type": "ACHIEVEMENT_IN_ACTIVITY",
+              "target": 5,
+              "applications": [
+                {
+                  "id": "1550095387505860719"
+                }
+              ],
+              "event_name": "progress",
+              "messages": {
+                "task_title": "[Prod] Full-moon",
+                "task_description": "¡Elabora una protección contra el licántropo para ganar 700 Discord Orbs!"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": null
+            }
+          ],
+          "rewards_expire_at": "2027-01-21T07:59:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.universalpictures.es/micro/licantropo#iframe1",
+          "button_label": "Learn More",
+          "subtitle": "¡8 de enero exclusivamente en cines!"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiTGljw6FudHJvcG8iLCJnYW1lX3RpdGxlIjoiwqE4IGRlIGVuZXJvIGV4Y2x1c2l2YW1lbnRlIGVuIGNpbmVzISIsImdhbWVfcHVibGlzaGVyIjoiVW5pdmVyc2FsIFBpY3R1cmVzIiwiYXBwbGljYXRpb25faWQiOiIxNTUwMDk1Mzg3NTA1ODYwNzE5IiwiYXBwbGljYXRpb25fbmFtZSI6IltQcm9kXSBGdWxsLW1vb24iLCJzdGFydHNfYXQiOiIyMDI2LTEyLTA4VDE4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTItMjJUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMjFUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5Ijo3MDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6bnVsbCwiZmVhdHVyZXMiOlsxNSwyNywzNl0sInBsYXRmb3JtcyI6W10sInRhc2tzIjpbeyJrZXkiOiJBQ0hJRVZFTUVOVF9JTl9BQ1RJVklUWSIsInR5cGUiOiJBQ0hJRVZFTUVOVF9JTl9BQ1RJVklUWSIsInRhcmdldCI6NX1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NTQyMTk4NDY2NzYyNTQ3ODIvMTU3ODIyMjgxNjk0NjQyOTk2Mi5qcGciLCJoZXJvX3ZpZGVvIjpudWxsfQ==",
+      "starts_at": "2026-12-08T18:00:00+00:00",
+      "expires_at": "2027-01-21T07:59:00+00:00",
+      "sent_at": "2026-12-09T03:20:44.035Z",
+      "type": "new"
+    },
+    "1554259895434354749": {
+      "id": "1554259895434354749",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-08T18:00:00+00:00",
+        "expires_at": "2026-12-22T07:59:00+00:00",
+        "features": [
+          27,
+          36,
+          15
+        ],
+        "application": {
+          "link": "https://www.universalpictures.com.mx/micro/werwulf#iframe1",
+          "id": "1550095387505860719",
+          "name": "[Prod] Full-moon"
+        },
+        "assets": {
+          "hero": "quests/1554259895434354749/1578225362113134693.jpg",
+          "quest_bar_hero_blurhash": "xfcFDIBWiIhwh1mFiYuqf2vGCg==",
+          "quest_bar_hero": "quests/1554259895434354749/1578225213114425494.jpg",
+          "quest_bar_hero_video": "quests/1554259895434354749/1578225290000334869_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1554259895434354749/1578225213206827059.png",
+          "game_tile_dark": "quests/1554259895434354749/1578225213206827059.png",
+          "logotype_light": "quests/1554259895434354749/1578225212951101480.png",
+          "logotype_dark": "quests/1554259895434354749/1578225213278126100.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "WERWULF",
+          "game_title": "Solo en cines 31 de diciembre.",
+          "game_publisher": "Focus Features"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "ACHIEVEMENT_IN_ACTIVITY": {
+              "type": "ACHIEVEMENT_IN_ACTIVITY",
+              "target": 5,
+              "applications": [
+                {
+                  "id": "1550095387505860719"
+                }
+              ],
+              "event_name": "progress",
+              "messages": {
+                "task_title": "[Prod] Full-moon",
+                "task_description": "¡Elabora una protección contra el hombre lobo para ganar 700 Discord Orbs!"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": null
+            }
+          ],
+          "rewards_expire_at": "2027-01-21T07:59:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.universalpictures.com.mx/micro/werwulf#iframe1",
+          "button_label": "Learn More",
+          "subtitle": "Solo en cines 31 de diciembre."
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiV0VSV1VMRiIsImdhbWVfdGl0bGUiOiJTb2xvIGVuIGNpbmVzIDMxIGRlIGRpY2llbWJyZS4iLCJnYW1lX3B1Ymxpc2hlciI6IkZvY3VzIEZlYXR1cmVzIiwiYXBwbGljYXRpb25faWQiOiIxNTUwMDk1Mzg3NTA1ODYwNzE5IiwiYXBwbGljYXRpb25fbmFtZSI6IltQcm9kXSBGdWxsLW1vb24iLCJzdGFydHNfYXQiOiIyMDI2LTEyLTA4VDE4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTItMjJUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMjFUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5Ijo3MDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6bnVsbCwiZmVhdHVyZXMiOlsxNSwyNywzNl0sInBsYXRmb3JtcyI6W10sInRhc2tzIjpbeyJrZXkiOiJBQ0hJRVZFTUVOVF9JTl9BQ1RJVklUWSIsInR5cGUiOiJBQ0hJRVZFTUVOVF9JTl9BQ1RJVklUWSIsInRhcmdldCI6NX1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NTQyNTk4OTU0MzQzNTQ3NDkvMTU3ODIyNTM2MjExMzEzNDY5My5qcGciLCJoZXJvX3ZpZGVvIjpudWxsfQ==",
+      "starts_at": "2026-12-08T18:00:00+00:00",
+      "expires_at": "2027-01-21T07:59:00+00:00",
+      "sent_at": "2026-12-09T03:20:45.475Z",
+      "type": "new"
+    },
+    "1557482414807326872": {
+      "id": "1557482414807326872",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-08T18:00:00+00:00",
+        "expires_at": "2026-12-22T07:59:00+00:00",
+        "features": [
+          27,
+          36,
+          15
+        ],
+        "application": {
+          "link": "https://www.universalpictures.fr/micro/werwulf#iframe1",
+          "id": "1550095387505860719",
+          "name": "[Prod] Full-moon"
+        },
+        "assets": {
+          "hero": "quests/1557482414807326872/1578221732546879549.jpg",
+          "quest_bar_hero_blurhash": "xfcFDIBWiIhwh1mFiYuqf2vGCg==",
+          "quest_bar_hero": "quests/1557482414807326872/1578221615131529226.jpg",
+          "quest_bar_hero_video": "quests/1557482414807326872/1578221676255121550_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1557482414807326872/1578221615093645402.png",
+          "game_tile_dark": "quests/1557482414807326872/1578221615093645402.png",
+          "logotype_light": "quests/1557482414807326872/1578221615185928314.png",
+          "logotype_dark": "quests/1557482414807326872/1578221615886377021.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "WERWULF : LA BÊTE MAUDITE",
+          "game_title": "Le 6 janvier au cinéma.",
+          "game_publisher": "Focus Features"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "ACHIEVEMENT_IN_ACTIVITY": {
+              "type": "ACHIEVEMENT_IN_ACTIVITY",
+              "target": 5,
+              "applications": [
+                {
+                  "id": "1550095387505860719"
+                }
+              ],
+              "event_name": "progress",
+              "messages": {
+                "task_title": "[Prod] Full-moon",
+                "task_description": "Fabriquez une protection contre le werwulf pour gagner 700 Discord Orbs !"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": null
+            }
+          ],
+          "rewards_expire_at": "2027-01-21T07:59:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.universalpictures.fr/micro/werwulf#iframe1",
+          "button_label": "Learn More",
+          "subtitle": "Le 6 janvier au cinéma."
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiV0VSV1VMRiA6IExBIELDilRFIE1BVURJVEUiLCJnYW1lX3RpdGxlIjoiTGUgNiBqYW52aWVyIGF1IGNpbsOpbWEuIiwiZ2FtZV9wdWJsaXNoZXIiOiJGb2N1cyBGZWF0dXJlcyIsImFwcGxpY2F0aW9uX2lkIjoiMTU1MDA5NTM4NzUwNTg2MDcxOSIsImFwcGxpY2F0aW9uX25hbWUiOiJbUHJvZF0gRnVsbC1tb29uIiwic3RhcnRzX2F0IjoiMjAyNi0xMi0wOFQxODowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI2LTEyLTIyVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAxLTIxVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6NzAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTUsMjcsMzZdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiQUNISUVWRU1FTlRfSU5fQUNUSVZJVFkiLCJ0eXBlIjoiQUNISUVWRU1FTlRfSU5fQUNUSVZJVFkiLCJ0YXJnZXQiOjV9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTU3NDgyNDE0ODA3MzI2ODcyLzE1NzgyMjE3MzI1NDY4Nzk1NDkuanBnIiwiaGVyb192aWRlbyI6bnVsbH0=",
+      "starts_at": "2026-12-08T18:00:00+00:00",
+      "expires_at": "2027-01-21T07:59:00+00:00",
+      "sent_at": "2026-12-09T03:20:46.818Z",
+      "type": "new"
+    },
+    "1554262273416106155": {
+      "id": "1554262273416106155",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-08T18:00:00+00:00",
+        "expires_at": "2026-12-22T07:59:00+00:00",
+        "features": [
+          27,
+          36,
+          15
+        ],
+        "application": {
+          "link": "https://www.universalpictures.it/micro/werwulf#iframe1",
+          "id": "1550095387505860719",
+          "name": "[Prod] Full-moon"
+        },
+        "assets": {
+          "hero": "quests/1554262273416106155/1578224066719129712.jpg",
+          "quest_bar_hero_blurhash": "xfcFDIBWiIhwh1mFiYuqf2vGCg==",
+          "quest_bar_hero": "quests/1554262273416106155/1578223946963357849.jpg",
+          "quest_bar_hero_video": "quests/1554262273416106155/1578224013220782152_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1554262273416106155/1578223946745254059.png",
+          "game_tile_dark": "quests/1554262273416106155/1578223946745254059.png",
+          "logotype_light": "quests/1554262273416106155/1578223946795319357.png",
+          "logotype_dark": "quests/1554262273416106155/1578223946635939880.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Werwulf",
+          "game_title": "Dal 1° gennaio al cinema.",
+          "game_publisher": "Focus Features"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "ACHIEVEMENT_IN_ACTIVITY": {
+              "type": "ACHIEVEMENT_IN_ACTIVITY",
+              "target": 5,
+              "applications": [
+                {
+                  "id": "1550095387505860719"
+                }
+              ],
+              "event_name": "progress",
+              "messages": {
+                "task_title": "[Prod] Full-moon",
+                "task_description": "Realizza una protezione contro il werwulf per guadagnare 700 Discord Orbs!"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": null
+            }
+          ],
+          "rewards_expire_at": "2027-01-21T07:59:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.universalpictures.it/micro/werwulf#iframe1",
+          "button_label": "Learn More",
+          "subtitle": "Dal 1° gennaio al cinema."
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiV2Vyd3VsZiIsImdhbWVfdGl0bGUiOiJEYWwgMcKwIGdlbm5haW8gYWwgY2luZW1hLiIsImdhbWVfcHVibGlzaGVyIjoiRm9jdXMgRmVhdHVyZXMiLCJhcHBsaWNhdGlvbl9pZCI6IjE1NTAwOTUzODc1MDU4NjA3MTkiLCJhcHBsaWNhdGlvbl9uYW1lIjoiW1Byb2RdIEZ1bGwtbW9vbiIsInN0YXJ0c19hdCI6IjIwMjYtMTItMDhUMTg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMi0yMlQwNzo1OTowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0yMVQwNzo1OTowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjcwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjpudWxsLCJmZWF0dXJlcyI6WzE1LDI3LDM2XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IkFDSElFVkVNRU5UX0lOX0FDVElWSVRZIiwidHlwZSI6IkFDSElFVkVNRU5UX0lOX0FDVElWSVRZIiwidGFyZ2V0Ijo1fV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU1NDI2MjI3MzQxNjEwNjE1NS8xNTc4MjI0MDY2NzE5MTI5NzEyLmpwZyIsImhlcm9fdmlkZW8iOm51bGx9",
+      "starts_at": "2026-12-08T18:00:00+00:00",
+      "expires_at": "2027-01-21T07:59:00+00:00",
+      "sent_at": "2026-12-09T03:20:48.204Z",
+      "type": "new"
+    },
+    "1579897414699982859": {
+      "id": "1579897414699982859",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-08T19:00:00+00:00",
+        "expires_at": "2026-12-09T19:00:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://invokers.onelink.me/zC3P/8hu3mkru",
+          "id": "1547021075949293579",
+          "name": "Invokers: Titan Legacy"
+        },
+        "assets": {
+          "hero": "quests/1567548895645405234/1567968039717314722.jpg",
+          "hero_video": "quests/1567548895645405234/1567968296119042068_720.mp4",
+          "quest_bar_hero_blurhash": "UCgKHIQHZ4iKeIeGeIgHdEKiBg==",
+          "quest_bar_hero": "quests/1567548895645405234/1567968039717314722.jpg",
+          "quest_bar_hero_video": "quests/1567548895645405234/1567968296119042068_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1567548895645405234/1567967439961063595.png",
+          "game_tile_dark": "quests/1567548895645405234/1567967439961063595.png",
+          "logotype_light": "quests/1567548895645405234/1567967439877181480.png",
+          "logotype_dark": "quests/1567548895645405234/1567967439889633350.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Invokers: Titan Legacy",
+          "game_title": "Invokers: Titan Legacy",
+          "game_publisher": "HitZone"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "PLAY_ON_DESKTOP": {
+              "type": "PLAY_ON_DESKTOP",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1547021075949293579"
+                }
+              ]
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": null
+            }
+          ],
+          "rewards_expire_at": "2027-01-08T19:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://invokers.onelink.me/zC3P/8hu3mkru",
+          "button_label": "Play Now"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiSW52b2tlcnM6IFRpdGFuIExlZ2FjeSIsImdhbWVfdGl0bGUiOiJJbnZva2VyczogVGl0YW4gTGVnYWN5IiwiZ2FtZV9wdWJsaXNoZXIiOiJIaXRab25lIiwiYXBwbGljYXRpb25faWQiOiIxNTQ3MDIxMDc1OTQ5MjkzNTc5IiwiYXBwbGljYXRpb25fbmFtZSI6Ikludm9rZXJzOiBUaXRhbiBMZWdhY3kiLCJzdGFydHNfYXQiOiIyMDI2LTEyLTA4VDE5OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTItMDlUMTk6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMDhUMTk6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5Ijo3MDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6bnVsbCwiZmVhdHVyZXMiOlsxNV0sInBsYXRmb3JtcyI6WyJQQyJdLCJ0YXNrcyI6W3sia2V5IjoiUExBWV9PTl9ERVNLVE9QIiwidHlwZSI6IlBMQVlfT05fREVTS1RPUCIsInRhcmdldCI6OTAwfV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU2NzU0ODg5NTY0NTQwNTIzNC8xNTY3OTY4MDM5NzE3MzE0NzIyLmpwZyIsImhlcm9fdmlkZW8iOiJxdWVzdHMvMTU2NzU0ODg5NTY0NTQwNTIzNC8xNTY3OTY4Mjk2MTE5MDQyMDY4XzcyMC5tcDQifQ==",
+      "starts_at": "2026-12-08T19:00:00+00:00",
+      "expires_at": "2027-01-08T19:00:00+00:00",
+      "sent_at": "2026-12-09T03:20:49.626Z",
+      "type": "new"
+    },
+    "1576138175825318028": {
+      "id": "1576138175825318028",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-08T20:00:00+00:00",
+        "expires_at": "2026-12-11T07:59:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://www.disneyplushuluhbomaxbundle.com/",
+          "id": "545364944258990091",
+          "name": "Discord"
+        },
+        "assets": {
+          "hero": "quests/1576138175825318028/1579708998456709130.jpg",
+          "hero_video": "quests/1576138175825318028/1579344320111317122_720.mp4",
+          "quest_bar_hero_blurhash": "1WkKDILAmoiYaHd5donwmQufuQ==",
+          "quest_bar_hero": "quests/1576138175825318028/1579346977567805541.jpg",
+          "quest_bar_hero_video": "quests/1576138175825318028/1579344320111317122_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1576138175825318028/1579340991528304690.png",
+          "game_tile_dark": "quests/1576138175825318028/1579340991649947668.png",
+          "logotype_light": "quests/1576138175825318028/1579340991528304690.png",
+          "logotype_dark": "quests/1576138175825318028/1579340991649947668.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Disney+, Hulu, HBO Max Bundle",
+          "game_title": "The best in entertainment in one bundle.",
+          "game_publisher": "Hulu"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "WATCH_VIDEO": {
+              "type": "WATCH_VIDEO",
+              "target": 29,
+              "assets": {
+                "video": {
+                  "url": "quests/1576138175825318028/1579342031581483128_1080.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1576138175825318028/1579714843118801007.png"
+                },
+                "video_low_res": {
+                  "url": "quests/1576138175825318028/1579342031581483128_720.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1576138175825318028/1579714843118801007.png"
+                },
+                "video_hls": {
+                  "url": "quests/1576138175825318028/1579342031581483128.m3u8",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1576138175825318028/1579714843118801007.png"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            },
+            "WATCH_VIDEO_ON_MOBILE": {
+              "type": "WATCH_VIDEO_ON_MOBILE",
+              "target": 29,
+              "assets": {
+                "video": {
+                  "url": "quests/1576138175825318028/1579343333912739940_1080.mp4",
+                  "width": 1080,
+                  "height": 1920,
+                  "thumbnail": "quests/1576138175825318028/1579714843118801007.png"
+                },
+                "video_low_res": {
+                  "url": "quests/1576138175825318028/1579343333912739940_720.mp4",
+                  "width": 1080,
+                  "height": 1920,
+                  "thumbnail": "quests/1576138175825318028/1579714843118801007.png"
+                },
+                "video_hls": {
+                  "url": "quests/1576138175825318028/1579343333912739940.m3u8",
+                  "width": 1080,
+                  "height": 1920,
+                  "thumbnail": "quests/1576138175825318028/1579714843118801007.png"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "200 Orbs",
+                "name_with_article": "200 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 200,
+              "premium_orb_quantity": 240
+            }
+          ],
+          "rewards_expire_at": "2027-01-10T07:59:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.disneyplushuluhbomaxbundle.com/",
+          "button_label": "Watch Now",
+          "subtitle": "The best in entertainment in one bundle."
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiRGlzbmV5KywgSHVsdSwgSEJPIE1heCBCdW5kbGUiLCJnYW1lX3RpdGxlIjoiVGhlIGJlc3QgaW4gZW50ZXJ0YWlubWVudCBpbiBvbmUgYnVuZGxlLiIsImdhbWVfcHVibGlzaGVyIjoiSHVsdSIsImFwcGxpY2F0aW9uX2lkIjoiNTQ1MzY0OTQ0MjU4OTkwMDkxIiwiYXBwbGljYXRpb25fbmFtZSI6IkRpc2NvcmQiLCJzdGFydHNfYXQiOiIyMDI2LTEyLTA4VDIwOjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTItMTFUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMTBUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjoyMDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6MjQwLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IldBVENIX1ZJREVPIiwidHlwZSI6IldBVENIX1ZJREVPIiwidGFyZ2V0IjoyOX0seyJrZXkiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0eXBlIjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidGFyZ2V0IjoyOX1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NzYxMzgxNzU4MjUzMTgwMjgvMTU3OTcwODk5ODQ1NjcwOTEzMC5qcGciLCJoZXJvX3ZpZGVvIjoicXVlc3RzLzE1NzYxMzgxNzU4MjUzMTgwMjgvMTU3OTM0NDMyMDExMTMxNzEyMl83MjAubXA0In0=",
+      "starts_at": "2026-12-08T20:00:00+00:00",
+      "expires_at": "2027-01-10T07:59:00+00:00",
+      "sent_at": "2026-12-09T03:20:51.192Z",
+      "type": "new"
+    },
+    "1572737590057242896": {
+      "id": "1572737590057242896",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-08T20:00:00+00:00",
+        "expires_at": "2026-12-15T01:00:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://store.steampowered.com/app/3065800/Marathon/?utm_source=discord&utm_campaign=paidmediamarathon_symbiosis&utm_medium=playquest&utm_content=openweek_symbiosis_global",
+          "id": "1451409609632911453",
+          "name": "Marathon"
+        },
+        "assets": {
+          "hero": "quests/1572737590057242896/1577007173496602735.jpg",
+          "quest_bar_hero_blurhash": "G1cODIaEVmZviXWHh4rynGz6hw==",
+          "quest_bar_hero": "quests/1572737590057242896/1577007172804677793.jpg",
+          "quest_bar_hero_video": "quests/1572737590057242896/1577007319181566056_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1572737590057242896/1577007172632445059.png",
+          "game_tile_dark": "quests/1572737590057242896/1577007172758274129.png",
+          "logotype_light": "quests/1572737590057242896/1577007172632445058.png",
+          "logotype_dark": "quests/1572737590057242896/1577007172720660664.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Marathon Open Play Week",
+          "game_title": "Marathon",
+          "game_publisher": "Bungie"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "PLAY_ON_DESKTOP": {
+              "type": "PLAY_ON_DESKTOP",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1451409609632911453"
+                }
+              ]
+            },
+            "PLAY_ON_XBOX": {
+              "type": "PLAY_ON_XBOX",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1451409609632911453"
+                }
+              ],
+              "external_ids": []
+            },
+            "PLAY_ON_PLAYSTATION": {
+              "type": "PLAY_ON_PLAYSTATION",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1451409609632911453"
+                }
+              ],
+              "external_ids": []
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": 840
+            }
+          ],
+          "rewards_expire_at": "2027-01-14T01:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://store.steampowered.com/app/3065800/Marathon/?utm_source=discord&utm_campaign=paidmediamarathon_symbiosis&utm_medium=playquest&utm_content=openweek_symbiosis_global",
+          "button_label": "Play Now"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiTWFyYXRob24gT3BlbiBQbGF5IFdlZWsiLCJnYW1lX3RpdGxlIjoiTWFyYXRob24iLCJnYW1lX3B1Ymxpc2hlciI6IkJ1bmdpZSIsImFwcGxpY2F0aW9uX2lkIjoiMTQ1MTQwOTYwOTYzMjkxMTQ1MyIsImFwcGxpY2F0aW9uX25hbWUiOiJNYXJhdGhvbiIsInN0YXJ0c19hdCI6IjIwMjYtMTItMDhUMjA6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMi0xNVQwMTowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0xNFQwMTowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjcwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5Ijo4NDAsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOlsiUEMiLCJQbGF5U3RhdGlvbiIsIlhib3giXSwidGFza3MiOlt7ImtleSI6IlBMQVlfT05fREVTS1RPUCIsInR5cGUiOiJQTEFZX09OX0RFU0tUT1AiLCJ0YXJnZXQiOjkwMH0seyJrZXkiOiJQTEFZX09OX1BMQVlTVEFUSU9OIiwidHlwZSI6IlBMQVlfT05fUExBWVNUQVRJT04iLCJ0YXJnZXQiOjkwMH0seyJrZXkiOiJQTEFZX09OX1hCT1giLCJ0eXBlIjoiUExBWV9PTl9YQk9YIiwidGFyZ2V0Ijo5MDB9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTcyNzM3NTkwMDU3MjQyODk2LzE1NzcwMDcxNzM0OTY2MDI3MzUuanBnIiwiaGVyb192aWRlbyI6bnVsbH0=",
+      "starts_at": "2026-12-08T20:00:00+00:00",
+      "expires_at": "2027-01-14T01:00:00+00:00",
+      "sent_at": "2026-12-09T03:20:52.615Z",
+      "type": "new"
     }
   },
-  "last_check": "2026-12-08T17:46:49.344Z"
+  "last_check": "2026-12-09T03:20:58.184Z"
 }
