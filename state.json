@@ -1,133 +1,5 @@
 {
   "quests": {
-    "1549087389715013632": {
-      "id": "1549087389715013632",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-10-23T17:00:00+00:00",
-        "expires_at": "2026-11-10T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.xfinity.com",
-          "id": "545364944258990091",
-          "name": "Discord"
-        },
-        "assets": {
-          "hero": "quests/1549087389715013632/1557062659436839012.jpg",
-          "quest_bar_hero_blurhash": "FkUGPISTx2WbeXlfd242aUBn+Q==",
-          "quest_bar_hero": "quests/1549087389715013632/1557062731213836388.jpg",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1549087389715013632/1557062564087865434.png",
-          "game_tile_dark": "quests/1549087389715013632/1557062564087865434.png",
-          "logotype_light": "quests/1549087389715013632/1557060836915421305.png",
-          "logotype_dark": "quests/1549087389715013632/1557060836747382784.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Xfinity Imagine That",
-          "game_title": "Explore the best internet deals for gaming",
-          "game_publisher": "Xfinity"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO": {
-              "type": "WATCH_VIDEO",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1549087389715013632/1557060836776869971_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1549087389715013632/1557060837141905438.png"
-                },
-                "video_low_res": {
-                  "url": "quests/1549087389715013632/1557060836776869971_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1549087389715013632/1557060837141905438.png"
-                },
-                "video_hls": {
-                  "url": "quests/1549087389715013632/1557060836776869971.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1549087389715013632/1557060837141905438.png"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            },
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1549087389715013632/1557795550986764338_1080.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1549087389715013632/1557060837141905438.png"
-                },
-                "video_low_res": {
-                  "url": "quests/1549087389715013632/1557795550986764338_720.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1549087389715013632/1557060837141905438.png"
-                },
-                "video_hls": {
-                  "url": "quests/1549087389715013632/1557795550986764338.m3u8",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1549087389715013632/1557060837141905438.png"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "200 Orbs",
-                "name_with_article": "200 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 200,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2026-12-10T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.xfinity.com",
-          "button_label": "Learn More",
-          "subtitle": "Explore the best internet deals for gaming"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiWGZpbml0eSBJbWFnaW5lIFRoYXQiLCJnYW1lX3RpdGxlIjoiRXhwbG9yZSB0aGUgYmVzdCBpbnRlcm5ldCBkZWFscyBmb3IgZ2FtaW5nIiwiZ2FtZV9wdWJsaXNoZXIiOiJYZmluaXR5IiwiYXBwbGljYXRpb25faWQiOiI1NDUzNjQ5NDQyNTg5OTAwOTEiLCJhcHBsaWNhdGlvbl9uYW1lIjoiRGlzY29yZCIsInN0YXJ0c19hdCI6IjIwMjYtMTAtMjNUMTc6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMS0xMFQwMTowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNi0xMi0xMFQwMTowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjIwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjpudWxsLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IldBVENIX1ZJREVPIiwidHlwZSI6IldBVENIX1ZJREVPIiwidGFyZ2V0IjoyOX0seyJrZXkiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0eXBlIjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidGFyZ2V0IjoyOX1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NDkwODczODk3MTUwMTM2MzIvMTU1NzA2MjY1OTQzNjgzOTAxMi5qcGciLCJoZXJvX3ZpZGVvIjpudWxsfQ==",
-      "starts_at": "2026-10-23T17:00:00+00:00",
-      "expires_at": "2026-12-10T01:00:00+00:00",
-      "sent_at": "2026-11-08T06:35:35.735Z",
-      "type": "new"
-    },
     "1565598409891651604": {
       "id": "1565598409891651604",
       "config": {
@@ -1423,135 +1295,6 @@
       "starts_at": "2026-11-03T17:00:00+00:00",
       "expires_at": "2026-12-16T01:00:00+00:00",
       "sent_at": "2026-11-08T06:36:01.574Z",
-      "type": "new"
-    },
-    "1565214355706875945": {
-      "id": "1565214355706875945",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-03T18:00:00+00:00",
-        "expires_at": "2026-11-10T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.sonypictures.ca/movies/resident-evil",
-          "id": "545364944258990091",
-          "name": "Discord"
-        },
-        "assets": {
-          "hero": "quests/1565214355706875945/1565216913330675712.jpg",
-          "quest_bar_hero_blurhash": "jjkKHIJneHWrh3hghndou3BkDg==",
-          "quest_bar_hero": "quests/1565214355706875945/1565215148153512007.jpg",
-          "quest_bar_hero_video": "quests/1565214355706875945/1565436717966561330_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1565214355706875945/1565215148237529270.png",
-          "game_tile_dark": "quests/1565214355706875945/1565215148237529270.png",
-          "logotype_light": "quests/1565214355706875945/1565215148111564811.png",
-          "logotype_dark": "quests/1565214355706875945/1565215148111564811.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Resident Evil",
-          "game_title": "From the director of Weapons. Resident Evil – Watch at Home Now",
-          "game_publisher": "Sony Pictures Entertainment"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO": {
-              "type": "WATCH_VIDEO",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1565214355706875945/1565215148623400980_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1565214355706875945/1565215148564815952.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1565214355706875945/1565215148623400980_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1565214355706875945/1565215148564815952.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1565214355706875945/1565215148623400980.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1565214355706875945/1565215148564815952.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            },
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1565214355706875945/1565215148245782608_1080.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1565214355706875945/1565215148564815952.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1565214355706875945/1565215148245782608_720.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1565214355706875945/1565215148564815952.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1565214355706875945/1565215148245782608.m3u8",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1565214355706875945/1565215148564815952.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "200 Orbs",
-                "name_with_article": "200 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 200,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2026-12-10T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.sonypictures.ca/movies/resident-evil",
-          "button_label": "Buy Now",
-          "subtitle": "From the director of Weapons. Resident Evil – Watch at Home Now"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiUmVzaWRlbnQgRXZpbCIsImdhbWVfdGl0bGUiOiJGcm9tIHRoZSBkaXJlY3RvciBvZiBXZWFwb25zLiBSZXNpZGVudCBFdmlsIOKAkyBXYXRjaCBhdCBIb21lIE5vdyIsImdhbWVfcHVibGlzaGVyIjoiU29ueSBQaWN0dXJlcyBFbnRlcnRhaW5tZW50IiwiYXBwbGljYXRpb25faWQiOiI1NDUzNjQ5NDQyNTg5OTAwOTEiLCJhcHBsaWNhdGlvbl9uYW1lIjoiRGlzY29yZCIsInN0YXJ0c19hdCI6IjIwMjYtMTEtMDNUMTg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMS0xMFQwMTowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNi0xMi0xMFQwMTowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjIwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjpudWxsLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IldBVENIX1ZJREVPIiwidHlwZSI6IldBVENIX1ZJREVPIiwidGFyZ2V0IjoyOX0seyJrZXkiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0eXBlIjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidGFyZ2V0IjoyOX1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NjUyMTQzNTU3MDY4NzU5NDUvMTU2NTIxNjkxMzMzMDY3NTcxMi5qcGciLCJoZXJvX3ZpZGVvIjpudWxsfQ==",
-      "starts_at": "2026-11-03T18:00:00+00:00",
-      "expires_at": "2026-12-10T01:00:00+00:00",
-      "sent_at": "2026-11-08T06:36:03.371Z",
       "type": "new"
     },
     "1560129865536241664": {
@@ -2998,135 +2741,6 @@
       "starts_at": "2026-11-05T18:00:00+00:00",
       "expires_at": "2026-12-19T01:00:00+00:00",
       "sent_at": "2026-11-08T06:36:29.369Z",
-      "type": "new"
-    },
-    "1567431461559078952": {
-      "id": "1567431461559078952",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-11-05T18:00:00+00:00",
-        "expires_at": "2026-11-10T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.karoshi.movie",
-          "id": "545364944258990091",
-          "name": "Discord"
-        },
-        "assets": {
-          "hero": "quests/1567431461559078952/1567433714617557023.jpg",
-          "quest_bar_hero_blurhash": "khgKFIJvQYc2VpmGmHUNauSgRw==",
-          "quest_bar_hero": "quests/1567431461559078952/1567433632748937227.jpg",
-          "quest_bar_hero_video": "quests/1567431461559078952/1567434972350906479_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1567431461559078952/1567433805948657704.png",
-          "game_tile_dark": "quests/1567431461559078952/1567433805948657704.png",
-          "logotype_light": "quests/1567431461559078952/1567433689644929076.png",
-          "logotype_dark": "quests/1567431461559078952/1567433689644929076.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "KARŌSHI Trailer",
-          "game_title": "KARŌSHI. Work Kills. In Theaters Feb. 5.",
-          "game_publisher": "Lionsgate"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO": {
-              "type": "WATCH_VIDEO",
-              "target": 104,
-              "assets": {
-                "video": {
-                  "url": "quests/1567431461559078952/1567433759479955536_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1567431461559078952/1567433785757270076.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1567431461559078952/1567433759479955536_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1567431461559078952/1567433785757270076.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1567431461559078952/1567433759479955536.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1567431461559078952/1567433785757270076.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            },
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 104,
-              "assets": {
-                "video": {
-                  "url": "quests/1567431461559078952/1567433759371034665_1080.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1567431461559078952/1567433785757270076.jpg"
-                },
-                "video_low_res": {
-                  "url": "quests/1567431461559078952/1567433759371034665_720.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1567431461559078952/1567433785757270076.jpg"
-                },
-                "video_hls": {
-                  "url": "quests/1567431461559078952/1567433759371034665.m3u8",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1567431461559078952/1567433785757270076.jpg"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "200 Orbs",
-                "name_with_article": "200 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 200,
-              "premium_orb_quantity": 240
-            }
-          ],
-          "rewards_expire_at": "2026-12-10T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.karoshi.movie",
-          "button_label": "Learn More",
-          "subtitle": "KARŌSHI. Work Kills. In Theaters Feb. 5."
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiS0FSxYxTSEkgVHJhaWxlciIsImdhbWVfdGl0bGUiOiJLQVLFjFNISS4gV29yayBLaWxscy4gSW4gVGhlYXRlcnMgRmViLiA1LiIsImdhbWVfcHVibGlzaGVyIjoiTGlvbnNnYXRlIiwiYXBwbGljYXRpb25faWQiOiI1NDUzNjQ5NDQyNTg5OTAwOTEiLCJhcHBsaWNhdGlvbl9uYW1lIjoiRGlzY29yZCIsInN0YXJ0c19hdCI6IjIwMjYtMTEtMDVUMTg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMS0xMFQwMTowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNi0xMi0xMFQwMTowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjIwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjoyNDAsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiV0FUQ0hfVklERU8iLCJ0eXBlIjoiV0FUQ0hfVklERU8iLCJ0YXJnZXQiOjEwNH0seyJrZXkiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0eXBlIjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidGFyZ2V0IjoxMDR9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTY3NDMxNDYxNTU5MDc4OTUyLzE1Njc0MzM3MTQ2MTc1NTcwMjMuanBnIiwiaGVyb192aWRlbyI6bnVsbH0=",
-      "starts_at": "2026-11-05T18:00:00+00:00",
-      "expires_at": "2026-12-10T01:00:00+00:00",
-      "sent_at": "2026-11-08T06:36:31.004Z",
       "type": "new"
     },
     "1564479754147594341": {
@@ -16697,137 +16311,6 @@
       "sent_at": "2026-12-04T09:31:37.506Z",
       "type": "new"
     },
-    "1572289617493893211": {
-      "id": "1572289617493893211",
-      "config": {
-        "config_version": 2,
-        "starts_at": "2026-12-04T16:25:00+00:00",
-        "expires_at": "2026-12-09T22:59:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://open.spotify.com/wrapped",
-          "id": "545364944258990091",
-          "name": "Discord"
-        },
-        "assets": {
-          "hero": "quests/1572289617493893211/1576980138640547930.jpg",
-          "hero_video": "quests/1572289617493893211/1577729495782260947_720.mp4",
-          "quest_bar_hero_blurhash": "4xcGC4RSmrdAcaZHT8z+c/g=",
-          "quest_bar_hero": "quests/1572289617493893211/1577731478186500186.jpg",
-          "quest_bar_hero_video": "quests/1572289617493893211/1577729495782260947_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1572289617493893211/1576979780413169885.png",
-          "game_tile_dark": "quests/1572289617493893211/1576981148310044774.png",
-          "logotype_light": "quests/1572289617493893211/1576980000895148102.png",
-          "logotype_dark": "quests/1572289617493893211/1576980000890949882.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Spotify Wrapped",
-          "game_title": "L’heure des révélations a sonné. Découvre ton Wrapped 2026",
-          "game_publisher": "Spotify"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "WATCH_VIDEO": {
-              "type": "WATCH_VIDEO",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1572289617493893211/1578040263836966974_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572289617493893211/1576980425572745226.png"
-                },
-                "video_low_res": {
-                  "url": "quests/1572289617493893211/1578040263836966974_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572289617493893211/1576980425572745226.png"
-                },
-                "video_hls": {
-                  "url": "quests/1572289617493893211/1578040263836966974.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1572289617493893211/1576980425572745226.png"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            },
-            "WATCH_VIDEO_ON_MOBILE": {
-              "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 29,
-              "assets": {
-                "video": {
-                  "url": "quests/1572289617493893211/1578040263836966973_1080.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1572289617493893211/1576980425572745226.png"
-                },
-                "video_low_res": {
-                  "url": "quests/1572289617493893211/1578040263836966973_720.mp4",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1572289617493893211/1576980425572745226.png"
-                },
-                "video_hls": {
-                  "url": "quests/1572289617493893211/1578040263836966973.m3u8",
-                  "width": 1080,
-                  "height": 1920,
-                  "thumbnail": "quests/1572289617493893211/1576980425572745226.png"
-                }
-              },
-              "messages": {
-                "video_title": "PLACEHOLDER"
-              }
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "200 Orbs",
-                "name_with_article": "200 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 200,
-              "premium_orb_quantity": null
-            }
-          ],
-          "rewards_expire_at": "2027-01-08T22:59:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://open.spotify.com/wrapped",
-          "button_label": "View More",
-          "subtitle": "L’heure des révélations a sonné. Découvre ton Wrapped 2026"
-        }
-      },
-      "hash": "eyJxdWVzdF9uYW1lIjoiU3BvdGlmeSBXcmFwcGVkIiwiZ2FtZV90aXRsZSI6IkzigJloZXVyZSBkZXMgcsOpdsOpbGF0aW9ucyBhIHNvbm7DqS4gRMOpY291dnJlIHRvbiBXcmFwcGVkIDIwMjYiLCJnYW1lX3B1Ymxpc2hlciI6IlNwb3RpZnkiLCJhcHBsaWNhdGlvbl9pZCI6IjU0NTM2NDk0NDI1ODk5MDA5MSIsImFwcGxpY2F0aW9uX25hbWUiOiJEaXNjb3JkIiwic3RhcnRzX2F0IjoiMjAyNi0xMi0wNFQxNjoyNTowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI2LTEyLTA5VDIyOjU5OjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAxLTA4VDIyOjU5OjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6MjAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiV0FUQ0hfVklERU8iLCJ0eXBlIjoiV0FUQ0hfVklERU8iLCJ0YXJnZXQiOjI5fSx7ImtleSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInR5cGUiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0YXJnZXQiOjI5fV0sImhlcm9faW1hZ2UiOiJxdWVzdHMvMTU3MjI4OTYxNzQ5Mzg5MzIxMS8xNTc2OTgwMTM4NjQwNTQ3OTMwLmpwZyIsImhlcm9fdmlkZW8iOiJxdWVzdHMvMTU3MjI4OTYxNzQ5Mzg5MzIxMS8xNTc3NzI5NDk1NzgyMjYwOTQ3XzcyMC5tcDQifQ==",
-      "starts_at": "2026-12-04T16:25:00+00:00",
-      "expires_at": "2026-12-09T22:59:00+00:00",
-      "sent_at": "2026-12-04T20:25:16.938Z",
-      "type": "updated",
-      "updated_at": "2026-12-09T03:20:57.078Z"
-    },
     "1557221926944899082": {
       "id": "1557221926944899082",
       "config": {
@@ -17484,6 +16967,7 @@
         "starts_at": "2026-12-06T18:00:00+00:00",
         "expires_at": "2026-12-18T01:00:00+00:00",
         "features": [
+          47,
           15
         ],
         "application": {
@@ -17600,11 +17084,12 @@
           "button_label": "Play Now"
         }
       },
-      "hash": "eyJxdWVzdF9uYW1lIjoiVFRLIFRlc3RpbmciLCJnYW1lX3RpdGxlIjoiVFRLIFRlc3Rpbmcgb24gUm9ibG94IiwiZ2FtZV9wdWJsaXNoZXIiOiJST0JMT1giLCJhcHBsaWNhdGlvbl9pZCI6IjM2MzQ0NTU4OTI0NzEzMTY2OCIsImFwcGxpY2F0aW9uX25hbWUiOiJSb2Jsb3giLCJzdGFydHNfYXQiOiIyMDI2LTEyLTA2VDE4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTItMThUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMTdUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjoyMDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6MjQwLCJmZWF0dXJlcyI6WzE1XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IldBVENIX1ZJREVPIiwidHlwZSI6IldBVENIX1ZJREVPIiwidGFyZ2V0IjoyOX0seyJrZXkiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0eXBlIjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidGFyZ2V0IjoyOX1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NzgxMjc1ODk4MjA3MzE2MjMvMTU3ODEzMjAwMzYyMDkxMzI5Mi5qcGciLCJoZXJvX3ZpZGVvIjoicXVlc3RzLzE1NzgxMjc1ODk4MjA3MzE2MjMvMTU3ODEzMjA1Nzc2NTMxODcxNl83MjAubXA0In0=",
+      "hash": "eyJxdWVzdF9uYW1lIjoiVFRLIFRlc3RpbmciLCJnYW1lX3RpdGxlIjoiVFRLIFRlc3Rpbmcgb24gUm9ibG94IiwiZ2FtZV9wdWJsaXNoZXIiOiJST0JMT1giLCJhcHBsaWNhdGlvbl9pZCI6IjM2MzQ0NTU4OTI0NzEzMTY2OCIsImFwcGxpY2F0aW9uX25hbWUiOiJSb2Jsb3giLCJzdGFydHNfYXQiOiIyMDI2LTEyLTA2VDE4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTItMThUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMTdUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjoyMDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6MjQwLCJmZWF0dXJlcyI6WzE1LDQ3XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IldBVENIX1ZJREVPIiwidHlwZSI6IldBVENIX1ZJREVPIiwidGFyZ2V0IjoyOX0seyJrZXkiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0eXBlIjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidGFyZ2V0IjoyOX1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NzgxMjc1ODk4MjA3MzE2MjMvMTU3ODEzMjAwMzYyMDkxMzI5Mi5qcGciLCJoZXJvX3ZpZGVvIjoicXVlc3RzLzE1NzgxMjc1ODk4MjA3MzE2MjMvMTU3ODEzMjA1Nzc2NTMxODcxNl83MjAubXA0In0=",
       "starts_at": "2026-12-06T18:00:00+00:00",
-      "expires_at": "2027-01-17T01:00:00+00:00",
+      "expires_at": "2026-12-18T01:00:00+00:00",
       "sent_at": "2026-12-07T02:17:49.476Z",
-      "type": "new"
+      "type": "updated",
+      "updated_at": "2026-12-10T09:13:34.201Z"
     },
     "1570869734818324501": {
       "id": "1570869734818324501",
@@ -18711,6 +18196,7 @@
         "features": [
           27,
           36,
+          47,
           15
         ],
         "application": {
@@ -18787,11 +18273,12 @@
           "subtitle": "Only in Theaters 12.18 Filmed for IMAX"
         }
       },
-      "hash": "eyJxdWVzdF9uYW1lIjoiRHVuZTogUGFydCBUaHJlZSIsImdhbWVfdGl0bGUiOiJPbmx5IGluIFRoZWF0ZXJzIDEyLjE4IEZpbG1lZCBmb3IgSU1BWCIsImdhbWVfcHVibGlzaGVyIjoiV2FybmVyIEJyb3MuIFBpY3R1cmVzIiwiYXBwbGljYXRpb25faWQiOiIxNTc2OTAxMjExNDY5MTE5NDg4IiwiYXBwbGljYXRpb25fbmFtZSI6IltQcm9kXSBTYWhhcmEgUGFydCAyIiwic3RhcnRzX2F0IjoiMjAyNi0xMi0wOFQxODowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI2LTEyLTIxVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAxLTIwVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6NzAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOjg0MCwiZmVhdHVyZXMiOlsxNSwyNywzNl0sInBsYXRmb3JtcyI6W10sInRhc2tzIjpbeyJrZXkiOiJBQ0hJRVZFTUVOVF9JTl9BQ1RJVklUWSIsInR5cGUiOiJBQ0hJRVZFTUVOVF9JTl9BQ1RJVklUWSIsInRhcmdldCI6NX1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NTQyNjg5ODAyNjc1ODk3MjQvMTU3NzgwNTY4NDQ1NDQ1NzQ3NC5qcGciLCJoZXJvX3ZpZGVvIjpudWxsfQ==",
+      "hash": "eyJxdWVzdF9uYW1lIjoiRHVuZTogUGFydCBUaHJlZSIsImdhbWVfdGl0bGUiOiJPbmx5IGluIFRoZWF0ZXJzIDEyLjE4IEZpbG1lZCBmb3IgSU1BWCIsImdhbWVfcHVibGlzaGVyIjoiV2FybmVyIEJyb3MuIFBpY3R1cmVzIiwiYXBwbGljYXRpb25faWQiOiIxNTc2OTAxMjExNDY5MTE5NDg4IiwiYXBwbGljYXRpb25fbmFtZSI6IltQcm9kXSBTYWhhcmEgUGFydCAyIiwic3RhcnRzX2F0IjoiMjAyNi0xMi0wOFQxODowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI2LTEyLTIxVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAxLTIwVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6NzAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOjg0MCwiZmVhdHVyZXMiOlsxNSwyNywzNiw0N10sInBsYXRmb3JtcyI6W10sInRhc2tzIjpbeyJrZXkiOiJBQ0hJRVZFTUVOVF9JTl9BQ1RJVklUWSIsInR5cGUiOiJBQ0hJRVZFTUVOVF9JTl9BQ1RJVklUWSIsInRhcmdldCI6NX1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1NTQyNjg5ODAyNjc1ODk3MjQvMTU3NzgwNTY4NDQ1NDQ1NzQ3NC5qcGciLCJoZXJvX3ZpZGVvIjpudWxsfQ==",
       "starts_at": "2026-12-08T18:00:00+00:00",
-      "expires_at": "2027-01-20T07:59:00+00:00",
+      "expires_at": "2026-12-21T07:59:00+00:00",
       "sent_at": "2026-12-09T03:20:32.529Z",
-      "type": "new"
+      "type": "updated",
+      "updated_at": "2026-12-10T09:13:38.007Z"
     },
     "1579504872821362799": {
       "id": "1579504872821362799",
@@ -18891,6 +18378,7 @@
         "starts_at": "2026-12-08T18:00:00+00:00",
         "expires_at": "2026-12-12T07:59:00+00:00",
         "features": [
+          47,
           15
         ],
         "application": {
@@ -19007,11 +18495,12 @@
           "button_label": "Learn More"
         }
       },
-      "hash": "eyJxdWVzdF9uYW1lIjoiT2xkIFNjaG9vbCBSdW5lc2NhcGUiLCJnYW1lX3RpdGxlIjoiT2xkIFNjaG9vbCBSdW5lc2NhcGUiLCJnYW1lX3B1Ymxpc2hlciI6Ik9sZCBTY2hvb2wgUnVuZXNjYXBlIiwiYXBwbGljYXRpb25faWQiOiIxMTgwMjA1NzU2OTk4NDg4MDY0IiwiYXBwbGljYXRpb25fbmFtZSI6Ik9sZCBTY2hvb2wgUnVuZVNjYXBlIiwic3RhcnRzX2F0IjoiMjAyNi0xMi0wOFQxODowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI2LTEyLTEyVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAxLTExVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6MjAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOjI0MCwiZmVhdHVyZXMiOlsxNV0sInBsYXRmb3JtcyI6W10sInRhc2tzIjpbeyJrZXkiOiJXQVRDSF9WSURFTyIsInR5cGUiOiJXQVRDSF9WSURFTyIsInRhcmdldCI6NjF9LHsia2V5IjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidHlwZSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInRhcmdldCI6NjF9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTc5NTE5MzY4MjAxNjM4MTE5LzE1Nzk1MjAzNTMxMTIxNjI0NjUuanBnIiwiaGVyb192aWRlbyI6InF1ZXN0cy8xNTc5NTE5MzY4MjAxNjM4MTE5LzE1Nzk1MjMyOTMyMzU2NTA3ODBfNzIwLm1wNCJ9",
+      "hash": "eyJxdWVzdF9uYW1lIjoiT2xkIFNjaG9vbCBSdW5lc2NhcGUiLCJnYW1lX3RpdGxlIjoiT2xkIFNjaG9vbCBSdW5lc2NhcGUiLCJnYW1lX3B1Ymxpc2hlciI6Ik9sZCBTY2hvb2wgUnVuZXNjYXBlIiwiYXBwbGljYXRpb25faWQiOiIxMTgwMjA1NzU2OTk4NDg4MDY0IiwiYXBwbGljYXRpb25fbmFtZSI6Ik9sZCBTY2hvb2wgUnVuZVNjYXBlIiwic3RhcnRzX2F0IjoiMjAyNi0xMi0wOFQxODowMDowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI2LTEyLTEyVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAxLTExVDA3OjU5OjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6MjAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOjI0MCwiZmVhdHVyZXMiOlsxNSw0N10sInBsYXRmb3JtcyI6W10sInRhc2tzIjpbeyJrZXkiOiJXQVRDSF9WSURFTyIsInR5cGUiOiJXQVRDSF9WSURFTyIsInRhcmdldCI6NjF9LHsia2V5IjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidHlwZSI6IldBVENIX1ZJREVPX09OX01PQklMRSIsInRhcmdldCI6NjF9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTc5NTE5MzY4MjAxNjM4MTE5LzE1Nzk1MjAzNTMxMTIxNjI0NjUuanBnIiwiaGVyb192aWRlbyI6InF1ZXN0cy8xNTc5NTE5MzY4MjAxNjM4MTE5LzE1Nzk1MjMyOTMyMzU2NTA3ODBfNzIwLm1wNCJ9",
       "starts_at": "2026-12-08T18:00:00+00:00",
-      "expires_at": "2027-01-11T07:59:00+00:00",
+      "expires_at": "2026-12-12T07:59:00+00:00",
       "sent_at": "2026-12-09T03:20:35.687Z",
-      "type": "new"
+      "type": "updated",
+      "updated_at": "2026-12-10T09:13:39.358Z"
     },
     "1554210882358218763": {
       "id": "1554210882358218763",
@@ -19974,6 +19463,7 @@
         "starts_at": "2026-12-09T08:00:00+00:00",
         "expires_at": "2026-12-23T07:59:00+00:00",
         "features": [
+          47,
           15
         ],
         "application": {
@@ -20090,12 +19580,340 @@
           "button_label": "Play Now"
         }
       },
-      "hash": "eyJxdWVzdF9uYW1lIjoiV2hlcmUgV2luZHMgTWVldCBBbm5pdmVyc2FyeSB8IENsYWltIG92ZXIgJDE1MCBpbiByZXdhcmRzIiwiZ2FtZV90aXRsZSI6IldoZXJlIFdpbmRzIE1lZXQiLCJnYW1lX3B1Ymxpc2hlciI6IldoZXJlIFdpbmRzIE1lZXQiLCJhcHBsaWNhdGlvbl9pZCI6IjE0Mzc1MDk2NjIzMDMwNTk5OTgiLCJhcHBsaWNhdGlvbl9uYW1lIjoiV2hlcmUgV2luZHMgTWVldCIsInN0YXJ0c19hdCI6IjIwMjYtMTItMDlUMDg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMi0yM1QwNzo1OTowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0yMlQwNzo1OTowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjIwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjoyNDAsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiV0FUQ0hfVklERU8iLCJ0eXBlIjoiV0FUQ0hfVklERU8iLCJ0YXJnZXQiOjE3N30seyJrZXkiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0eXBlIjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidGFyZ2V0IjoxNzd9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTc4MjY3NTMxMTcxNDY3NDI5LzE1NzgyNzEwNTY5NDUzNTI3NjYuanBnIiwiaGVyb192aWRlbyI6InF1ZXN0cy8xNTc4MjY3NTMxMTcxNDY3NDI5LzE1NzgyNzExMDc4NTE0OTM0NDlfNzIwLm1wNCJ9",
+      "hash": "eyJxdWVzdF9uYW1lIjoiV2hlcmUgV2luZHMgTWVldCBBbm5pdmVyc2FyeSB8IENsYWltIG92ZXIgJDE1MCBpbiByZXdhcmRzIiwiZ2FtZV90aXRsZSI6IldoZXJlIFdpbmRzIE1lZXQiLCJnYW1lX3B1Ymxpc2hlciI6IldoZXJlIFdpbmRzIE1lZXQiLCJhcHBsaWNhdGlvbl9pZCI6IjE0Mzc1MDk2NjIzMDMwNTk5OTgiLCJhcHBsaWNhdGlvbl9uYW1lIjoiV2hlcmUgV2luZHMgTWVldCIsInN0YXJ0c19hdCI6IjIwMjYtMTItMDlUMDg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMi0yM1QwNzo1OTowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0yMlQwNzo1OTowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjIwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5IjoyNDAsImZlYXR1cmVzIjpbMTUsNDddLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiV0FUQ0hfVklERU8iLCJ0eXBlIjoiV0FUQ0hfVklERU8iLCJ0YXJnZXQiOjE3N30seyJrZXkiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0eXBlIjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidGFyZ2V0IjoxNzd9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTc4MjY3NTMxMTcxNDY3NDI5LzE1NzgyNzEwNTY5NDUzNTI3NjYuanBnIiwiaGVyb192aWRlbyI6InF1ZXN0cy8xNTc4MjY3NTMxMTcxNDY3NDI5LzE1NzgyNzExMDc4NTE0OTM0NDlfNzIwLm1wNCJ9",
       "starts_at": "2026-12-09T08:00:00+00:00",
-      "expires_at": "2027-01-22T07:59:00+00:00",
+      "expires_at": "2026-12-23T07:59:00+00:00",
       "sent_at": "2026-12-09T20:06:20.550Z",
+      "type": "updated",
+      "updated_at": "2026-12-10T09:13:40.627Z"
+    },
+    "1578449295651119105": {
+      "id": "1578449295651119105",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-09T17:00:00+00:00",
+        "expires_at": "2027-01-01T01:00:00+00:00",
+        "features": [
+          47,
+          15
+        ],
+        "application": {
+          "link": "https://www.marvelrivals.com/ggldy3gs/?channel=brand",
+          "id": "1314395942253756416",
+          "name": "Marvel Rivals"
+        },
+        "assets": {
+          "hero": "quests/1578449295651119105/1579374741943361546.jpg",
+          "quest_bar_hero_blurhash": "mXsOVIxzlXePhYaKeIeVf/tadQ==",
+          "quest_bar_hero": "quests/1578449295651119105/1579374702734872637.jpg",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1578449295651119105/1579374622376202351.png",
+          "game_tile_dark": "quests/1578449295651119105/1579374622376202351.png",
+          "logotype_light": "quests/1578449295651119105/1579374500326277211.png",
+          "logotype_dark": "quests/1578449295651119105/1579374457011838976.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Marvel Rivals New Vanguard Dracula",
+          "game_title": "Marvel Rivals",
+          "game_publisher": "Marvel Rivals"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "WATCH_VIDEO": {
+              "type": "WATCH_VIDEO",
+              "target": 97,
+              "assets": {
+                "video": {
+                  "url": "quests/1578449295651119105/1580056826718982256_1080.mp4",
+                  "width": 3840,
+                  "height": 2160,
+                  "thumbnail": "quests/1578449295651119105/1580056826538491955.png"
+                },
+                "video_low_res": {
+                  "url": "quests/1578449295651119105/1580056826718982256_720.mp4",
+                  "width": 3840,
+                  "height": 2160,
+                  "thumbnail": "quests/1578449295651119105/1580056826538491955.png"
+                },
+                "video_hls": {
+                  "url": "quests/1578449295651119105/1580056826718982256.m3u8",
+                  "width": 3840,
+                  "height": 2160,
+                  "thumbnail": "quests/1578449295651119105/1580056826538491955.png"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            },
+            "WATCH_VIDEO_ON_MOBILE": {
+              "type": "WATCH_VIDEO_ON_MOBILE",
+              "target": 97,
+              "assets": {
+                "video": {
+                  "url": "quests/1578449295651119105/1580056826718982256_1080.mp4",
+                  "width": 3840,
+                  "height": 2160,
+                  "thumbnail": "quests/1578449295651119105/1580056826538491955.png"
+                },
+                "video_low_res": {
+                  "url": "quests/1578449295651119105/1580056826718982256_720.mp4",
+                  "width": 3840,
+                  "height": 2160,
+                  "thumbnail": "quests/1578449295651119105/1580056826538491955.png"
+                },
+                "video_hls": {
+                  "url": "quests/1578449295651119105/1580056826718982256.m3u8",
+                  "width": 3840,
+                  "height": 2160,
+                  "thumbnail": "quests/1578449295651119105/1580056826538491955.png"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "200 Orbs",
+                "name_with_article": "200 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 200,
+              "premium_orb_quantity": 240
+            }
+          ],
+          "rewards_expire_at": "2027-01-31T01:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.marvelrivals.com/ggldy3gs/?channel=brand",
+          "button_label": "Play Now"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiTWFydmVsIFJpdmFscyBOZXcgVmFuZ3VhcmQgRHJhY3VsYSIsImdhbWVfdGl0bGUiOiJNYXJ2ZWwgUml2YWxzIiwiZ2FtZV9wdWJsaXNoZXIiOiJNYXJ2ZWwgUml2YWxzIiwiYXBwbGljYXRpb25faWQiOiIxMzE0Mzk1OTQyMjUzNzU2NDE2IiwiYXBwbGljYXRpb25fbmFtZSI6Ik1hcnZlbCBSaXZhbHMiLCJzdGFydHNfYXQiOiIyMDI2LTEyLTA5VDE3OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjctMDEtMDFUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMzFUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjoyMDAsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6MjQwLCJmZWF0dXJlcyI6WzE1LDQ3XSwicGxhdGZvcm1zIjpbXSwidGFza3MiOlt7ImtleSI6IldBVENIX1ZJREVPIiwidHlwZSI6IldBVENIX1ZJREVPIiwidGFyZ2V0Ijo5N30seyJrZXkiOiJXQVRDSF9WSURFT19PTl9NT0JJTEUiLCJ0eXBlIjoiV0FUQ0hfVklERU9fT05fTU9CSUxFIiwidGFyZ2V0Ijo5N31dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1Nzg0NDkyOTU2NTExMTkxMDUvMTU3OTM3NDc0MTk0MzM2MTU0Ni5qcGciLCJoZXJvX3ZpZGVvIjpudWxsfQ==",
+      "starts_at": "2026-12-09T17:00:00+00:00",
+      "expires_at": "2027-01-31T01:00:00+00:00",
+      "sent_at": "2026-12-10T09:13:29.836Z",
+      "type": "new"
+    },
+    "1568389972074176643": {
+      "id": "1568389972074176643",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-09T18:00:00+00:00",
+        "expires_at": "2026-12-16T07:59:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://store.steampowered.com/app/230410/Warframe/l=koreana?utm_medium=paid-social&utm_source=discord",
+          "id": "1402418586244612216",
+          "name": "Warframe"
+        },
+        "assets": {
+          "hero": "quests/1568389972074176643/1577033340530327624.jpg",
+          "hero_video": "quests/1568389972074176643/1577033383488520283_720.mp4",
+          "quest_bar_hero_blurhash": "CvgFFIRPNlbvZ2OBeXF/qvumyQ==",
+          "quest_bar_hero": "quests/1568389972074176643/1577033134321438881.jpg",
+          "quest_bar_hero_video": "quests/1568389972074176643/1580299016032223343_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1568389972074176643/1577032960702546021.png",
+          "game_tile_dark": "quests/1568389972074176643/1577032960161484991.png",
+          "logotype_light": "quests/1568389972074176643/1577033037554778186.png",
+          "logotype_dark": "quests/1568389972074176643/1577033037412302939.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Warframe Tau Play",
+          "game_title": "Warframe",
+          "game_publisher": "Digital Extremes"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "PLAY_ON_DESKTOP": {
+              "type": "PLAY_ON_DESKTOP",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1402418586244612216"
+                }
+              ]
+            },
+            "PLAY_ON_XBOX": {
+              "type": "PLAY_ON_XBOX",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1402418586244612216"
+                }
+              ],
+              "external_ids": []
+            },
+            "PLAY_ON_PLAYSTATION": {
+              "type": "PLAY_ON_PLAYSTATION",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1402418586244612216"
+                }
+              ],
+              "external_ids": []
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 3,
+              "sku_id": "1578172190619205722",
+              "asset": "quests/1568389972074176643/1578172507859722373.mp4",
+              "asset_video": null,
+              "messages": {
+                "name": "Brysko Avatar Decoration",
+                "name_with_article": "a Brysko Avatar Decoration",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "expires_at": "2027-02-15T01:00:00+00:00",
+              "expires_at_premium": null,
+              "expiration_mode": 3
+            }
+          ],
+          "rewards_expire_at": "2027-01-15T07:59:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://store.steampowered.com/app/230410/Warframe/l=koreana?utm_medium=paid-social&utm_source=discord",
+          "button_label": "Play Now"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiV2FyZnJhbWUgVGF1IFBsYXkiLCJnYW1lX3RpdGxlIjoiV2FyZnJhbWUiLCJnYW1lX3B1Ymxpc2hlciI6IkRpZ2l0YWwgRXh0cmVtZXMiLCJhcHBsaWNhdGlvbl9pZCI6IjE0MDI0MTg1ODYyNDQ2MTIyMTYiLCJhcHBsaWNhdGlvbl9uYW1lIjoiV2FyZnJhbWUiLCJzdGFydHNfYXQiOiIyMDI2LTEyLTA5VDE4OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTItMTZUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMTVUMDc6NTk6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjpudWxsLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOlsiUEMiLCJQbGF5U3RhdGlvbiIsIlhib3giXSwidGFza3MiOlt7ImtleSI6IlBMQVlfT05fREVTS1RPUCIsInR5cGUiOiJQTEFZX09OX0RFU0tUT1AiLCJ0YXJnZXQiOjkwMH0seyJrZXkiOiJQTEFZX09OX1BMQVlTVEFUSU9OIiwidHlwZSI6IlBMQVlfT05fUExBWVNUQVRJT04iLCJ0YXJnZXQiOjkwMH0seyJrZXkiOiJQTEFZX09OX1hCT1giLCJ0eXBlIjoiUExBWV9PTl9YQk9YIiwidGFyZ2V0Ijo5MDB9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTY4Mzg5OTcyMDc0MTc2NjQzLzE1NzcwMzMzNDA1MzAzMjc2MjQuanBnIiwiaGVyb192aWRlbyI6InF1ZXN0cy8xNTY4Mzg5OTcyMDc0MTc2NjQzLzE1NzcwMzMzODM0ODg1MjAyODNfNzIwLm1wNCJ9",
+      "starts_at": "2026-12-09T18:00:00+00:00",
+      "expires_at": "2027-01-15T07:59:00+00:00",
+      "sent_at": "2026-12-10T09:13:31.460Z",
+      "type": "new"
+    },
+    "1579556455781244989": {
+      "id": "1579556455781244989",
+      "config": {
+        "config_version": 2,
+        "starts_at": "2026-12-09T19:00:00+00:00",
+        "expires_at": "2026-12-21T01:00:00+00:00",
+        "features": [
+          27,
+          36,
+          15
+        ],
+        "application": {
+          "link": "https://www.audible.com/pd/Exoplanet-Audiobook/B0HDFGKSTL?source_code=DGBS30DTRIAL5381019262611",
+          "id": "1557799582732124221",
+          "name": "[Prod] Astronaut"
+        },
+        "assets": {
+          "hero": "quests/1579556455781244989/1579933397738856448.jpg",
+          "hero_video": "quests/1579556455781244989/1579938026463690912_720.mp4",
+          "quest_bar_hero_blurhash": "lCgGGoiflqa213mV4IMJbIc=",
+          "quest_bar_hero": "quests/1579556455781244989/1579933397738856448.jpg",
+          "quest_bar_hero_video": "quests/1579556455781244989/1579938026463690912_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1564734990418444441/1570464317151911956.png",
+          "game_tile_dark": "quests/1564734990418444441/1570464317151911956.png",
+          "logotype_light": "quests/1564734990418444441/1570465763087880282.png",
+          "logotype_dark": "quests/1564734990418444441/1570465762681036841.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Audible's Exoplanet",
+          "game_title": "Listen to 'Exoplanet' now on Audible",
+          "game_publisher": "Audible"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "ACHIEVEMENT_IN_ACTIVITY": {
+              "type": "ACHIEVEMENT_IN_ACTIVITY",
+              "target": 4,
+              "applications": [
+                {
+                  "id": "1557799582732124221"
+                }
+              ],
+              "event_name": "progress",
+              "messages": {
+                "task_title": "Astronaut",
+                "task_description": "Send transmissions across time and collect 700 orbs!"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": 840
+            }
+          ],
+          "rewards_expire_at": "2027-01-20T01:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.audible.com/pd/Exoplanet-Audiobook/B0HDFGKSTL?source_code=DGBS30DTRIAL5381019262611",
+          "button_label": "Listen Now",
+          "subtitle": "Listen to 'Exoplanet' now on Audible"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiQXVkaWJsZSdzIEV4b3BsYW5ldCIsImdhbWVfdGl0bGUiOiJMaXN0ZW4gdG8gJ0V4b3BsYW5ldCcgbm93IG9uIEF1ZGlibGUiLCJnYW1lX3B1Ymxpc2hlciI6IkF1ZGlibGUiLCJhcHBsaWNhdGlvbl9pZCI6IjE1NTc3OTk1ODI3MzIxMjQyMjEiLCJhcHBsaWNhdGlvbl9uYW1lIjoiW1Byb2RdIEFzdHJvbmF1dCIsInN0YXJ0c19hdCI6IjIwMjYtMTItMDlUMTk6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMi0yMVQwMTowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0yMFQwMTowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjcwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5Ijo4NDAsImZlYXR1cmVzIjpbMTUsMjcsMzZdLCJwbGF0Zm9ybXMiOltdLCJ0YXNrcyI6W3sia2V5IjoiQUNISUVWRU1FTlRfSU5fQUNUSVZJVFkiLCJ0eXBlIjoiQUNISUVWRU1FTlRfSU5fQUNUSVZJVFkiLCJ0YXJnZXQiOjR9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTc5NTU2NDU1NzgxMjQ0OTg5LzE1Nzk5MzMzOTc3Mzg4NTY0NDguanBnIiwiaGVyb192aWRlbyI6InF1ZXN0cy8xNTc5NTU2NDU1NzgxMjQ0OTg5LzE1Nzk5MzgwMjY0NjM2OTA5MTJfNzIwLm1wNCJ9",
+      "starts_at": "2026-12-09T19:00:00+00:00",
+      "expires_at": "2027-01-20T01:00:00+00:00",
+      "sent_at": "2026-12-10T09:13:32.865Z",
       "type": "new"
     }
   },
-  "last_check": "2026-12-09T20:06:21.664Z"
+  "last_check": "2026-12-10T09:13:41.738Z"
 }
