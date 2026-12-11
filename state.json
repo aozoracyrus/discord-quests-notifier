@@ -21032,7 +21032,448 @@
       "expires_at": "2027-01-25T07:59:00+00:00",
       "sent_at": "2026-12-11T05:26:19.840Z",
       "type": "new"
+    },
+    "1579389936509919252": {
+      "id": "1579389936509919252",
+      "config": {
+        "id": "1579389936509919252",
+        "config_version": 2,
+        "starts_at": "2026-12-11T12:00:00+00:00",
+        "expires_at": "2027-01-01T01:00:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://www.marvelrivals.com/ggldy3gs/?channel=brand",
+          "id": "1314395942253756416",
+          "name": "Marvel Rivals"
+        },
+        "assets": {
+          "hero": "quests/1579389936509919252/1580530876746567690.jpg",
+          "quest_bar_hero_blurhash": "FUkKNIpkc5dveHZ3iHeGX/vHiA==",
+          "quest_bar_hero": "quests/1579389936509919252/1580975395174490213.jpg",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1579389936509919252/1580531138076614697.png",
+          "game_tile_dark": "quests/1579389936509919252/1580531138076614697.png",
+          "logotype_light": "quests/1579389936509919252/1580531367412891661.png",
+          "logotype_dark": "quests/1579389936509919252/1580531324362555562.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Marvel Rivals S11.5 Play",
+          "game_title": "Marvel Rivals",
+          "game_publisher": "NetEase Games"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "PLAY_ON_DESKTOP": {
+              "type": "PLAY_ON_DESKTOP",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1314395942253756416"
+                }
+              ]
+            },
+            "PLAY_ON_XBOX": {
+              "type": "PLAY_ON_XBOX",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1314395942253756416"
+                }
+              ],
+              "external_ids": [
+                "1794906646",
+                "1804163940"
+              ]
+            },
+            "PLAY_ON_PLAYSTATION": {
+              "type": "PLAY_ON_PLAYSTATION",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1314395942253756416"
+                }
+              ],
+              "external_ids": [
+                "PPSA21669_00"
+              ]
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": 840
+            }
+          ],
+          "rewards_expire_at": "2027-01-31T01:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.marvelrivals.com/ggldy3gs/?channel=brand",
+          "button_label": "Chơi Game"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiTWFydmVsIFJpdmFscyBTMTEuNSBQbGF5IiwiZ2FtZV90aXRsZSI6Ik1hcnZlbCBSaXZhbHMiLCJnYW1lX3B1Ymxpc2hlciI6Ik5ldEVhc2UgR2FtZXMiLCJhcHBsaWNhdGlvbl9pZCI6IjEzMTQzOTU5NDIyNTM3NTY0MTYiLCJhcHBsaWNhdGlvbl9uYW1lIjoiTWFydmVsIFJpdmFscyIsInN0YXJ0c19hdCI6IjIwMjYtMTItMTFUMTI6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNy0wMS0wMVQwMTowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0zMVQwMTowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOjcwMCwicmV3YXJkX3ByZW1pdW1fb3JiX3F1YW50aXR5Ijo4NDAsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOlsiUEMiLCJQbGF5U3RhdGlvbiIsIlhib3giXSwidGFza3MiOlt7ImtleSI6IlBMQVlfT05fREVTS1RPUCIsInR5cGUiOiJQTEFZX09OX0RFU0tUT1AiLCJ0YXJnZXQiOjkwMH0seyJrZXkiOiJQTEFZX09OX1BMQVlTVEFUSU9OIiwidHlwZSI6IlBMQVlfT05fUExBWVNUQVRJT04iLCJ0YXJnZXQiOjkwMH0seyJrZXkiOiJQTEFZX09OX1hCT1giLCJ0eXBlIjoiUExBWV9PTl9YQk9YIiwidGFyZ2V0Ijo5MDB9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTc5Mzg5OTM2NTA5OTE5MjUyLzE1ODA1MzA4NzY3NDY1Njc2OTAuanBnIiwiaGVyb192aWRlbyI6bnVsbH0=",
+      "starts_at": "2026-12-11T12:00:00+00:00",
+      "expires_at": "2027-01-31T01:00:00+00:00",
+      "sent_at": "2026-12-11T22:58:01.775Z",
+      "type": "new"
+    },
+    "1579409057880735795": {
+      "id": "1579409057880735795",
+      "config": {
+        "id": "1579409057880735795",
+        "config_version": 2,
+        "starts_at": "2026-12-11T17:03:00+00:00",
+        "expires_at": "2026-12-20T16:00:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://www.aniimo.com/",
+          "id": "1468082130474111047",
+          "name": "Aniimo"
+        },
+        "assets": {
+          "hero": "quests/1579409057880735795/1580483748741390466.jpg",
+          "quest_bar_hero_blurhash": "qOYJDIKAq4iNiXeTZ3vgRSZ/pw==",
+          "quest_bar_hero": "quests/1579409057880735795/1580903509958598787.jpg",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1542696151122321490/1544587685757198347.jpeg",
+          "game_tile_dark": "quests/1542696151122321490/1544587685757198347.jpeg",
+          "logotype_light": "quests/1542696151122321490/1544587685765709924.png",
+          "logotype_dark": "quests/1542696151122321490/1542699141384249475.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "ANIIMO SEASON 2",
+          "game_title": "Aniimo",
+          "game_publisher": "Pawprint"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "PLAY_ON_DESKTOP": {
+              "type": "PLAY_ON_DESKTOP",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1468082130474111047"
+                }
+              ]
+            },
+            "PLAY_ON_XBOX": {
+              "type": "PLAY_ON_XBOX",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1468082130474111047"
+                }
+              ],
+              "external_ids": [
+                "1799950478"
+              ]
+            },
+            "PLAY_ON_PLAYSTATION": {
+              "type": "PLAY_ON_PLAYSTATION",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1468082130474111047"
+                }
+              ],
+              "external_ids": [
+                "PPSA35870_00",
+                "PPSA39621_00"
+              ]
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": 840
+            }
+          ],
+          "rewards_expire_at": "2027-01-19T16:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.aniimo.com/",
+          "button_label": "Phát Ngay"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiQU5JSU1PIFNFQVNPTiAyIiwiZ2FtZV90aXRsZSI6IkFuaWltbyIsImdhbWVfcHVibGlzaGVyIjoiUGF3cHJpbnQiLCJhcHBsaWNhdGlvbl9pZCI6IjE0NjgwODIxMzA0NzQxMTEwNDciLCJhcHBsaWNhdGlvbl9uYW1lIjoiQW5paW1vIiwic3RhcnRzX2F0IjoiMjAyNi0xMi0xMVQxNzowMzowMCswMDowMCIsImV4cGlyZXNfYXQiOiIyMDI2LTEyLTIwVDE2OjAwOjAwKzAwOjAwIiwicmV3YXJkX2V4cGlyZXNfYXQiOiIyMDI3LTAxLTE5VDE2OjAwOjAwKzAwOjAwIiwicmV3YXJkX29yYl9xdWFudGl0eSI6NzAwLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOjg0MCwiZmVhdHVyZXMiOlsxNV0sInBsYXRmb3JtcyI6WyJQQyIsIlBsYXlTdGF0aW9uIiwiWGJveCJdLCJ0YXNrcyI6W3sia2V5IjoiUExBWV9PTl9ERVNLVE9QIiwidHlwZSI6IlBMQVlfT05fREVTS1RPUCIsInRhcmdldCI6OTAwfSx7ImtleSI6IlBMQVlfT05fUExBWVNUQVRJT04iLCJ0eXBlIjoiUExBWV9PTl9QTEFZU1RBVElPTiIsInRhcmdldCI6OTAwfSx7ImtleSI6IlBMQVlfT05fWEJPWCIsInR5cGUiOiJQTEFZX09OX1hCT1giLCJ0YXJnZXQiOjkwMH1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1Nzk0MDkwNTc4ODA3MzU3OTUvMTU4MDQ4Mzc0ODc0MTM5MDQ2Ni5qcGciLCJoZXJvX3ZpZGVvIjpudWxsfQ==",
+      "starts_at": "2026-12-11T17:03:00+00:00",
+      "expires_at": "2027-01-19T16:00:00+00:00",
+      "sent_at": "2026-12-11T22:58:03.169Z",
+      "type": "new"
+    },
+    "1578511629128179742": {
+      "id": "1578511629128179742",
+      "config": {
+        "id": "1578511629128179742",
+        "config_version": 2,
+        "starts_at": "2026-12-11T18:00:00+00:00",
+        "expires_at": "2026-12-21T01:00:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://store.steampowered.com/app/2399830/ARK_Survival_Ascended/",
+          "id": "1166979555806949406",
+          "name": "ARK: Survival Ascended"
+        },
+        "assets": {
+          "hero": "quests/1578511629128179742/1579999618131820594.jpg",
+          "hero_video": "quests/1578511629128179742/1578512146244042934_720.mp4",
+          "quest_bar_hero_blurhash": "nxgSDIKAeYiKiIiIdokbsMQgXA==",
+          "quest_bar_hero": "quests/1578511629128179742/1578512116258971849.jpg",
+          "quest_bar_hero_video": "quests/1578511629128179742/1578512146244042934_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1578511629128179742/1578512071757406290.png",
+          "game_tile_dark": "quests/1578511629128179742/1578512071757406290.png",
+          "logotype_light": "quests/1578511629128179742/1578511920317726823.png",
+          "logotype_dark": "quests/1578511629128179742/1578511920317726823.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "ARK: Survival Ascended",
+          "game_title": "ARK: Survival Ascended",
+          "game_publisher": "Studio Wildcard"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "PLAY_ON_DESKTOP": {
+              "type": "PLAY_ON_DESKTOP",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1166979555806949406"
+                }
+              ]
+            },
+            "PLAY_ON_XBOX": {
+              "type": "PLAY_ON_XBOX",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1166979555806949406"
+                }
+              ],
+              "external_ids": [
+                "111111111111111111"
+              ]
+            },
+            "PLAY_ON_PLAYSTATION": {
+              "type": "PLAY_ON_PLAYSTATION",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1166979555806949406"
+                }
+              ],
+              "external_ids": [
+                "111111111111111111"
+              ]
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 3,
+              "sku_id": "1578552461927514253",
+              "asset": "quests/1578511629128179742/1578552823917056182.mp4",
+              "asset_video": null,
+              "messages": {
+                "name": "Noglin",
+                "name_with_article": "a Noglin",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "expires_at": "2027-02-20T01:00:00+00:00",
+              "expires_at_premium": null,
+              "expiration_mode": 3
+            }
+          ],
+          "rewards_expire_at": "2027-01-20T01:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://store.steampowered.com/app/2399830/ARK_Survival_Ascended/",
+          "button_label": "Phát Ngay"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiQVJLOiBTdXJ2aXZhbCBBc2NlbmRlZCIsImdhbWVfdGl0bGUiOiJBUks6IFN1cnZpdmFsIEFzY2VuZGVkIiwiZ2FtZV9wdWJsaXNoZXIiOiJTdHVkaW8gV2lsZGNhcmQiLCJhcHBsaWNhdGlvbl9pZCI6IjExNjY5Nzk1NTU4MDY5NDk0MDYiLCJhcHBsaWNhdGlvbl9uYW1lIjoiQVJLOiBTdXJ2aXZhbCBBc2NlbmRlZCIsInN0YXJ0c19hdCI6IjIwMjYtMTItMTFUMTg6MDA6MDArMDA6MDAiLCJleHBpcmVzX2F0IjoiMjAyNi0xMi0yMVQwMTowMDowMCswMDowMCIsInJld2FyZF9leHBpcmVzX2F0IjoiMjAyNy0wMS0yMFQwMTowMDowMCswMDowMCIsInJld2FyZF9vcmJfcXVhbnRpdHkiOm51bGwsInJld2FyZF9wcmVtaXVtX29yYl9xdWFudGl0eSI6bnVsbCwiZmVhdHVyZXMiOlsxNV0sInBsYXRmb3JtcyI6WyJQQyIsIlBsYXlTdGF0aW9uIiwiWGJveCJdLCJ0YXNrcyI6W3sia2V5IjoiUExBWV9PTl9ERVNLVE9QIiwidHlwZSI6IlBMQVlfT05fREVTS1RPUCIsInRhcmdldCI6OTAwfSx7ImtleSI6IlBMQVlfT05fUExBWVNUQVRJT04iLCJ0eXBlIjoiUExBWV9PTl9QTEFZU1RBVElPTiIsInRhcmdldCI6OTAwfSx7ImtleSI6IlBMQVlfT05fWEJPWCIsInR5cGUiOiJQTEFZX09OX1hCT1giLCJ0YXJnZXQiOjkwMH1dLCJoZXJvX2ltYWdlIjoicXVlc3RzLzE1Nzg1MTE2MjkxMjgxNzk3NDIvMTU3OTk5OTYxODEzMTgyMDU5NC5qcGciLCJoZXJvX3ZpZGVvIjoicXVlc3RzLzE1Nzg1MTE2MjkxMjgxNzk3NDIvMTU3ODUxMjE0NjI0NDA0MjkzNF83MjAubXA0In0=",
+      "starts_at": "2026-12-11T18:00:00+00:00",
+      "expires_at": "2027-01-20T01:00:00+00:00",
+      "sent_at": "2026-12-11T22:58:04.567Z",
+      "type": "new"
+    },
+    "1572164075528388738": {
+      "id": "1572164075528388738",
+      "config": {
+        "id": "1572164075528388738",
+        "config_version": 2,
+        "starts_at": "2026-12-11T19:00:00+00:00",
+        "expires_at": "2026-12-26T01:00:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://pathofexile2.com/fullrelease?utm_source=discord&utm_type=ad&utm_placement=quest&utm_market=global&utm_content=quest&utm_campaign=release",
+          "id": "1328876348361412619",
+          "name": "Path of Exile 2"
+        },
+        "assets": {
+          "hero": "quests/1572164075528388738/1580475628556394516.jpg",
+          "quest_bar_hero_blurhash": "yfcFDIA3ZXp9dndwmYQIcIwEpw==",
+          "quest_bar_hero": "quests/1572164075528388738/1580475584046174260.jpg",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1572164075528388738/1580475503008022648.png",
+          "game_tile_dark": "quests/1572164075528388738/1580475503008022648.png",
+          "logotype_light": "quests/1572164075528388738/1580475546461151332.png",
+          "logotype_dark": "quests/1572164075528388738/1581077480532480060.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Path of Exile 2",
+          "game_title": "Path of Exile 2",
+          "game_publisher": "Grinding Gear Games"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "PLAY_ON_DESKTOP": {
+              "type": "PLAY_ON_DESKTOP",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1328876348361412619"
+                }
+              ]
+            },
+            "PLAY_ON_XBOX": {
+              "type": "PLAY_ON_XBOX",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1328876348361412619"
+                }
+              ],
+              "external_ids": [
+                "1651188120"
+              ]
+            },
+            "PLAY_ON_PLAYSTATION": {
+              "type": "PLAY_ON_PLAYSTATION",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1328876348361412619"
+                }
+              ],
+              "external_ids": [
+                "PPSA22040_00",
+                "PPSA23975_00",
+                "PPSA23974_00",
+                "PPSA22041_00"
+              ]
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 3,
+              "sku_id": "1580373552589185094",
+              "asset": "quests/1572164075528388738/1580375770302521464.mp4",
+              "asset_video": null,
+              "messages": {
+                "name": "Exclusive Saviour Avatar",
+                "name_with_article": "an Exclusive Saviour Avatar",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "expires_at": "2027-02-25T01:00:00+00:00",
+              "expires_at_premium": null,
+              "expiration_mode": 3
+            }
+          ],
+          "rewards_expire_at": "2027-01-25T01:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://pathofexile2.com/fullrelease?utm_source=discord&utm_type=ad&utm_placement=quest&utm_market=global&utm_content=quest&utm_campaign=release",
+          "button_label": "Phát Ngay"
+        }
+      },
+      "hash": "eyJxdWVzdF9uYW1lIjoiUGF0aCBvZiBFeGlsZSAyIiwiZ2FtZV90aXRsZSI6IlBhdGggb2YgRXhpbGUgMiIsImdhbWVfcHVibGlzaGVyIjoiR3JpbmRpbmcgR2VhciBHYW1lcyIsImFwcGxpY2F0aW9uX2lkIjoiMTMyODg3NjM0ODM2MTQxMjYxOSIsImFwcGxpY2F0aW9uX25hbWUiOiJQYXRoIG9mIEV4aWxlIDIiLCJzdGFydHNfYXQiOiIyMDI2LTEyLTExVDE5OjAwOjAwKzAwOjAwIiwiZXhwaXJlc19hdCI6IjIwMjYtMTItMjZUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfZXhwaXJlc19hdCI6IjIwMjctMDEtMjVUMDE6MDA6MDArMDA6MDAiLCJyZXdhcmRfb3JiX3F1YW50aXR5IjpudWxsLCJyZXdhcmRfcHJlbWl1bV9vcmJfcXVhbnRpdHkiOm51bGwsImZlYXR1cmVzIjpbMTVdLCJwbGF0Zm9ybXMiOlsiUEMiLCJQbGF5U3RhdGlvbiIsIlhib3giXSwidGFza3MiOlt7ImtleSI6IlBMQVlfT05fREVTS1RPUCIsInR5cGUiOiJQTEFZX09OX0RFU0tUT1AiLCJ0YXJnZXQiOjkwMH0seyJrZXkiOiJQTEFZX09OX1BMQVlTVEFUSU9OIiwidHlwZSI6IlBMQVlfT05fUExBWVNUQVRJT04iLCJ0YXJnZXQiOjkwMH0seyJrZXkiOiJQTEFZX09OX1hCT1giLCJ0eXBlIjoiUExBWV9PTl9YQk9YIiwidGFyZ2V0Ijo5MDB9XSwiaGVyb19pbWFnZSI6InF1ZXN0cy8xNTcyMTY0MDc1NTI4Mzg4NzM4LzE1ODA0NzU2Mjg1NTYzOTQ1MTYuanBnIiwiaGVyb192aWRlbyI6bnVsbH0=",
+      "starts_at": "2026-12-11T19:00:00+00:00",
+      "expires_at": "2027-01-25T01:00:00+00:00",
+      "sent_at": "2026-12-11T22:58:06.337Z",
+      "type": "new"
     }
   },
-  "last_check": "2026-12-11T05:26:22.305Z"
+  "last_check": "2026-12-11T22:58:07.442Z"
 }
